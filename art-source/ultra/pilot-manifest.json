@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "provider": "Tripo Studio MCP",
+  "blender": "5.3.0",
+  "unity": "2022.3.62f3",
+  "rights": "private-review-only",
+  "planVerified": false,
+  "visibilityVerified": false,
+  "sourceDirectory": "out/M6/evidence/ultra-20261129-pilot",
+  "motionTrials": [
+    {
+      "visualId": "person.Worker.Female.Pilot",
+      "status": "remote-success-clip-unverified",
+      "taskId": "01a22566-5e53-7dfc-8253-8deeaa74b31a",
+      "operation": "retarget_model",
+      "modelVersion": "default",
+      "idempotencyKey": "vector-logistics-ultra-pilot-worker-female-single-v2-unity-walk-v1",
+      "parentModelId": "01a22558-25d6-7537-bd24-4a2551cd241b",
+      "motionId": "preset:biped:walk",
+      "createdAtUtc": "2026-11-29T03:43:15.543Z",
+      "finishedAtUtc": "2026-11-29T03:43:19.949Z"
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "person.Worker.Female.Pilot",
+      "status": "rejected-multiple-figures",
+      "taskId": "01a2254c-f04c-77f6-a533-06422166dc1f",
+      "modelId": "01a2254e-2fc4-785c-863f-ac086c5e92c7",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vector-logistics-ultra-pilot-worker-female-v1",
+      "createdAtUtc": "2026-11-29T03:15:28.99Z",
+      "finishedAtUtc": "2026-11-29T03:16:50.757Z",
+      "source": {
+        "file": "worker-female.glb",
+        "bytes": 3471060,
+        "sha256": "fc2b82a44ce9b71441327276150a93479dfc6b89b0cb5041c33c4c8f508edbff"
+      },
+      "parameters": {
+        "family": "hd",
+        "faceLimit": 24000,
+        "texture": true,
+        "pbr": true,
+        "prompt": "Photorealistic adult female industrial worker, broad build, deep brown skin, short tightly coiled hair under a matte protective helmet. Neutral A-pose, hands open, feet flat. Work jacket, utility trousers, steel-toe boots. Clear facial anatomy and natural fabric seams, neutral light, no logos, no props, consistent front, side and back views.",
+        "references": []
+      }
+    },
+    {
+      "visualId": "person.Worker.Male.Pilot",
+      "status": "rejected-multiple-figures",
+      "taskId": "01a2254e-cd70-7687-9f2d-76304f84c007",
+      "modelId": "01a22550-663a-75ef-b74c-8bf7a34fe819",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vector-logistics-ultra-pilot-worker-male-v1",
+      "createdAtUtc": "2026-11-29T03:17:31.135Z",
+      "finishedAtUtc": "2026-11-29T03:19:15.771Z",
+      "source": {
+        "file": "worker-male.glb",
+        "bytes": 3631816,
+        "sha256": "a69650a7b43285e5e94a1b37e70f9928fa622b4f925e7287b00e683cb775b33d"
+      },
+      "parameters": {
+        "family": "hd",
+        "faceLimit": 24000,
+        "texture": true,
+        "pbr": true,
+        "prompt": "Photorealistic adult male industrial worker, slender build, medium warm skin, straight dark hair under a matte safety helmet. Full body in neutral A-pose, relaxed open hands, work boots flat. Contemporary charcoal utility trousers and muted amber work jacket with believable seams. Natural face and proportions, neutral light, no logos, no props, consistent front, side and back views.",
+        "references": []
+      }
+    },
+    {
+      "visualId": "person.Worker.Female.Pilot",
+      "status": "private-review",
+      "taskId": "01a22554-e006-7bb4-9af8-3046187d2d82",
+      "modelId": "01a22555-c5d4-7cab-ac91-f372646d5193",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vector-logistics-ultra-pilot-worker-female-single-v2",
+      "createdAtUtc": "2026-11-29T03:24:09.114Z",
+      "finishedAtUtc": "2026-11-29T03:25:07.926Z",
+      "source": {
+        "file": "worker-female-single.glb",
+        "bytes": 2539176,
+        "sha256": "f6f041bf875d3bb57853cedcb775703317896a967cefa5a8264921ad2a60e41d"
+      },
+      "parameters": {
+        "family": "hd",
+        "faceLimit": 24000,
+        "texture": true,
+        "pbr": true,
+        "delight": true,
+        "prompt": "One single realistic 3D character, an adult female industrial worker with a broad build and deep brown skin. She stands upright alone in a neutral A-pose, elbows straight with clear space between each hand and her torso, fingers relaxed, boots flat. Short tightly coiled hair under a matte hard hat. Contemporary utility jacket and trousers, steel-toe boots, subtle fabric seams. This is the mesh of one riggable person. One body, one head, two arms, two legs, no duplicate people, no layout of reference views, no displayed turntable, no base, no props, no logos.",
+        "references": []
+      }
+    },
+    {
+      "visualId": "person.Worker.Male.Pilot",
+      "status": "private-review",
+      "taskId": "01a22556-57da-75d4-9836-9720ce549b05",
+      "modelId": "01a22557-4f32-75fa-aefd-bd1c8e13ac98",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vector-logistics-ultra-pilot-worker-male-single-v2",
+      "createdAtUtc": "2026-11-29T03:25:45.323Z",
+      "finishedAtUtc": "2026-11-29T03:26:48.627Z",
+      "source": {
+        "file": "worker-male-single.glb",
+        "bytes": 2741180,
+        "sha256": "be89514e19e5fcbacbc47bea9c70e952ac496336ebe666bc67708036eea80eda"
+      },
+      "parameters": {
+        "family": "hd",
+        "faceLimit": 24000,
+        "texture": true,
+        "pbr": true,
+        "delight": true,
+        "prompt": "One single realistic 3D character, an adult male industrial worker with a slender build and medium warm skin. He stands upright alone in a neutral A-pose, elbows straight with clear space between each hand and his torso, fingers relaxed, boots flat. Straight dark hair under a matte hard hat. Contemporary charcoal utility trousers and muted amber work jacket with believable seams, steel-toe boots. This is the mesh of one riggable person. One body, one head, two arms, two legs, no duplicate people, no layout of reference views, no displayed turntable, no base, no props, no logos.",
+        "references": []
+      }
+    },
+    {
+      "visualId": "person.Worker.Female.Pilot",
+      "status": "private-review",
+      "taskId": "01a22558-03d4-77c8-8f48-151010060fe0",
+      "modelId": "01a22558-25d6-7537-bd24-4a2551cd241b",
+      "operation": "rig_model",
+      "modelVersion": "v3.0-20260909",
+      "idempotencyKey": "vector-logistics-ultra-pilot-worker-female-single-v2-unity-rig-v1",
+      "createdAtUtc": "2026-11-29T03:27:34.88Z",
+      "finishedAtUtc": "2026-11-29T03:27:43.575Z",
+      "source": {
+        "file": "worker-female-rig.glb",
+        "bytes": 2598212,
+        "sha256": "62fe4ad1bcef088f82ed6dd681ed655912794ef35356a025bcc62f3b429d8035"
+      },
+      "parentModelId": "01a22555-c5d4-7cab-ac91-f372646d5193",
+      "parameters": {
+        "spec": "unity",
+        "topology": "biped"
+      },
+      "converted": {
+        "file": "worker-female-rig.fbx",
+        "bytes": 945548,
+        "sha256": "ef31a17ce27cfb6489c8c54f4759eb64f20cf188ff76739780a8620b0d3fa532"
+      }
+    },
+    {
+      "visualId": "person.Worker.Male.Pilot",
+      "status": "private-review",
+      "taskId": "01a22559-71c6-7ce4-bab7-120f5df7ffb3",
+      "modelId": "01a22559-91be-7d78-9f53-96361f42dac7",
+      "operation": "rig_model",
+      "modelVersion": "v3.0-20260909",
+      "idempotencyKey": "vector-logistics-ultra-pilot-worker-male-single-v2-unity-rig-v1",
+      "createdAtUtc": "2026-11-29T03:29:08.563Z",
+      "finishedAtUtc": "2026-11-29T03:29:16.736Z",
+      "source": {
+        "file": "worker-male-rig.glb",
+        "bytes": 2801396,
+        "sha256": "229af8608207b9035e2b607cfd311eecba9a5235bdb2c3019247482fd2d2ad12"
+      },
+      "parentModelId": "01a22557-4f32-75fa-aefd-bd1c8e13ac98",
+      "parameters": {
+        "spec": "unity",
+        "topology": "biped"
+      },
+      "converted": {
+        "file": "worker-male-rig.fbx",
+        "bytes": 951452,
+        "sha256": "f2e22851303260eaecc5bdee95627c24eef15c1d0680e28a160108dccbda0972"
+      }
+    }
+  ]
+}

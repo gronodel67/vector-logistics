@@ -1,0 +1,14 @@
+{
+  "name": "VectorLogistics.Runtime",
+  "rootNamespace": "VectorLogistics.Runtime",
+  "references": [
+    "VectorLogistics.Core",
+    "VectorLogistics.Infrastructure",
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.VectorGraphics",
+    "Unity.TextMeshPro",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 1,
+  "modelsContentHash": "a84668b5b7366c14360120025459259300826015b77c09734b15015899861553",
+  "audioContentHash": "5f8806686f689b925b70e2d95ab5877acb0fbd70e702c3d00abccc2f4e7761f8",
+  "audioRecords": "assets/source/post-mvp/r1/audio-jobs.json",
+  "audioJobsSha256": "72d9e7ba30c269a7191865cf1aab7f4c9908cf2b98f95ba2e116d3ec8adce0c7",
+  "audioCount": 63,
+  "records": [
+    {
+      "id": "port_terminal",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/port_terminal.blend",
+      "sourceSha256": "b209c4c5aac99c4641aa9495f14f426d00b88e96ed21ac08954deea621ac9e3f",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/port_terminal_lod0.glb",
+          "sha256": "23f0c3d1fb8698fc9f397e18a63ff5c14eed929d384c3f79c8b8512586aa7df3",
+          "bytes": 70784,
+          "level": 0,
+          "triangles": 776
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/port_terminal_lod1.glb",
+          "sha256": "5d86a95c05a6d746431a5513bebee005bf88fbb67220cf8ff66cc84903012310",
+          "bytes": 57276,
+          "level": 1,
+          "triangles": 430
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/port_terminal_lod2.glb",
+          "sha256": "5389811fbd37f66ceea8179647c4fa1dce7a68aa259566d2a4076fa5ae56d55f",
+          "bytes": 40908,
+          "level": 2,
+          "triangles": 149
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/port_terminal_color.png",
+          "sha256": "f4cd4e3b95640727a75d2d2cc3bf55065cf927e656f0f3f607e1af1b153e47b6",
+          "bytes": 76486
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/port_terminal_silhouette64.png",
+          "sha256": "97326fa1ccb35c2c99c4b1dbc3cd2a8aeddc7373f2fac9d552c7e17464bf7cde",
+          "bytes": 2959
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/port_terminal_silhouette150.png",
+          "sha256": "26e6d6acbab40826f326970ed59158aa2fafe00fa96136c49f6c0062a2e32ac6",
+          "bytes": 10523
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "coal_mine",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/coal_mine.blend",
+      "sourceSha256": "aa7e1430f977a961d48c81a9e6000afb9eab96f8bbf7ae2e025703d81848f89a",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coal_mine_lod0.glb",
+          "sha256": "572ad48e147054d29049997e083c20c63923b077306cc3120b845cd7bf790574",
+          "bytes": 34992,
+          "level": 0,
+          "triangles": 400
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coal_mine_lod1.glb",
+          "sha256": "4549892c01d0d479d039abce710ba4a46d8bb660026088d4e921d7da87c30f7d",
+          "bytes": 28608,
+          "level": 1,
+          "triangles": 220
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coal_mine_lod2.glb",
+          "sha256": "23a54d5d13f3df8d06a2554d8fe20ce3367a0b7d12c7c71848b73980715b0a24",
+          "bytes": 19568,
+          "level": 2,
+          "triangles": 82
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coal_mine_color.png",
+          "sha256": "b4b2bf29a4bac47c98d72924ce27e144ad065f2d41d3d2c11d59e3ded3ac9807",
+          "bytes": 77425
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coal_mine_silhouette64.png",
+          "sha256": "aa4f4c74b961e6a968bb054ed2eb23d3a6fd487997f81afcbbe0a00f8f0200b9",
+          "bytes": 3033
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coal_mine_silhouette150.png",
+          "sha256": "ab723743b05264748d7fa40eb2a5c17ef2c4212f105b7764fba6757d2ab13e18",
+          "bytes": 10636
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "coastal_freighter",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/coastal_freighter.blend",
+      "sourceSha256": "44271e86dcbae11c066d984dcc1007c808f0c494a0476c19ff0c3f7152279350",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coastal_freighter_lod0.glb",
+          "sha256": "3ad28ce989655d86f5c36f35ec429cacc096274927c6abe8f1aa05fca1c69697",
+          "bytes": 27828,
+          "level": 0,
+          "triangles": 258
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coastal_freighter_lod1.glb",
+          "sha256": "b5ac3b87bb0e79adb56f95dce52064227bb81fdf9baf666127e2890fa415b2a2",
+          "bytes": 22180,
+          "level": 1,
+          "triangles": 136
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coastal_freighter_lod2.glb",
+          "sha256": "edd78dba9e0cc8dcc8871dc59fa07cf58de1de8232b4d44b68816268827b12ac",
+          "bytes": 17004,
+          "level": 2,
+          "triangles": 50
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coastal_freighter_color.png",
+          "sha256": "9e69d766a0652a7ee9d739f7367c3af9595cb945a59f1c99ec9412650e8dfb1e",
+          "bytes": 72223
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coastal_freighter_silhouette64.png",
+          "sha256": "d273e56ad074642932fbddf5209c19d4836a5ad5de66d2147b8d1274e3b4cb9d",
+          "bytes": 2766
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coastal_freighter_silhouette150.png",
+          "sha256": "23d5e6e0267335d2991a5c5e252bb9b708fe3984ebf60bfa252c6d6aec37da1c",
+          "bytes": 10136
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "iron_quarry",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/iron_quarry.blend",
+      "sourceSha256": "8398aa2a29da03d4a40818b4a977c39818fd57c5aff26bd6b3fd4ea3d687b255",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/iron_quarry_lod0.glb",
+          "sha256": "7d8717291d79479c25ff72d31b83e11f2c6522c4eecf581c29044d0840ac2519",
+          "bytes": 40600,
+          "level": 0,
+          "triangles": 464
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/iron_quarry_lod1.glb",
+          "sha256": "8bdc22aa48961f87291970d0d8cfb36e76a8f45078dd894409d83523d2b138ae",
+          "bytes": 31896,
+          "level": 1,
+          "triangles": 254
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/iron_quarry_lod2.glb",
+          "sha256": "14cb7bb6e122c5c2cf2a4c331af42e3e066b69d999e9ac66775ca27f1f6b774c",
+          "bytes": 20672,
+          "level": 2,
+          "triangles": 93
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/iron_quarry_color.png",
+          "sha256": "b8bea4ca0ab524db4f59388961ede6b339175aefdc0e9e5cf46e069bce2e679f",
+          "bytes": 75430
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/iron_quarry_silhouette64.png",
+          "sha256": "8bb973fd52b55600f826ec471973a4f68ae2288a6a634d57a44c7256d0a43a56",
+          "bytes": 2902
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/iron_quarry_silhouette150.png",
+          "sha256": "e46bf110c29a6a3910124093eaa3f512a3acab9e323e3d1263373308f32333df",
+          "bytes": 10193
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "logging_camp",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/logging_camp.blend",
+      "sourceSha256": "184df5340b0d4f4290fe0b62a82044651fb50df75581e9f5553ae07986ed9c53",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/logging_camp_lod0.glb",
+          "sha256": "36690878e728989f4500683b1236eb71a2984a8ad0c024adc4ec6eacad914872",
+          "bytes": 39076,
+          "level": 0,
+          "triangles": 444
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/logging_camp_lod1.glb",
+          "sha256": "ab16c7976360e73c299d20960d18c8c3f5ec84ae123800eae93694636e0527bd",
+          "bytes": 32604,
+          "level": 1,
+          "triangles": 250
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/logging_camp_lod2.glb",
+          "sha256": "4082333538cf637872c2e2e2243188d96af2556b44634da593020784258d259f",
+          "bytes": 22716,
+          "level": 2,
+          "triangles": 96
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/logging_camp_color.png",
+          "sha256": "3d76bd88d086ca0c4ef10a9991d35bf1bc78299529ef01e71143b754061139ba",
+          "bytes": 77988
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/logging_camp_silhouette64.png",
+          "sha256": "a3f14f8a2a04de5b9a24bb3ac164eefae1671624e976701ca4af0b6b34acf599",
+          "bytes": 2792
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/logging_camp_silhouette150.png",
+          "sha256": "16225442c5fdedea8a6ffdf5247a5168aebe0192f2f202652a75dcb46b4fae9c",
+          "bytes": 10205
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "coal_power_plant",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/coal_power_plant.blend",
+      "sourceSha256": "2f63adc2738a327f57301a6bf5b6054dc6a7894dddefb2e9218be9104acf2419",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coal_power_plant_lod0.glb",
+          "sha256": "ce32b16956eed00531c2b9aeeb899a59cfe4724e0c57d51bdf784b37ee749aec",
+          "bytes": 55600,
+          "level": 0,
+          "triangles": 680
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coal_power_plant_lod1.glb",
+          "sha256": "3d3edc3b2902d6acbd888f0052e85ae6012991124984287082eb4b5be46b9a84",
+          "bytes": 41784,
+          "level": 1,
+          "triangles": 368
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coal_power_plant_lod2.glb",
+          "sha256": "d7a9a99e6dbb51f3f56b28df32a6335dd41f6a33032004199370a4c18c1e86ad",
+          "bytes": 28316,
+          "level": 2,
+          "triangles": 122
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coal_power_plant_color.png",
+          "sha256": "b1a26116db5b67b0ba3bb3897b3ed27b6ffdcd9b02904424c429b4da4e351aaf",
+          "bytes": 75971
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coal_power_plant_silhouette64.png",
+          "sha256": "29e404c8988ae3d156974669596ed0f287cdbe0bcfa52711270b4ef7977f6dd5",
+          "bytes": 3088
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coal_power_plant_silhouette150.png",
+          "sha256": "c1e2b313281d4b8d7075df1bf854a86fabb58f11e4ae6abc38b29b5165ae60e7",
+          "bytes": 10709
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "coke_battery",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/coke_battery.blend",
+      "sourceSha256": "bb881c9a3a1954084178af373417870cd938c24a759c973d1accc4b2c0d28a31",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coke_battery_lod0.glb",
+          "sha256": "ff002140666328deacb3c6bd60e32bc7b7caba4ff52bd74cfdfbb0a767a8018f",
+          "bytes": 39348,
+          "level": 0,
+          "triangles": 404
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coke_battery_lod1.glb",
+          "sha256": "54802738e99998cc6df190afa36c382165a26c7a24a5b486381063fe8ac02936",
+          "bytes": 31732,
+          "level": 1,
+          "triangles": 220
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/coke_battery_lod2.glb",
+          "sha256": "f453ec6b89fe7bedc051327b893c9e8e295922a2bfb3ce8725124dd465f39681",
+          "bytes": 22872,
+          "level": 2,
+          "triangles": 82
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coke_battery_color.png",
+          "sha256": "8c7a86093fbc1ee86d3000b0789119bfb660bc53744a8c54bd8de579c9f86e27",
+          "bytes": 80037
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coke_battery_silhouette64.png",
+          "sha256": "130cb9a1c4f77d5fad8de6e7cf7a59f70bc61a6b319c1298766d64478ed15692",
+          "bytes": 2855
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/coke_battery_silhouette150.png",
+          "sha256": "58da88282f6ad398691c2d69c95afaabf54a67be552fe3f876792f36b3944c1f",
+          "bytes": 10441
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "blast_furnace",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/blast_furnace.blend",
+      "sourceSha256": "6186023da7e8813b7f0ad470c0cb3039f7f71f3381f4e6e656d1fd71ef2e36df",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/blast_furnace_lod0.glb",
+          "sha256": "0c4c4f656239bf46cc441e1bf1d141faa0873d46cdac639e0e13b0c863fffbe5",
+          "bytes": 42088,
+          "level": 0,
+          "triangles": 512
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/blast_furnace_lod1.glb",
+          "sha256": "b2cafedcea5472805524257f2a7ba9bf5542082ce689e2bbb3acd79c8822549c",
+          "bytes": 32696,
+          "level": 1,
+          "triangles": 282
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/blast_furnace_lod2.glb",
+          "sha256": "6ed385275c0a9f3bf2dc882f03de4092b2cae5b9a2f7953e98d4a832190ee873",
+          "bytes": 21948,
+          "level": 2,
+          "triangles": 103
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/blast_furnace_color.png",
+          "sha256": "334fac59121f69c47dce5f528c78de5e2628596c40f649001774d78199665c2e",
+          "bytes": 75509
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/blast_furnace_silhouette64.png",
+          "sha256": "9197edec78ba2c59c4335902ea9e6d50e1dd5a4a8d7658b1a042b802409aca4c",
+          "bytes": 2957
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/blast_furnace_silhouette150.png",
+          "sha256": "f3a96238f04edcc37f94522db1bfbc9994acc08be409d1515df004aeb1a44eba",
+          "bytes": 10438
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "sawmill",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/sawmill.blend",
+      "sourceSha256": "a0816257c3ba2ee220f985516fba08da8c11eeda74a3148992c7bc0133353277",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/sawmill_lod0.glb",
+          "sha256": "23e0b22eb966b771416e8c9556b025e5e7dfc4a36fbf550888492fc3d12c37c0",
+          "bytes": 33848,
+          "level": 0,
+          "triangles": 320
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/sawmill_lod1.glb",
+          "sha256": "9b29949fa7b617d720bd0715b9664451b8b724c608abdb836b7d1d1db4db3ac3",
+          "bytes": 26868,
+          "level": 1,
+          "triangles": 170
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/sawmill_lod2.glb",
+          "sha256": "6c1c9a64366e667cf1975ccecd6f66cddb280bbfb8b9c9f5dcc7645ad33a2f85",
+          "bytes": 19824,
+          "level": 2,
+          "triangles": 64
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/sawmill_color.png",
+          "sha256": "d5d18543734dd3dac18b9e4de2884bb4419e638a23a2dd90fa3d359bdd57d367",
+          "bytes": 77326
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/sawmill_silhouette64.png",
+          "sha256": "dfede7043c9e36d872685cf944a17f3336baebb4f54cbd50db3d241c99ad721b",
+          "bytes": 2959
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/sawmill_silhouette150.png",
+          "sha256": "1741e05c87f147ed90dc5512873d7c904899a88abe6a83576009a1ae1be6129b",
+          "bytes": 10391
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "module_assembly_plant",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/module_assembly_plant.blend",
+      "sourceSha256": "c7971dc3795587a9d85a16bc97adbae93c64dd0a5076e8ee7cfaf5be0a6723de",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/module_assembly_plant_lod0.glb",
+          "sha256": "fbccef4d6dc63420584fa1655ef6e4529f9cb597b7b528a547bca63f5f1dfc13",
+          "bytes": 46928,
+          "level": 0,
+          "triangles": 436
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/module_assembly_plant_lod1.glb",
+          "sha256": "c57ffe4daad9500ce23dd8ab391c823c7e6177099aba8ff0bcc4236943e3d782",
+          "bytes": 36556,
+          "level": 1,
+          "triangles": 230
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/module_assembly_plant_lod2.glb",
+          "sha256": "935fc8ddba7b44c4908bbbe5296a2c76857da2f398ebf18b46773ace39cc2408",
+          "bytes": 27160,
+          "level": 2,
+          "triangles": 73
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/module_assembly_plant_color.png",
+          "sha256": "b0a9c4b6dc715dfe67cc4663b362b6d248e23409c4aa12a95fe99cb35a710c8b",
+          "bytes": 78349
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/module_assembly_plant_silhouette64.png",
+          "sha256": "b0fe775ac78b8156ced1f90df001ea7ada3caf427116fdec2ea44825f0851ddb",
+          "bytes": 2877
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/module_assembly_plant_silhouette150.png",
+          "sha256": "5481ee0a836c2360168e087d54fc6941d57799bca4a547f94edad138a3b5b290",
+          "bytes": 10306
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "machinery_assembly_plant",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/machinery_assembly_plant.blend",
+      "sourceSha256": "05a5c94da0871d61887dcb9a89941a89b7d014b87e8cd751d53dd26763c89818",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/machinery_assembly_plant_lod0.glb",
+          "sha256": "730228f593669a33ea9530662dcff0610939e219057fd71214f992af860d8f7e",
+          "bytes": 40932,
+          "level": 0,
+          "triangles": 420
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/machinery_assembly_plant_lod1.glb",
+          "sha256": "e9b13c3d8068a7f4e516ee9cf4c8f8a77bbc539c1203773a051c4286bfd45450",
+          "bytes": 31768,
+          "level": 1,
+          "triangles": 226
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/machinery_assembly_plant_lod2.glb",
+          "sha256": "0cded09af6ca6d641d128fc1e55592725336c531a30945413ba735654d43af3b",
+          "bytes": 23552,
+          "level": 2,
+          "triangles": 77
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/machinery_assembly_plant_color.png",
+          "sha256": "654145bc611e21b08dd545abe3e0cec92495552a5895cb5761b733cf7be8189e",
+          "bytes": 78535
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/machinery_assembly_plant_silhouette64.png",
+          "sha256": "604d40fb2877329904d8379e5fb07242b6700e1ba4e1445a9a02e45c156178e1",
+          "bytes": 2935
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/machinery_assembly_plant_silhouette150.png",
+          "sha256": "969478686478ff60097d7716a9d32519a2a8b552aef31c7057686e17dd954a08",
+          "bytes": 10332
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "bulk_carrier",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/bulk_carrier.blend",
+      "sourceSha256": "ce1cf029afe4bb5802a77ae5b4e6bd4d231d646f8ecf944ef7237eb11cf1053f",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/bulk_carrier_lod0.glb",
+          "sha256": "430f4aece19478d493558fee348681093c95cbd482a41d0689546a90c958dbca",
+          "bytes": 27952,
+          "level": 0,
+          "triangles": 258
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/bulk_carrier_lod1.glb",
+          "sha256": "bbfc0de07fb7b66cb0917388e15490fbb6bea72b04d3cb35369bb1bbad5f8455",
+          "bytes": 22304,
+          "level": 1,
+          "triangles": 136
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/bulk_carrier_lod2.glb",
+          "sha256": "1b9cd824acb23143c6592039cc5f0880974f6cb87b60e79bbbfbaec41d99623d",
+          "bytes": 17052,
+          "level": 2,
+          "triangles": 50
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/bulk_carrier_color.png",
+          "sha256": "67f95f28efd890cf089e244d36193362743f041c9caeb8119626a9c34b77d530",
+          "bytes": 71296
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/bulk_carrier_silhouette64.png",
+          "sha256": "4e471cd15dc126ca955f46095b9944b06e7b72d59fa04017d555b1bbbbf3ccd4",
+          "bytes": 2678
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/bulk_carrier_silhouette150.png",
+          "sha256": "c356b31030956ee4a0e13aebb9560fb2ba9086b4d38a16e66923c439f433bd80",
+          "bytes": 9927
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "container_ship",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/container_ship.blend",
+      "sourceSha256": "6f45527c7374eef7e311663d70fd5dfbff50c03472a5a17cbde0fa1742987c87",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/container_ship_lod0.glb",
+          "sha256": "fe59df2dda3e766d442e83a88614b9278c80c3ba71678b8778d811b910d4fa7e",
+          "bytes": 64348,
+          "level": 0,
+          "triangles": 546
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/container_ship_lod1.glb",
+          "sha256": "5b1fdb29ed8fe2e2194c8aeaa6568df623d604701782a1c3180b88d32442c568",
+          "bytes": 51032,
+          "level": 1,
+          "triangles": 280
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/container_ship_lod2.glb",
+          "sha256": "3a7a24290b7d72d733da009ce24eb6e8f387dd635666a5d34d4f01a8ce22535b",
+          "bytes": 39464,
+          "level": 2,
+          "triangles": 98
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/container_ship_color.png",
+          "sha256": "e835cbb10b75699ea1787f995505b597fc37af27b7e135be3d5baa1f3150590c",
+          "bytes": 75296
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/container_ship_silhouette64.png",
+          "sha256": "35b76844e90e262d170f8864cd418bf74804bed0152456d3758d241d9a44e7a1",
+          "bytes": 2812
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/container_ship_silhouette150.png",
+          "sha256": "61da5ca6df0f58071cfedf97c00935103dbaca5c27bf96ac6b3d95a5714b20e1",
+          "bytes": 10248
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "island_base_variants",
+      "kind": "model",
+      "provider": "locally authored Blender primitives",
+      "source": "assets/source/post-mvp/r1/models/island_base_variants.blend",
+      "sourceSha256": "b8351299e8ce15ea2f85827516f912008c32612adc261709768f0c751df413a1",
+      "tool": "Blender 5.2.2 LTS",
+      "generator": "assets/source/post-mvp/r1/models/generate.py",
+      "generatorSha256": "35bc9fe86ba42cb64730a115f755e633927263a7990964612b62ebf9685894d8",
+      "dependencies": [
+        {
+          "url": "/assets/post-mvp/r1/v1/models/island_base_variants_lod0.glb",
+          "sha256": "54464d04f003c8028da73ae7a2cf5cf579e7aaa12e694359605c8d46dba1674b",
+          "bytes": 52768,
+          "level": 0,
+          "triangles": 896
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/island_base_variants_lod1.glb",
+          "sha256": "07fa92f7268c4a78ce593f076e50874fba73ec6415a85b6f149484e07f77931f",
+          "bytes": 39492,
+          "level": 1,
+          "triangles": 512
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/models/island_base_variants_lod2.glb",
+          "sha256": "a28075eb97b291bffd6fa04cb5cc187d4325f68b770ae4229372f7f4a7bac786",
+          "bytes": 22928,
+          "level": 2,
+          "triangles": 209
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/island_base_variants_color.png",
+          "sha256": "c7a68bc492ff5aca187e14c530135d76e1a4eb061ecd774088fb0bf91b37b972",
+          "bytes": 74109
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/island_base_variants_silhouette64.png",
+          "sha256": "ecd5c5db9af558c47ccd5ce3f3f926c0fa84e04d7be5a461220b238e663db450",
+          "bytes": 2765
+        },
+        {
+          "url": "/assets/post-mvp/r1/v1/previews/island_base_variants_silhouette150.png",
+          "sha256": "1e180756c80ee06561f23b42af946b1432c8dd1d636b18cc7a0144748f5deb3f",
+          "bytes": 10036
+        }
+      ],
+      "usageBasis": "Project-owned derivative of existing project geometry. No third-party downloaded model.",
+      "reviewStatus": "automated geometry/hash validation passed; human recognition pending"
+    },
+    {
+      "id": "industrial-archipelago",
+      "provider": "OpenAI Image Gen built-in tool",
+      "source": "assets/source/post-mvp/r1/illustrations/industrial-archipelago.png",
+      "sourceSha256": "c0a31d3eb14e593354de1ca37e84dc1db5a1892c7a64adf860364d18331fe0c1",
+      "runtime": "/assets/post-mvp/r1/v1/previews/industrial-archipelago.webp",
+      "sha256": "50d65af86e7710475229743c8408fe837083d6204f65641cdcf0121223cc771f",
+      "bytes": 328896,
+      "purpose": "World-selection industrial archipelago illustration",
+      "postprocess": "Preserved original; image resized proportionally and encoded as WebP; existing alpha preserved",
+      "alpha": false,
+      "kind": "illustration",
+      "promptRecord": "assets/source/post-mvp/r1/illustrations/prompts.json",
+      "reviewStatus": "agent inspected; no human approval claimed"
+    },
+    {
+      "id": "audio-console",
+      "provider": "OpenAI Image Gen built-in tool",
+      "source": "assets/source/post-mvp/r1/illustrations/audio-console.png",
+      "sourceSha256": "05495a539bd5659e53a745717fe8b4a31b8d6609131e6903a307c8ff6041b290",
+      "runtime": "/assets/post-mvp/r1/v1/previews/audio-console.webp",
+      "sha256": "e6111d0d4e2d9555e83590846cebe9d23f5171e175068c0745e58d9a1973e538",
+      "bytes": 9876,
+      "purpose": "Transparent industrial audio mixing console settings icon",
+      "postprocess": "Preserved original; image resized proportionally and encoded as WebP; existing alpha preserved",
+      "alpha": true,
+      "kind": "illustration",
+      "promptRecord": "assets/source/post-mvp/r1/illustrations/prompts.json",
+      "reviewStatus": "agent inspected; no human approval claimed"
+    },
+    {
+      "id": "project-module",
+      "provider": "OpenAI Image Gen built-in tool",
+      "source": "assets/source/post-mvp/r1/illustrations/project-module.png",
+      "sourceSha256": "7770abd37e9adecdba3e447901f4e8d74633f42173c3912ff199a69cb2e20b7a",
+      "runtime": "/assets/post-mvp/r1/v1/previews/project-module.webp",
+      "sha256": "121ca0940ccadbfb5ff242739b5986b4b59c42e6e2ad6679dbcbeedbf37d530f",
+      "bytes": 12534,
+      "purpose": "Transparent gantry and prefab module project-goals icon",
+      "postprocess": "Preserved original; image resized proportionally and encoded as WebP; existing alpha preserved",
+      "alpha": true,
+      "kind": "illustration",
+      "promptRecord": "assets/source/post-mvp/r1/illustrations/prompts.json",
+      "reviewStatus": "agent inspected; no human approval claimed"
+    }
+  ],
+  "userConfirmation": "All supplied sounds are ElevenLabs and music Suno; all prompts are in R1_TECH_SPEC.md. Generation/export IDs and original account documents were not supplied.",
+  "publicAttribution": "Original project models and OpenAI Image Gen illustrations; user-provided audio from ElevenLabs/Suno. No account identifiers are published."
+}

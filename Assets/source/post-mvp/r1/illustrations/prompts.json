@@ -1,0 +1,20 @@
+[
+  {
+    "id": "industrial-archipelago",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: stylized-concept. Asset type: finished wide in-game world-selection illustration for Vector Logistics R1, not a UI mockup. Primary request: an inviting, precise modern industrial maritime archipelago rendered as a sophisticated isometric scale model. Three distinct modest islands connected by calm blue water; an organized commercial port with ochre portal crane and small coastal freighter in the foreground, a coal mine headframe and restrained power station on the second island, a terraced iron quarry and sawmill on the third. Buildings visually legible at medium scale with concrete foundations, galvanized zinc roofs, graphite structural frames, restrained industrial ochre equipment, warm oxide red metallurgical structures, conifer green trees. Perspective orthographic isometric, gentle maritime daylight, natural small water ripples and subtle coastal foam. Composition wide landscape with clear navigation channels and breathing room, human maintained modern industry rather than ruined or futuristic scenery. Palette #27343B graphite, #B8B7AB concrete, #8D9C9E zinc, #C59A42 ochre, #934F3E oxide, #254E61 deep water, #5F9298 shallows, #4E6B53 forest. No text, no logos, no labels, no UI controls, no people closeups, no smoke clouds obscuring objects, no excessive orange. Produce a polished original bitmap illustration.",
+    "transparentBackground": false
+  },
+  {
+    "id": "audio-console",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: stylized-concept. Asset type: single transparent-background in-game sound settings icon for Vector Logistics, designed to remain legible at 64 pixels. One compact physical industrial audio mixing console, front isometric 45-degree view, three large fader controls, small round speaker grille, a tiny restrained ochre status lamp, graphite #27343B frame and galvanized zinc #8D9C9E control surface, concrete-white highlights, muted industrial ochre #C59A42 knobs. Modern maintained industrial scale model, simple bold silhouette, soft daylight and minimal grounded shading, high-quality clean bitmap icon. Centered generous padding with whole object inside frame. No text, no letters, no numbers, no logos, no UI screen, no extra icons, no decorative environment. Truly transparent background with clean alpha, not a checkerboard pattern.",
+    "transparentBackground": true
+  },
+  {
+    "id": "project-module",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: stylized-concept. Asset type: single transparent-background in-game project goals icon for Vector Logistics, legible at 64 pixels. A compact newly completed prefab industrial module held in a precise ochre gantry crane frame, isometric scale-model view at 45 degrees. Graphite #27343B structural base, galvanized zinc #8D9C9E walls, muted ochre #C59A42 crane, light concrete #B8B7AB platform. One clear coherent object with bold distinguishable outline, maintained contemporary engineering, restrained realistic materials, soft daylight, polished clean bitmap illustration. Centered with generous transparent padding, full object in frame. No text, no letters, no symbols or checkmark, no logos, no landscape, no surrounding icons. Genuine transparent alpha background, no checkerboard.",
+    "transparentBackground": true
+  }
+]

@@ -1,0 +1,401 @@
+{
+  "blender": "5.2.3 LTS",
+  "models": [
+    {
+      "name": "Camp",
+      "lodTriangles": [
+        832,
+        168,
+        84
+      ],
+      "sha256": "5936c412829c1a0b761ea78735f19ea3957918e87f68cab892ef3ebdbed09c7e"
+    },
+    {
+      "name": "Warehouse",
+      "lodTriangles": [
+        1048,
+        236,
+        118
+      ],
+      "sha256": "6afaee2285ff2f94688aef32a1c46809183a3327aabdd55b8c1c737832b8d2c7"
+    },
+    {
+      "name": "Bunkhouse",
+      "lodTriangles": [
+        1088,
+        392,
+        196
+      ],
+      "sha256": "ad8aa2118a739cd20fe9806604770036349a238402fd4e488f46521159f9d9fe"
+    },
+    {
+      "name": "OreMine",
+      "lodTriangles": [
+        1328,
+        584,
+        292
+      ],
+      "sha256": "23d67905ad0f33f2267d8ff393beba906712ab8b209ce0b8a1e448bc0764563a"
+    },
+    {
+      "name": "Steelworks",
+      "lodTriangles": [
+        1260,
+        564,
+        282
+      ],
+      "sha256": "3704642c43365da01b896d7122bbb61aed0fe716adbbd8b89c7501b9ceab257e"
+    },
+    {
+      "name": "Truck",
+      "lodTriangles": [
+        1092,
+        404,
+        146
+      ],
+      "sha256": "cc8a8bb026c3316de07487bca0c835cd85dfb3c22ab7e38693654f3f3836a79c"
+    },
+    {
+      "name": "ConstructionMachine",
+      "lodTriangles": [
+        1208,
+        548,
+        274
+      ],
+      "sha256": "163bed4b61b5171eb7d38e5c01fe2457a94903bed60e55c243e0c09a8cd942e0"
+    },
+    {
+      "name": "Worker",
+      "lodTriangles": [
+        916,
+        292,
+        146
+      ],
+      "sha256": "40f83f0ad6ec7d9aa6797fd087d0e9fa514a0fe8e87c608b166ab79a5b5aeb32"
+    },
+    {
+      "name": "RecruitmentBus",
+      "lodTriangles": [
+        644,
+        452,
+        170
+      ],
+      "sha256": "e469aec1657f7220eaa27e6262d2da8788e36d4ff680fc8816f82c9969f5dde7"
+    },
+    {
+      "name": "Road",
+      "lodTriangles": [
+        60,
+        60,
+        30
+      ],
+      "sha256": "b666a5a0881a618c4ae4d28bd33e79c7b921aae3b5e254ccba0d5b1730f77cdc"
+    },
+    {
+      "name": "CargoMarker",
+      "lodTriangles": [
+        68,
+        36,
+        18
+      ],
+      "sha256": "3238e38b94334740ee261657927d34f815afbbaea17694de710106f10a1ab2d0"
+    },
+    {
+      "name": "Tree",
+      "lodTriangles": [
+        664,
+        124,
+        62
+      ],
+      "sha256": "de99a7bb026e27895a15604b24e7d3ce2c843d14dada592a0dff00546ce78911"
+    },
+    {
+      "name": "Site",
+      "lodTriangles": [
+        132,
+        132,
+        66
+      ],
+      "sha256": "601307687317d89a176dd6fc39e4d1a1515ab71c545b0d3ee18aa5b017aa4141"
+    },
+    {
+      "name": "Frame",
+      "lodTriangles": [
+        176,
+        144,
+        72
+      ],
+      "sha256": "2637eb222b22c4a01be47663aa575940e7fe78efabcb58b2b8387b6d6d847367"
+    },
+    {
+      "name": "ExternalGate",
+      "lodTriangles": [
+        316,
+        132,
+        66
+      ],
+      "sha256": "8d049e211ca56ece040c0254daadff530996f3c48c896afcaf0790cc14245822"
+    },
+    {
+      "name": "OreMarker",
+      "lodTriangles": [
+        320,
+        60,
+        30
+      ],
+      "sha256": "bf361a033c28ab9ba1ecf3a18831675293735369c857ee4f0cda179537d938e1"
+    },
+    {
+      "name": "CoalMarker",
+      "lodTriangles": [
+        320,
+        60,
+        30
+      ],
+      "sha256": "e8a69a8f2050df77c743249643ad0e0441c21861acf7c37ae21c575c2a5cc4e1"
+    },
+    {
+      "name": "SteelMarker",
+      "lodTriangles": [
+        96,
+        96,
+        48
+      ],
+      "sha256": "e8ec2b8ab8edeb707002908d58402c25a94ef513d13cc2e40e88b05f1b5cea9a"
+    },
+    {
+      "name": "BoardsMarker",
+      "lodTriangles": [
+        132,
+        132,
+        66
+      ],
+      "sha256": "61a0aad744d5482e7292a31b38b10c69a1f5e64cfef3f54571e237e4b50300d9"
+    },
+    {
+      "name": "TreeBroad",
+      "lodTriangles": [
+        828,
+        124,
+        62
+      ],
+      "sha256": "052adda51a833134b1902ab533326aa43481508d081573b593340c045c5684ed"
+    },
+    {
+      "name": "TreePine",
+      "lodTriangles": [
+        1560,
+        76,
+        38
+      ],
+      "sha256": "78f50da3050d0de2f6d1acabdb55a6ef58497014191716533babd9f20fe3d4a3"
+    },
+    {
+      "name": "RockA",
+      "lodTriangles": [
+        128,
+        40,
+        20
+      ],
+      "sha256": "7770a2379d748e0a2152ccdbdee130e0b50548aa61cad44f564763467f98387e"
+    },
+    {
+      "name": "RockB",
+      "lodTriangles": [
+        128,
+        40,
+        20
+      ],
+      "sha256": "a5cf65593f5be1790902f2432047194c10c3e50a4749515c54a80d244fcdb037"
+    },
+    {
+      "name": "RockC",
+      "lodTriangles": [
+        128,
+        40,
+        20
+      ],
+      "sha256": "cf08b3a6f83171194c600700542945174a16ba256725f967b92eb0b39c0efbea"
+    },
+    {
+      "name": "TreeLarch",
+      "lodTriangles": [
+        1944,
+        124,
+        62
+      ],
+      "sha256": "e201423c220327b76cee0fc3b95c5c82d2c2b699a610e59a8080de40582f941f"
+    },
+    {
+      "name": "TreeAspen",
+      "lodTriangles": [
+        668,
+        124,
+        62
+      ],
+      "sha256": "bb57fbffc9c0a388976f2085c7d02c60cb9b11e8ff573deed3415956c11c631a"
+    },
+    {
+      "name": "TreeWillow",
+      "lodTriangles": [
+        904,
+        124,
+        62
+      ],
+      "sha256": "4a42366def63a5dca0a172bc45fbb69495cbef7d9cb0d1f5927edead41010c4c"
+    },
+    {
+      "name": "Grass",
+      "lodTriangles": [
+        240,
+        84,
+        32
+      ],
+      "sha256": "8fbefafa6fefa8c642bbd34e8a015bf66ade2b755b93d7fe79e073c1d640d2e8"
+    },
+    {
+      "name": "DryGrass",
+      "lodTriangles": [
+        240,
+        84,
+        32
+      ],
+      "sha256": "4c455e811a673ae04475978743ec391f019273a65616a5c6b2b21282eb6188e5"
+    },
+    {
+      "name": "Clover",
+      "lodTriangles": [
+        144,
+        48,
+        48
+      ],
+      "sha256": "b6a8abe913d9d6db5e6edd8389362bce3815d5fb7af92fad4cc1ae71d7778507"
+    },
+    {
+      "name": "Fern",
+      "lodTriangles": [
+        280,
+        72,
+        72
+      ],
+      "sha256": "ab3b8dad93b176b4b43c72195f2f913f050750bd967032c72dc7edbc52ffcb01"
+    },
+    {
+      "name": "Flowers",
+      "lodTriangles": [
+        828,
+        204,
+        123
+      ],
+      "sha256": "b4dfa33c660271c4e603232a7e27d5a9384d627096e808d037ae734d4b1000dd"
+    },
+    {
+      "name": "Reeds",
+      "lodTriangles": [
+        352,
+        132,
+        64
+      ],
+      "sha256": "e66f3c5538b428cc30868754e44f7a691a83ff9fd89a0ceac631525fc271f6db"
+    },
+    {
+      "name": "Shrub",
+      "lodTriangles": [
+        256,
+        40,
+        20
+      ],
+      "sha256": "887d790e9ba9d00bf27d36ddee8c0dbf2dc9d7352ab89d730274053b0ff8bb94"
+    },
+    {
+      "name": "Pebbles",
+      "lodTriangles": [
+        384,
+        40,
+        20
+      ],
+      "sha256": "adbdb4ce6114552d03852dfa43dd4a6b507c1bdf495526f58182d9a7235c2ae3"
+    },
+    {
+      "name": "WorkerB",
+      "lodTriangles": [
+        916,
+        292,
+        146
+      ],
+      "sha256": "e3d0080357f91e630f7c91a9cb682cab27265d40c9e185c6af29277e663b90b9"
+    },
+    {
+      "name": "WarehouseSite",
+      "lodTriangles": [
+        256,
+        224,
+        112
+      ],
+      "sha256": "7b94aeec88a468c2303095a65b4c94bf1edf3fadaf4c89461f70601360eb445a"
+    },
+    {
+      "name": "WarehouseFrame",
+      "lodTriangles": [
+        352,
+        256,
+        128
+      ],
+      "sha256": "8188a6a543f70199ee81a81aa41710a0cd902191a7305a02697934bef86c4c25"
+    },
+    {
+      "name": "BunkhouseSite",
+      "lodTriangles": [
+        256,
+        224,
+        112
+      ],
+      "sha256": "4684358fbca742e3fe5908d6fb374f657c50aa8e9c5e4d7fefbaece76804e550"
+    },
+    {
+      "name": "BunkhouseFrame",
+      "lodTriangles": [
+        352,
+        256,
+        128
+      ],
+      "sha256": "3056b370fb5972df2248a24bdfe9aa207d5b7bcb622200f5ed3f87fc0c729d97"
+    },
+    {
+      "name": "OreMineSite",
+      "lodTriangles": [
+        216,
+        184,
+        92
+      ],
+      "sha256": "6d994f1f39a11a34d036419b215082012fb6eac503b0a84d0e00ab659d9b13bf"
+    },
+    {
+      "name": "OreMineFrame",
+      "lodTriangles": [
+        268,
+        204,
+        102
+      ],
+      "sha256": "a2dd72158c0701af14b7c11346b2970cf532b0d238c99bc7b0713893a940fc52"
+    },
+    {
+      "name": "SteelworksSite",
+      "lodTriangles": [
+        216,
+        184,
+        92
+      ],
+      "sha256": "6f95aecdf75f10d7b6499fdb0c4a60b11ff6afe5dcb3f5be4d4505c27abcc8ad"
+    },
+    {
+      "name": "SteelworksFrame",
+      "lodTriangles": [
+        304,
+        224,
+        112
+      ],
+      "sha256": "c52653071599ee782efe3873a9c84239f08fd4618303cd3c32edf41deb3d6d39"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "presetId": "m0-endurance-v2",
+  "seeds": [
+    0,
+    1,
+    2,
+    42,
+    1337,
+    65535,
+    20261101,
+    2147483647,
+    2147483648,
+    4294967295
+  ],
+  "ticks": 18000,
+  "dailyInterval": 600,
+  "protocol": "Standalone baseline and FPS/speed/save variant; compare actual reports"
+}

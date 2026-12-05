@@ -1,0 +1,11 @@
+{
+  "display.1440": "2560 × 1440",
+  "display.vsync": "Vertical sync (VSync)",
+  "display.on": "On",
+  "display.off": "Off",
+  "display.frameLimit": "Frame limit",
+  "display.unlimited": "Unlimited",
+  "display.fps": "{0} FPS",
+  "display.capHint": "The FPS limit applies with VSync off. With VSync on, the monitor sets the rate. F3 shows diagnostics.",
+  "display.overlay": "FPS: {0:F1} · frame: {1:F2} ms\np99: {2:F2} ms · up to 600 frames\nVSync: {3} ({4}) · {5:F2} Hz\n{6} × {7} · {8}"
+}

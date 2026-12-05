@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>VectorLogistics.LeaderboardWorker</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/VectorLogistics/Core/**/*.cs" />
+    <Compile Include="../../Assets/VectorLogistics/Infrastructure/Persistence/*.cs" />
+    <Compile Include="../../Assets/VectorLogistics/Infrastructure/Replay/*.cs" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+  </ItemGroup>
+</Project>

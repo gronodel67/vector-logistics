@@ -1,0 +1,535 @@
+{
+  "name": "M0Controls",
+  "maps": [
+    {
+      "name": "Director",
+      "id": "3e607599-6613-0ba3-3b39-27552f825246",
+      "actions": [
+        {
+          "name": "Pan",
+          "type": "Value",
+          "id": "ff2fed4f-23ba-7536-bf24-ff2224b2628f",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Rotate",
+          "type": "Value",
+          "id": "e9b1eb17-784c-b8f9-9af5-7f4049a0d62e",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Zoom",
+          "type": "Value",
+          "id": "eef31ee5-3ac2-ed2f-73fe-d98233527041",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Orbit",
+          "type": "Button",
+          "id": "e44dcfd9-98a3-47b6-0ef9-16926ac9c488",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "PointerDelta",
+          "type": "Value",
+          "id": "b5e1fbed-e102-641f-b464-faad19c8c357",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Pause",
+          "type": "Button",
+          "id": "a9653914-7ded-70d6-c2fe-f38dd36f6853",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Speed1",
+          "type": "Button",
+          "id": "2cb13dab-1829-38be-8009-919ff3a00bca",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Speed2",
+          "type": "Button",
+          "id": "9bd62912-47bd-0c55-151c-82bee60bba96",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Speed4",
+          "type": "Button",
+          "id": "01224142-d636-54a8-2ff0-141dad67a93b",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "OpenBuild",
+          "type": "Button",
+          "id": "e04fcdf6-8195-013d-cd83-a7b52307fe18",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Confirm",
+          "type": "Button",
+          "id": "97bae725-536b-2ec2-6aa6-fbca2a3fd3ed",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Cancel",
+          "type": "Button",
+          "id": "b5bb9251-80a9-752e-62a4-ec08057a0bb8",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Save",
+          "type": "Button",
+          "id": "3bac48f7-c046-bdef-5032-2ab838ddb529",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "RotateBuilding",
+          "type": "Button",
+          "id": "86db9a2d-026a-2e83-35ca-db7787995038",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Drag",
+          "type": "Button",
+          "id": "ad790fe0-48ac-f7ad-98ed-ea4f827af03d",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Interact",
+          "type": "Button",
+          "id": "43ca815c-72c5-115d-4226-59f58143ae18",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "FocusEntrance",
+          "type": "Button",
+          "id": "91b5104c-9fb5-47a2-8980-1ad9bf6726e0",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "FrameOverlay",
+          "type": "Button",
+          "id": "9a79e005-ee6a-3479-cc25-f8785c3a9761",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "ZoomIn",
+          "type": "Button",
+          "id": "b2088351-b200-02fe-802c-6535f05c1851",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "ZoomOut",
+          "type": "Button",
+          "id": "d5968498-f780-6b22-cadc-9c8d39c74b1c",
+          "expectedControlType": "",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "2DVector",
+          "id": "e7cc0b21-6b74-ed53-745f-a4ba1b158b14",
+          "path": "2DVector",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "Up",
+          "id": "899fb16f-91f5-107e-5a07-0b4c1daaaab3",
+          "path": "<Keyboard>/w",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Down",
+          "id": "84e4a29b-0865-5b01-9ed6-66dc1b6c107a",
+          "path": "<Keyboard>/s",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Left",
+          "id": "6c6b0d53-ce2a-1b8d-d78a-1187e4c6483a",
+          "path": "<Keyboard>/a",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Right",
+          "id": "cb9518c8-52fe-2473-b59d-17a673f16faf",
+          "path": "<Keyboard>/d",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "2DVector",
+          "id": "249eca26-6a0f-bb01-bccb-8aa90beb85fb",
+          "path": "2DVector",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "Up",
+          "id": "2719e710-e966-e3c5-7bce-d36a50071623",
+          "path": "<Keyboard>/upArrow",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Down",
+          "id": "786b7f34-0b32-9a0e-faf6-bacaa2906d60",
+          "path": "<Keyboard>/downArrow",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Left",
+          "id": "8cecef28-0ed3-1e07-fdab-1a060453459d",
+          "path": "<Keyboard>/leftArrow",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Right",
+          "id": "16da0ad0-e3b9-2484-6b08-6776eef14a87",
+          "path": "<Keyboard>/rightArrow",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pan",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "1DAxis",
+          "id": "efc898e7-c673-468c-fbea-f362870339fa",
+          "path": "1DAxis",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Rotate",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "Negative",
+          "id": "fb13df69-45a9-8060-f5e5-987c9931574e",
+          "path": "<Keyboard>/q",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Rotate",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Positive",
+          "id": "43dd70aa-b61e-64fa-630c-7843a00c076b",
+          "path": "<Keyboard>/e",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Rotate",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "",
+          "id": "5c7a1514-2941-4834-4092-640a25db3991",
+          "path": "<Mouse>/scroll/y",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Zoom",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "0baf5cdc-e7fd-d1a6-7c8b-cf0c5a4d71fa",
+          "path": "<Mouse>/middleButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Orbit",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "6832fe86-29b8-5f5d-9ff5-f6a0c68b8b5d",
+          "path": "<Mouse>/delta",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "PointerDelta",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "4bd6495f-3026-fb4b-1afc-e02f89ff3591",
+          "path": "<Keyboard>/space",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Pause",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "51da9c71-7bea-1cd2-dca9-1d0f8026af7f",
+          "path": "<Keyboard>/1",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Speed1",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "3a3d2e6c-b438-9ba2-4523-3c72c43e068a",
+          "path": "<Keyboard>/2",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Speed2",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "5325de86-cecb-9202-7123-0dc89595aff0",
+          "path": "<Keyboard>/4",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Speed4",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "d082b72a-cd4c-9e65-8157-a3ce664793c4",
+          "path": "<Keyboard>/b",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "OpenBuild",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "8f082358-2896-f19c-88b2-8cc66d20ce3c",
+          "path": "<Keyboard>/enter",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Confirm",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "2442109f-001b-1759-2735-44fb145474b8",
+          "path": "<Keyboard>/escape",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Cancel",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "ffdb4ca5-2c67-e62a-6858-366ceb6ecf00",
+          "path": "<Keyboard>/f5",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Save",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "1ba7db3b-be7e-2fc4-24ee-b344585f4cc5",
+          "path": "<Keyboard>/r",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "RotateBuilding",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "4a7ffda1-5bae-a92d-b31d-4c79e2bcbe97",
+          "path": "<Mouse>/rightButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Drag",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "9f5d85a6-41ed-0e9a-56c4-53b2a7764bc0",
+          "path": "<Mouse>/leftButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Interact",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "61fa92d9-b425-4daa-95b3-a697437db135",
+          "path": "<Keyboard>/home",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "FocusEntrance",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "786fdd7a-42aa-7cc8-4937-4cb0099b77cc",
+          "path": "<Keyboard>/f3",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "FrameOverlay",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "2d524599-ba3e-071b-de53-da174caf8b83",
+          "path": "",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "ZoomIn",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "f795049a-c3c2-9bc3-ca22-6a7e9acdc117",
+          "path": "",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "ZoomOut",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

@@ -1,0 +1,32 @@
+{
+  "models": {
+    "method": "Original procedural geometry, exported with Blender 5.2.2 LTS",
+    "source": "generate.py",
+    "license": "CC0-1.0"
+  },
+  "images": {
+    "method": "Built-in Image Gen, four original generations",
+    "prompts": "image-prompts.json",
+    "sources": [
+      {
+        "path": "illustrations/coop.png",
+        "sha256": "5556164ee015616e15bc89d1e5db1a8448d6e043afbd31ad3d75c807d0d12512"
+      },
+      {
+        "path": "illustrations/hero.png",
+        "sha256": "fa1e650ba785bfc93abc331238934fe31477a0a448651888c09ef2b3e33ada88"
+      },
+      {
+        "path": "illustrations/market.png",
+        "sha256": "5908bce5d20959600db239705f50ff98983ed530271b6a7eece74d7648c4d1f5"
+      },
+      {
+        "path": "illustrations/resources.png",
+        "sha256": "9ff8e07c14a4355cd600f633241cb09690ddf47f300bcaeb738c1213c5064f7c"
+      }
+    ],
+    "postprocess": "scripts/ux/export-images.py",
+    "license": "Original project-generated assets; no third-party game art"
+  },
+  "font": "Inter, OFL-1.1"
+}

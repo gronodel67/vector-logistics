@@ -1,0 +1,998 @@
+{
+  "blender": "5.3.0",
+  "baseModels": [
+    {
+      "model": "Camp",
+      "triangles": 2496,
+      "sha256": "599664e1b2cdd090f6640af65a8912ba8677b28ffd6911eb42dff417e1a0237d"
+    },
+    {
+      "model": "Warehouse",
+      "triangles": 2904,
+      "sha256": "431dc9e11b351e7eb22928737e56df1b25d361c20f734c5cd1f8444b7d851ea5"
+    },
+    {
+      "model": "Bunkhouse",
+      "triangles": 2192,
+      "sha256": "40e39d720f1f219394234ab30d676f5f5d5174efcef03eccb12da460c63b101b"
+    },
+    {
+      "model": "OreMine",
+      "triangles": 5664,
+      "sha256": "0d84876883fcad6997db725ba4b22673c97fa4e48ef41b3fd34f88b5c09ec1ea"
+    },
+    {
+      "model": "Steelworks",
+      "triangles": 3564,
+      "sha256": "af6b8accc442b0b8e39fdef55fa43e7d734dc9e3b7d31e1858b688e30c3b3faa"
+    },
+    {
+      "model": "Truck",
+      "triangles": 21950,
+      "sha256": "f53f2733abbf7901d6c352e6b512b5f52ec023e0a02d026c6e54256cb1c9e55a"
+    },
+    {
+      "model": "ConstructionMachine",
+      "triangles": 6920,
+      "sha256": "61f5f20ca2b01c481a911e0d74d5b19dcc510159d41647484a0ce9560bd0072e"
+    },
+    {
+      "model": "Worker",
+      "triangles": 4576,
+      "sha256": "f89a9c410bb0c97212a33cce00f136fc1da97485ba99411e383755012a95f0b4"
+    },
+    {
+      "model": "RecruitmentBus",
+      "triangles": 15208,
+      "sha256": "f156222efe7fc56407abc12c714a2e0e9b232c4bbab9d47d35b46329ca69cdad"
+    },
+    {
+      "model": "Road",
+      "triangles": 60,
+      "sha256": "92cda1861980ce7acad409cbc67f81d42ea4e72e36c51c5eacfda53e77568542"
+    },
+    {
+      "model": "CargoMarker",
+      "triangles": 212,
+      "sha256": "373e1da062cda7eb6a79162fd2bf8cfc576405ff9b904b81e780065417f32893"
+    },
+    {
+      "model": "Tree",
+      "triangles": 9900,
+      "sha256": "2b6b85fc3917163411a7ff05d9b38d98f06f42381e076151507a70fe1be1f784"
+    },
+    {
+      "model": "Site",
+      "triangles": 468,
+      "sha256": "477b921b23e99bdb2f202a43fa5a6fcbff5531ad88ae31d1ffcd67ef91d3ce5d"
+    },
+    {
+      "model": "Frame",
+      "triangles": 656,
+      "sha256": "65d0252fd8308a0de8ba4550d7be6b7b887e35ccf7d50b41f700df42476472df"
+    },
+    {
+      "model": "ExternalGate",
+      "triangles": 1036,
+      "sha256": "0090dadc99a8ba3a7831ff342c18c497b1fe092d5e6bd10ed9c2574b6f4df9ec"
+    },
+    {
+      "model": "OreMarker",
+      "triangles": 5760,
+      "sha256": "15fe51479cc2d33ce0476422686eb7bb43eebda3252d67f7fea7b0d16d55e5ac"
+    },
+    {
+      "model": "CoalMarker",
+      "triangles": 320,
+      "sha256": "1e020111cfa8fe78d2769673068956508fa4cc6e5b5d315ed4ae0fa12b54dee2"
+    },
+    {
+      "model": "SteelMarker",
+      "triangles": 96,
+      "sha256": "dd8e36d4562615c9c8fa9f9c02bc3d1499c37214f6b80ee3210f34c2fc2d726b"
+    },
+    {
+      "model": "BoardsMarker",
+      "triangles": 132,
+      "sha256": "f1a95634ddef3a95e93b909a6f64a3b1a858781d3e49df954f886a3751273cc6"
+    },
+    {
+      "model": "TreeBroad",
+      "triangles": 11212,
+      "sha256": "220d778e6e56166cbf47a0afa6e0b9d301194cfe893f1bb7e1debda13230e18c"
+    },
+    {
+      "model": "TreePine",
+      "triangles": 27724,
+      "sha256": "0248bd1619d5310c871eeb005d86347613facbd64bfef820843b92395ef30cc0"
+    },
+    {
+      "model": "RockA",
+      "triangles": 2304,
+      "sha256": "45732acf316f95ef8d3854651f644bc926c00df51866a8be344f149e49ded41f"
+    },
+    {
+      "model": "RockB",
+      "triangles": 2304,
+      "sha256": "5290ad52f9aae0fb73c074e2b5ce146ecd41fc4f5f94a25d1b25624091e6f14c"
+    },
+    {
+      "model": "RockC",
+      "triangles": 2304,
+      "sha256": "c9f32f28e35e8e2322b97d00c6f14ed072b68b48fc38e1d0ec21e7d6e3fcd87b"
+    },
+    {
+      "model": "TreeLarch",
+      "triangles": 29548,
+      "sha256": "a448bbd38f323bc3b87d1965bdfc430324af55db61293612c05203b1a789daee"
+    },
+    {
+      "model": "TreeAspen",
+      "triangles": 8756,
+      "sha256": "07ec6e9285d0cc794d01d162d912ef46b62332ce2b5ae76c943c9c12fbce5454"
+    },
+    {
+      "model": "TreeWillow",
+      "triangles": 13584,
+      "sha256": "36547398624351bab92796d3cb403ec4da7c49fabf8ad0c8a38e0cee4de382c1"
+    },
+    {
+      "model": "Grass",
+      "triangles": 240,
+      "sha256": "06796cdfeaa9cb502391a46bb5287204af2591b1b52fd0c4a10d8e1930a0faea"
+    },
+    {
+      "model": "DryGrass",
+      "triangles": 240,
+      "sha256": "9ac01e17501c06aefe3abff452bac73b77c56af461525b2e012848e749727c2e"
+    },
+    {
+      "model": "Clover",
+      "triangles": 144,
+      "sha256": "84c299390c15d7047f00481d2fb6bc58af3c690c9b4fa74b3520e6de3cf77d13"
+    },
+    {
+      "model": "Fern",
+      "triangles": 280,
+      "sha256": "9781462f951b1c9876f018b45b6a66c6a7b8d370391ddf5ea69950bfab08a68b"
+    },
+    {
+      "model": "Flowers",
+      "triangles": 828,
+      "sha256": "9e302187def40221d7687aa5531cab3c48d3f9be50aefa40c58619b8c93b888b"
+    },
+    {
+      "model": "Reeds",
+      "triangles": 772,
+      "sha256": "f7e5d918f653cdc0bb637b7a124d9cf9cf767627066b3520c95e8278db9e572f"
+    },
+    {
+      "model": "Shrub",
+      "triangles": 4608,
+      "sha256": "5e6b8618554c966f6abc058dc2a015c2e3a561f229478cb8dd31fe54b0f525e5"
+    },
+    {
+      "model": "Pebbles",
+      "triangles": 384,
+      "sha256": "9df9c51938e7a3852d3c93d8e02593bad40a036ac13e6bd3539364b127bc75a3"
+    },
+    {
+      "model": "WorkerB",
+      "triangles": 4576,
+      "sha256": "ff90015ae21a3586c8bff83d6348abc3791679043716acd418340e6ae55ce341"
+    },
+    {
+      "model": "WarehouseSite",
+      "triangles": 960,
+      "sha256": "82b2cb5f0f4644da279986b31fbe5eb064852949adfcba2465305e40b53e7fd0"
+    },
+    {
+      "model": "WarehouseFrame",
+      "triangles": 1344,
+      "sha256": "e73b42ef855dbc6209629da89c99718000fc9805bc9a420bd087b5a8e3a87ffd"
+    },
+    {
+      "model": "BunkhouseSite",
+      "triangles": 960,
+      "sha256": "702c1ec57f53892ea291b0e1db6e44ef9095b70f70cda104bd5ac6184cf9503e"
+    },
+    {
+      "model": "BunkhouseFrame",
+      "triangles": 1344,
+      "sha256": "b62465e75a899d5752f7d949d1bdad5eeb2270ddef22b307706bc371267982dc"
+    },
+    {
+      "model": "OreMineSite",
+      "triangles": 808,
+      "sha256": "95d7b5e5283b417381d28aacc4e2421222e134df2c33ecb57c780d1ee2b7306c"
+    },
+    {
+      "model": "OreMineFrame",
+      "triangles": 1004,
+      "sha256": "14b7a48e6bf1249507920c8f526de8adbc6b40de05724f4bf7f0e4685f34390b"
+    },
+    {
+      "model": "SteelworksSite",
+      "triangles": 808,
+      "sha256": "95d7b5e5283b417381d28aacc4e2421222e134df2c33ecb57c780d1ee2b7306c"
+    },
+    {
+      "model": "SteelworksFrame",
+      "triangles": 1080,
+      "sha256": "61e642039a96040b3c7dd2af0e55d66c1c67ef4b7c8f14eabe60ee7f7ce064cd"
+    }
+  ],
+  "motionSha256": "b2babb3d2a344908c66ac63f7673828cf11a9c90b56fde95084cee8c1245266d",
+  "networkModels": [
+    {
+      "model": "Freight_bed_False_False",
+      "triangles": 2068,
+      "sha256": "7bce4a39ceebbb42b53680c90d64e811685902a38e9439e48b714d97fa594ff1"
+    },
+    {
+      "model": "Freight_bed_False_True",
+      "triangles": 2068,
+      "sha256": "459b087fbb266150f35e1d99aa379ca317de21c2b613cc04ecac2ed2ec9f2590"
+    },
+    {
+      "model": "Freight_bed_True_False",
+      "triangles": 2068,
+      "sha256": "2fdbc27ca4998a52eb61285f6b3085d691cf78afe8d354e417719e28d2a1f028"
+    },
+    {
+      "model": "Freight_bed_True_True",
+      "triangles": 2068,
+      "sha256": "2fdbc27ca4998a52eb61285f6b3085d691cf78afe8d354e417719e28d2a1f028"
+    },
+    {
+      "model": "Freight_body_False_False_False",
+      "triangles": 2068,
+      "sha256": "f6fb12069bfcc6198d6b46b8fad50ec90fc0813db479d5b55e88a050db635493"
+    },
+    {
+      "model": "Freight_body_False_True_False",
+      "triangles": 2068,
+      "sha256": "ab9200fa11abf049692694610590458e2708ea8cd9a355fd0850a78d9f2d0f6d"
+    },
+    {
+      "model": "Freight_body_True_False_False",
+      "triangles": 2444,
+      "sha256": "96de1712b0b6bb6dcb9d7ab7f36c536a628e0fadf98f69138f296136141b2737"
+    },
+    {
+      "model": "Freight_body_True_True_False",
+      "triangles": 2444,
+      "sha256": "96de1712b0b6bb6dcb9d7ab7f36c536a628e0fadf98f69138f296136141b2737"
+    },
+    {
+      "model": "Freight_station_0_False_False",
+      "triangles": 2444,
+      "sha256": "0f174717cdcb2bff27e5ba4fec92ec4c6c67b77dc340e33ddc4a320e21740651"
+    },
+    {
+      "model": "Freight_station_0_False_True",
+      "triangles": 2444,
+      "sha256": "adbc1b7f3e0dd95d7f11eb5fb1cf125ae4701fe05ce74a5bef0216248c91605b"
+    },
+    {
+      "model": "Freight_station_1_False_False",
+      "triangles": 3008,
+      "sha256": "448723ec4bea24a894126652d16dd0eff7eb9f57a20f16edd680fa81ec429a68"
+    },
+    {
+      "model": "Freight_station_1_False_True",
+      "triangles": 3008,
+      "sha256": "1bf1b0424a727a9fb4e0fa92cbe522de386e61cfb40c4ece28398da74558ebdf"
+    },
+    {
+      "model": "Freight_station_2_False_False",
+      "triangles": 5640,
+      "sha256": "8ea25f37ba8ecd01bca0228a18cde17ffbb6951d1387cad010b3f8490831260e"
+    },
+    {
+      "model": "Freight_station_2_False_True",
+      "triangles": 5640,
+      "sha256": "41ec8f5291e008a4fd6fd166425ae9631f8244cd1cb87ab0a8f1ec8b5fcc85ba"
+    },
+    {
+      "model": "Freight_wheel_False_False",
+      "triangles": 1332,
+      "sha256": "d648636dea983a2aaa03b7e4305f61eaca7d379dae3eaf5981fad4ece6b6eaca"
+    },
+    {
+      "model": "Freight_wheel_True_False",
+      "triangles": 1332,
+      "sha256": "7e1edab11425d3567c76ae4afa3c5e5156ea7e7b6660fc27e5916cff87352fcb"
+    },
+    {
+      "model": "Industry_ChemicalPlant_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_ChemicalPlant_Ready_False",
+      "triangles": 1980,
+      "sha256": "b4ad3f3429cb532c11f58761b7c022fb1c77b657bbaf51ce9279090b5d7f1604"
+    },
+    {
+      "model": "Industry_ChemicalPlant_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Industry_CoalMine_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_CoalMine_Ready_False",
+      "triangles": 1880,
+      "sha256": "ff0213023ba54aead61914f86270b8e193d77b35fa39ea52bd2bf60bfd44b547"
+    },
+    {
+      "model": "Industry_CoalMine_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Industry_FurnitureFactory_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_FurnitureFactory_Ready_False",
+      "triangles": 1692,
+      "sha256": "3ecba914f544e93af416eabcea301203a0691d0fb8b42d8042d4e0b74248f0a9"
+    },
+    {
+      "model": "Industry_FurnitureFactory_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Industry_LoggingCamp_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_LoggingCamp_Ready_False",
+      "triangles": 3220,
+      "sha256": "027bb99e5cf4b6e3a255c4c5373fe27c6385404f7bfac80bef84e326a3c5dd3a"
+    },
+    {
+      "model": "Industry_LoggingCamp_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Industry_OilField_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_OilField_Ready_False",
+      "triangles": 2168,
+      "sha256": "8c83a7131dd178cf8d94b4a886f0dc79d761adb7366bdc67aada1433e3d544ca"
+    },
+    {
+      "model": "Industry_OilField_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Industry_PartsPlant_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_PartsPlant_Ready_False",
+      "triangles": 1692,
+      "sha256": "0c2ce18abf3f742846bd54d8b1523da094dd852b03dd1df686dfb81dd5c49b65"
+    },
+    {
+      "model": "Industry_PartsPlant_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Industry_Refinery_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_Refinery_Ready_False",
+      "triangles": 1980,
+      "sha256": "af0c90d7c09b538aafb292130dd1411b8c5f989314a67598f88dfeb427b84cd0"
+    },
+    {
+      "model": "Industry_Refinery_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Industry_Sawmill_Frame_False",
+      "triangles": 1692,
+      "sha256": "c6a0721f989e8f91fc1b7b071ee8dce0f020e54755843571125a40ea3f99dbf2"
+    },
+    {
+      "model": "Industry_Sawmill_Ready_False",
+      "triangles": 1692,
+      "sha256": "703c8c8d5572c04da95ec06ca9a6fc4c918b67aac5c7051781ded72e39f04592"
+    },
+    {
+      "model": "Industry_Sawmill_Site_False",
+      "triangles": 1128,
+      "sha256": "7f6733e4f6f8df4c4ac7cd1f623ca9ea1aedc635b7495749e5850f5426400858"
+    },
+    {
+      "model": "Link_12_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "7479977fcc20860039afcd82553debab0f0f6a54ea57312f3fb77c5fa70e3b9c"
+    },
+    {
+      "model": "Link_12_True_False_1_False_False",
+      "triangles": 6768,
+      "sha256": "63f56007f41bfc4d9b15a19bde1c024f31729f303d37d4a49a2723035828cb4c"
+    },
+    {
+      "model": "Link_12_True_False_2_False_False",
+      "triangles": 7896,
+      "sha256": "a04ebd80f5162e65449ca6b12d303094cd5404c658beeb7b2eb08072a3c3da71"
+    },
+    {
+      "model": "Link_12_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "281e61fc434801f0311fedbd5367ebfad70b093dd60cdc49f51b66dab9edf699"
+    },
+    {
+      "model": "Link_12_True_True_1_False_False",
+      "triangles": 6768,
+      "sha256": "f09b6dd3b70ea553c84edb73802e125fc7c532bd4e22176a7ae311e24fb719dd"
+    },
+    {
+      "model": "Link_12_True_True_2_False_False",
+      "triangles": 11468,
+      "sha256": "5cb6d0b5ebe5ff74e50b7d58c75078fd2e9dcc36d6ad8fd0b535a754189020eb"
+    },
+    {
+      "model": "Link_16_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "3ada88988468afad910b0a25e503b43373b1cbea000c2a9a9dd89333165f775c"
+    },
+    {
+      "model": "Link_16_True_False_1_False_False",
+      "triangles": 8272,
+      "sha256": "c98d7776a8a01a45bee85b533566db5925b4f96b1d32cfa58d34e937b68fa491"
+    },
+    {
+      "model": "Link_16_True_False_2_False_False",
+      "triangles": 9776,
+      "sha256": "077d864a5dd02a6fc55b1bd7ace70b147086a8fcffa264972d38deca27a5557e"
+    },
+    {
+      "model": "Link_16_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "12c3009c4d33d46bbda7e819fa54f46ca4517ea10a6e65229234c98865e4e6b1"
+    },
+    {
+      "model": "Link_16_True_True_1_False_False",
+      "triangles": 8272,
+      "sha256": "3e884d271b3eb1affe90c38ca4e7d675c7b1cd546440e3ff52dad2218b3ebd70"
+    },
+    {
+      "model": "Link_16_True_True_2_False_False",
+      "triangles": 14288,
+      "sha256": "c0f5a8319c95cc9641e046447f8c5e73752c8998a076f6b1b3b352c12e8ababc"
+    },
+    {
+      "model": "Link_20_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "5acc1f8807e35ffce7a5120618717ea525da8831bdb46ed29f6c152b25b38c3e"
+    },
+    {
+      "model": "Link_20_True_False_1_False_False",
+      "triangles": 9776,
+      "sha256": "5fa20b8c96a2f5c60930808a09dbcb9d9a543ef3737b0c1c64389e87ae97488c"
+    },
+    {
+      "model": "Link_20_True_False_2_False_False",
+      "triangles": 11656,
+      "sha256": "9a35556cff7b27359723b12c0f84dae5e7a91e9b517cc2eeadae499b1e8d6b2d"
+    },
+    {
+      "model": "Link_20_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "99ad3b77ff6ac674ea304312f51422b28396090243133fa38249a8724b6400c1"
+    },
+    {
+      "model": "Link_20_True_True_1_False_False",
+      "triangles": 9776,
+      "sha256": "e22ce3d987356a578fe5160e15bc68b7ab08821e0309ee32a3c47f1b1ce11562"
+    },
+    {
+      "model": "Link_20_True_True_2_False_False",
+      "triangles": 17108,
+      "sha256": "73bbca7e620e1c68defbca8e6e99ba3ba2737c17f9bc79b2d1268a23aa78abf5"
+    },
+    {
+      "model": "Link_24_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "4166f086a4e6654ae4ad42c0e05e77d61b142260c0a6eb357661cf3598b7e699"
+    },
+    {
+      "model": "Link_24_True_False_1_False_False",
+      "triangles": 11280,
+      "sha256": "ee93903f65085b7d2614e9945531fe7ed7d55c868a37ade350c7b39e8cebb94e"
+    },
+    {
+      "model": "Link_24_True_False_2_False_False",
+      "triangles": 13536,
+      "sha256": "5adfa99b098ef6df54d4c47c36072d05578f193f8e510b6e5d756a192536d0e8"
+    },
+    {
+      "model": "Link_24_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "f89f2f756e7517f05ba1b30a349b432df955bd0252a8f4d2593384d58ccdb56f"
+    },
+    {
+      "model": "Link_24_True_True_1_False_False",
+      "triangles": 11280,
+      "sha256": "50d60cc2451a4b6b1557e0a61cae65735a2860c91db2f14698c31040978f3773"
+    },
+    {
+      "model": "Link_24_True_True_2_False_False",
+      "triangles": 20116,
+      "sha256": "1e9880fbd1b2be70b422ffbb4a05deae418c8047b6667c952b76dc69c288284b"
+    },
+    {
+      "model": "Link_28_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "76459041c541ceceaf69e2355ab2303f84bde031ea6d0c7c097540822770860e"
+    },
+    {
+      "model": "Link_28_True_False_1_False_False",
+      "triangles": 12784,
+      "sha256": "ba2e22c35a4118b09d4bab26ea81a9a7bc0e7cb3326c92f8ed53a8b091947f3a"
+    },
+    {
+      "model": "Link_28_True_False_2_False_False",
+      "triangles": 15416,
+      "sha256": "3693bb3f4580ed3da9ab253ec0ddd95cc9328953ef4a5623ac75c15195e3bfcb"
+    },
+    {
+      "model": "Link_28_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "c5cc59fd03fadc47b691031e0155849531370ce303e2ec15329b7adb8c1a5e07"
+    },
+    {
+      "model": "Link_28_True_True_1_False_False",
+      "triangles": 12784,
+      "sha256": "8a562b33afb98d2b5ea4f66d4528339e242c10900379818e9d36b9cb65f03aaa"
+    },
+    {
+      "model": "Link_28_True_True_2_False_False",
+      "triangles": 22936,
+      "sha256": "238b929189f936081b765cac8c76e1ce7398231a5161cfb576e5dac6d1825d38"
+    },
+    {
+      "model": "Link_32_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "beea1cd7744b121c5972f631a20457e2663def609e7a821800168378def89645"
+    },
+    {
+      "model": "Link_32_True_False_1_False_False",
+      "triangles": 14288,
+      "sha256": "ecdb88ec068711c76ef065f94fad09b1bc757f7ec1461b74ad39a8471e30e310"
+    },
+    {
+      "model": "Link_32_True_False_2_False_False",
+      "triangles": 17296,
+      "sha256": "6fa08ac9f9d5cedbc7147862e57b4dddf8f00bda54b47c61031efdee07d4c2a8"
+    },
+    {
+      "model": "Link_32_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "554a6fe9b44ed4bf96eb6959c5a2af26490d069148ed1a343e5b60ffe7f65831"
+    },
+    {
+      "model": "Link_32_True_True_1_False_False",
+      "triangles": 14288,
+      "sha256": "dcdfa7a1155c5f790df1ee9246d4170c262f32ace0721e2910bd1996cb37d9a7"
+    },
+    {
+      "model": "Link_32_True_True_2_False_False",
+      "triangles": 25756,
+      "sha256": "950411e0915167b088f6bfaac0b97dcf1104b92f9befc8fe1d730989aba4176b"
+    },
+    {
+      "model": "Link_36_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "0942059322a99653d6200bfa164e32b4368004d085646e0f74b3608be8838f77"
+    },
+    {
+      "model": "Link_36_True_False_1_False_False",
+      "triangles": 15792,
+      "sha256": "2d5acf28a0572c43ac43703b48d694b9c53b67749a6fc98eba588dfa5d9d65ed"
+    },
+    {
+      "model": "Link_36_True_False_2_False_False",
+      "triangles": 19176,
+      "sha256": "f9b05af74cec2f114f3b103c3e68f7aa2d42c3f37765009058d650ebc8bb03ee"
+    },
+    {
+      "model": "Link_36_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "7f913b4b60c9f3d4ad7bdd818d76e9089e91bcbfe7128c6bf8f6ab23fe027c6d"
+    },
+    {
+      "model": "Link_36_True_True_1_False_False",
+      "triangles": 15792,
+      "sha256": "935801846e8d4ebd6c77864d98e85dcc9a751cbf122c9815f30c6ff77d34af86"
+    },
+    {
+      "model": "Link_36_True_True_2_False_False",
+      "triangles": 28764,
+      "sha256": "bac97c2a4cb516578ae512f127c3b35affff66341a83976dfed41538ba12a9da"
+    },
+    {
+      "model": "Link_4_False_False_0_False_False",
+      "triangles": 752,
+      "sha256": "d4e1974e60dfbc99345246432f5ec80e966c5c6f6d4c192efe0dcc7d3201c95a"
+    },
+    {
+      "model": "Link_4_False_False_0_True_False",
+      "triangles": 752,
+      "sha256": "d4e1974e60dfbc99345246432f5ec80e966c5c6f6d4c192efe0dcc7d3201c95a"
+    },
+    {
+      "model": "Link_4_False_False_1_False_False",
+      "triangles": 376,
+      "sha256": "5ad663edeefdfe95af2d0d8cbee279c6ea81903e5d29b91064c6d832b2052fba"
+    },
+    {
+      "model": "Link_4_False_False_1_True_False",
+      "triangles": 376,
+      "sha256": "5ad663edeefdfe95af2d0d8cbee279c6ea81903e5d29b91064c6d832b2052fba"
+    },
+    {
+      "model": "Link_4_False_False_2_False_False",
+      "triangles": 752,
+      "sha256": "0262dfef907af531c608f996887224d9fba7e61adc16965129016c5ff5193782"
+    },
+    {
+      "model": "Link_4_False_False_2_True_False",
+      "triangles": 1504,
+      "sha256": "d64ed59fd8bb3152eee9919e6bcd03bdb2a9dcb468532aa966b8db841332ea9d"
+    },
+    {
+      "model": "Link_4_False_True_0_False_False",
+      "triangles": 752,
+      "sha256": "4fcc983e98b43a26752e9adf72dd045b8b5d81df331a2ff17d61f8e77d37cc54"
+    },
+    {
+      "model": "Link_4_False_True_0_True_False",
+      "triangles": 752,
+      "sha256": "4fcc983e98b43a26752e9adf72dd045b8b5d81df331a2ff17d61f8e77d37cc54"
+    },
+    {
+      "model": "Link_4_False_True_1_False_False",
+      "triangles": 376,
+      "sha256": "532ca96e3bae36cfa287607cf2ba46562796b152a8e8f194ac92e2d395925799"
+    },
+    {
+      "model": "Link_4_False_True_1_True_False",
+      "triangles": 376,
+      "sha256": "532ca96e3bae36cfa287607cf2ba46562796b152a8e8f194ac92e2d395925799"
+    },
+    {
+      "model": "Link_4_False_True_2_False_False",
+      "triangles": 2256,
+      "sha256": "983a4c5138b43287d12b68d066a9dae3ceba8d740173d9d313accd7a45a062f2"
+    },
+    {
+      "model": "Link_4_False_True_2_True_False",
+      "triangles": 3008,
+      "sha256": "6be35db6ed5a23b2f16c7a4ae2865f05cc390b5c15038dc58ed51ec7287074a7"
+    },
+    {
+      "model": "Link_40_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "8aca826ad1a64804a931032d67a06bd61a641c7ff88fb00f42a17a2427dfac38"
+    },
+    {
+      "model": "Link_40_True_False_1_False_False",
+      "triangles": 17296,
+      "sha256": "5573bae5d917526adc9f38ef6ae07bc97c207fdbbfabd140255a2ee25b1bc5d2"
+    },
+    {
+      "model": "Link_40_True_False_2_False_False",
+      "triangles": 21056,
+      "sha256": "59f728d1a205d8ef07e59b6fb4da4807cea96e330c212c00131320d8935b1bb3"
+    },
+    {
+      "model": "Link_40_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "14ebe09f332191b2497fbb2fc0918ad37494080f423805892eec9f157efc2080"
+    },
+    {
+      "model": "Link_40_True_True_1_False_False",
+      "triangles": 17296,
+      "sha256": "628e663f2382721434b1ecf186e5adc38cd9d7175fe870675852a1ee9a6dd6b9"
+    },
+    {
+      "model": "Link_40_True_True_2_False_False",
+      "triangles": 31584,
+      "sha256": "e636388e8750ef85a69337303ccde6917841fb778c576359a6b7f449a2aefae6"
+    },
+    {
+      "model": "Link_44_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "20077028ac5d343d9b2e05c45b168af0790eaccf34b0e7181e2ce698250bfc1f"
+    },
+    {
+      "model": "Link_44_True_False_1_False_False",
+      "triangles": 18800,
+      "sha256": "ce55274d9675b38243dcbe77acc784986c3663cb72c75ec66b6cfbfaf7c15d4b"
+    },
+    {
+      "model": "Link_44_True_False_2_False_False",
+      "triangles": 22936,
+      "sha256": "739faba941748809f05da87f0388fb2e5663f7421e1d6235c06629b18edcf749"
+    },
+    {
+      "model": "Link_44_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "f29e1f7bfbf3dc063d0ef29e2e16d01c32b2ed91a30ecd24672266d819bdebc0"
+    },
+    {
+      "model": "Link_44_True_True_1_False_False",
+      "triangles": 18800,
+      "sha256": "186c51ffbb472ce5ba89b8848c671f0bb7e3d77be0b3e531de45a0248b6c6f49"
+    },
+    {
+      "model": "Link_44_True_True_2_False_False",
+      "triangles": 34404,
+      "sha256": "f1bd408a4b3a1c867e9b2b624946911978b928f376ab678446fa2a5e9882361d"
+    },
+    {
+      "model": "Link_48_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "f3a7dd004acf06f744b1ded4d7e703a57eaee5864ca43e4dfe58c79990157d55"
+    },
+    {
+      "model": "Link_48_True_False_1_False_False",
+      "triangles": 20304,
+      "sha256": "9217a612ab5b3371d3c294145561811226de185b82f5629f6ef1f1b5eb4d8166"
+    },
+    {
+      "model": "Link_48_True_False_2_False_False",
+      "triangles": 24816,
+      "sha256": "305238f197adf329d212a718ab9c0a0d3d4fdc8175eacca261c72e8f3a15552d"
+    },
+    {
+      "model": "Link_48_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "8893835c2669d3fb7fab34ac3eb52b9d7a7036635980819625c6a92378130d16"
+    },
+    {
+      "model": "Link_48_True_True_1_False_False",
+      "triangles": 20304,
+      "sha256": "03400e36429b7ef9e456e3317febef36806cb95e1844100c8e4e1fdf3446a32c"
+    },
+    {
+      "model": "Link_48_True_True_2_False_False",
+      "triangles": 37224,
+      "sha256": "fe9954d88011aaf964c727570c24825e6f146b5ecef7a656614ea061ba056d6e"
+    },
+    {
+      "model": "Link_52_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "5e967f2f3391fb00b485042840c9ca3c31236c47d45b3af23c0702d17b4a75fd"
+    },
+    {
+      "model": "Link_52_True_False_1_False_False",
+      "triangles": 21808,
+      "sha256": "7da98632ed582d40dd95a369eaba7f772810c3337021b4142857b680fb205630"
+    },
+    {
+      "model": "Link_52_True_False_2_False_False",
+      "triangles": 26696,
+      "sha256": "c3ee948b0279a8b4dc8943c45009c453350f49919c830ca97b688ed00daad34c"
+    },
+    {
+      "model": "Link_52_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "41004ac8563aff52628b7fae0ca1bb959071134bd138db18362169d1fac7c11b"
+    },
+    {
+      "model": "Link_52_True_True_1_False_False",
+      "triangles": 21808,
+      "sha256": "13a45e92418b8a7fa99315fa295a0439c5d9af89f5f1e1779bbc63962c93f9e9"
+    },
+    {
+      "model": "Link_52_True_True_2_False_False",
+      "triangles": 40232,
+      "sha256": "28bceff075d7d337d07ca0b551f624d82e889fb5db9575ba70eb0bad90cac732"
+    },
+    {
+      "model": "Link_56_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "1494610bc0c24445aa1b1c5e52cc08c7e0ad6e71ce7d47fe556ebad7abf71f1e"
+    },
+    {
+      "model": "Link_56_True_False_1_False_False",
+      "triangles": 23312,
+      "sha256": "4bbb2b59d5aa3f4e7e031f115d5621a43dd60c59b075e49d914cb9b7f2933362"
+    },
+    {
+      "model": "Link_56_True_False_2_False_False",
+      "triangles": 28576,
+      "sha256": "b9b34cf567ba56971715902be14361d5bfe9bd03a8299725e592fbf219af532c"
+    },
+    {
+      "model": "Link_56_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "49256e7fd592c8f2492339e548fba7e451b49b964916e147019f89dfee6d75bf"
+    },
+    {
+      "model": "Link_56_True_True_1_False_False",
+      "triangles": 23312,
+      "sha256": "0a9d3b6385f681237f2e9401c2ca20e0d3819725f87b42b35657e7ec2b3044de"
+    },
+    {
+      "model": "Link_56_True_True_2_False_False",
+      "triangles": 43052,
+      "sha256": "c5782f2a1c9f92b6d2eccd05fe1bfbe1802728e7be9ca9dd6ea8262eba11f7c2"
+    },
+    {
+      "model": "Link_60_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "6847540cbcf529402c05dd49e8066789a0a309d2c306e16bb1d53bcd7c4283fc"
+    },
+    {
+      "model": "Link_60_True_False_1_False_False",
+      "triangles": 24816,
+      "sha256": "21e452e00bf51b85fd562dad1b6335106cfe856507f9b991495d441e4b7a8250"
+    },
+    {
+      "model": "Link_60_True_False_2_False_False",
+      "triangles": 30456,
+      "sha256": "2d246ca9d7f43393d92c92f873a484b797608353aef46e5a6b14ad3b9d28d481"
+    },
+    {
+      "model": "Link_60_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "55a09ab711fa4ef91c4e10aea69ad8ad65a60e3ee1d7953c3e8422ed9f02c628"
+    },
+    {
+      "model": "Link_60_True_True_1_False_False",
+      "triangles": 24816,
+      "sha256": "f54253c8b7a87f850e0dad4caa724fb51013c903347d2037d9e12c4eb7bbc886"
+    },
+    {
+      "model": "Link_60_True_True_2_False_False",
+      "triangles": 45872,
+      "sha256": "ed9160662d626bfbcf7a6ad1e4b5fff10d846c43a9f6d14eff8e86ab953456cf"
+    },
+    {
+      "model": "Link_64_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "db435b80c8131cf7062e5e5b07fdfaaec839b2257d810f4f23d62aeaa03160b7"
+    },
+    {
+      "model": "Link_64_True_False_1_False_False",
+      "triangles": 26320,
+      "sha256": "73e2c170118a1b749495745648b5e4b21941f549796733109ddd0efae5e1a275"
+    },
+    {
+      "model": "Link_64_True_False_2_False_False",
+      "triangles": 32336,
+      "sha256": "c5060899b5fe285e19d4cf16e4a67ded32e4fcede778951ec2d069e509468473"
+    },
+    {
+      "model": "Link_64_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "453ca92499c49684488bf7e21579d6d1a55a376f746708b565b0de97dabf591d"
+    },
+    {
+      "model": "Link_64_True_True_1_False_False",
+      "triangles": 26320,
+      "sha256": "657cffbd6c56f8e96bc19cd168722f4f13053c9434c5f3cd07ab23c95b8ea2e6"
+    },
+    {
+      "model": "Link_64_True_True_2_False_False",
+      "triangles": 48880,
+      "sha256": "2a42f269ae36f7193d58297842bc36d62926fcf633ee17d69dd17506bf2dae3f"
+    },
+    {
+      "model": "Link_8_True_False_0_False_False",
+      "triangles": 752,
+      "sha256": "a7516a94da2c5d09a9e4ad19c1513180e1a995ab77e62f579add417d60fa65d3"
+    },
+    {
+      "model": "Link_8_True_False_1_False_False",
+      "triangles": 5264,
+      "sha256": "c2df273504910703d7dac102fbe91fc842bf7402edecb85a0d07904a92486ed7"
+    },
+    {
+      "model": "Link_8_True_False_2_False_False",
+      "triangles": 6016,
+      "sha256": "ee560ccb2cd3f824a3a54b5ea1aa97b5c8b27a16f9dee26f86e1b1de93eebf13"
+    },
+    {
+      "model": "Link_8_True_True_0_False_False",
+      "triangles": 752,
+      "sha256": "f35b9da04e671020706d923ebe5a3f28d6f95b37c265521413ad14e131b220b7"
+    },
+    {
+      "model": "Link_8_True_True_1_False_False",
+      "triangles": 5264,
+      "sha256": "34069861bdf72c260b5f6580e2481bce2ce4d145797075782e27c6b5a2adff11"
+    },
+    {
+      "model": "Link_8_True_True_2_False_False",
+      "triangles": 8648,
+      "sha256": "57cc4851b4cffe6e87e5143830f036d34d6cdb107634cd58aaca0b7fa4f61c53"
+    },
+    {
+      "model": "Town_Canteen_Frame_False",
+      "triangles": 1128,
+      "sha256": "6fa073494e7d729dd0e3c6d0376b279b4219e796d56a1008f0c309aa42b0511e"
+    },
+    {
+      "model": "Town_Canteen_Ready_False",
+      "triangles": 6392,
+      "sha256": "f457d823a9a5bc99245dbb12705246dacb5bd5a5b8ee9f38999e6af74beff8f0"
+    },
+    {
+      "model": "Town_Canteen_Site_False",
+      "triangles": 188,
+      "sha256": "df23662688fc7c14d49b9a5e8ee68e84f8397185c3b34f85eeb2d3f7e2be704f"
+    },
+    {
+      "model": "Town_Clinic_Frame_False",
+      "triangles": 1128,
+      "sha256": "f0494edb42712e2005f4f24e077adde2a9c0789738d79ea3ffc0ff5bdb20cfec"
+    },
+    {
+      "model": "Town_Clinic_Ready_False",
+      "triangles": 6392,
+      "sha256": "da2f2efb389baa1b123bb403b7b1224f70306b16de6b25086963291fddc8da7c"
+    },
+    {
+      "model": "Town_Clinic_Site_False",
+      "triangles": 188,
+      "sha256": "435a5392602bd16e1df4ed6e3e8d7da23c05c6dcc47a5a0f07897144e02d0e26"
+    },
+    {
+      "model": "Town_Residence_Frame_False",
+      "triangles": 1128,
+      "sha256": "b8f7bfd50d96b5ad5117e1ffd9e5b96b825cdacebfc599c79f5a093a7758ee39"
+    },
+    {
+      "model": "Town_Residence_Ready_False",
+      "triangles": 12784,
+      "sha256": "063df19aa41d0e814c71298ff2cceebdc65d2d9f3beef7412ff5ebe61a8e927f"
+    },
+    {
+      "model": "Town_Residence_Site_False",
+      "triangles": 188,
+      "sha256": "fb4802dd092e1f1859f0f0d8dec010048ceebf38eecdbfeac4f7d45acc02b428"
+    },
+    {
+      "model": "Town_Shop_Frame_False",
+      "triangles": 1128,
+      "sha256": "430be602c61f2ed8742234a89fd821a7eddf36559f5b6de72e4408dafa8945f7"
+    },
+    {
+      "model": "Town_Shop_Ready_False",
+      "triangles": 6016,
+      "sha256": "0bfb24dd95143f4494e29d18087a09036ab4c0583909c88e6c706064b3ed65db"
+    },
+    {
+      "model": "Town_Shop_Site_False",
+      "triangles": 188,
+      "sha256": "435a5392602bd16e1df4ed6e3e8d7da23c05c6dcc47a5a0f07897144e02d0e26"
+    }
+  ]
+}

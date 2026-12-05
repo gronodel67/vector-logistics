@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "terrainSize": 256,
+  "facilities": 30,
+  "individualWorkers": 300,
+  "aggregateResidents": 700,
+  "roadAgents": 60,
+  "railProxies": 10,
+  "latticeSpacingCells": 8,
+  "latticeEdges": 1984,
+  "routeRequestIntervalTicks": 100,
+  "facilityTransactionIntervalTicks": 10,
+  "headlessTicks": 18000,
+  "renderSeconds": 600,
+  "renderedWorkerFigures": 150,
+  "scope": "Forecast; direct setup and aggregate/rail/motion proxies; shared M0 stock and steel transactions; not playable persistence"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "industrial-archipelago",
+    "provider": "OpenAI Image Gen built-in tool",
+    "source": "assets/source/post-mvp/r1/illustrations/industrial-archipelago.png",
+    "sourceSha256": "c0a31d3eb14e593354de1ca37e84dc1db5a1892c7a64adf860364d18331fe0c1",
+    "runtime": "/assets/post-mvp/r1/v1/previews/industrial-archipelago.webp",
+    "sha256": "50d65af86e7710475229743c8408fe837083d6204f65641cdcf0121223cc771f",
+    "bytes": 328896,
+    "purpose": "World-selection industrial archipelago illustration",
+    "postprocess": "Preserved original; image resized proportionally and encoded as WebP; existing alpha preserved",
+    "alpha": false
+  },
+  {
+    "id": "audio-console",
+    "provider": "OpenAI Image Gen built-in tool",
+    "source": "assets/source/post-mvp/r1/illustrations/audio-console.png",
+    "sourceSha256": "05495a539bd5659e53a745717fe8b4a31b8d6609131e6903a307c8ff6041b290",
+    "runtime": "/assets/post-mvp/r1/v1/previews/audio-console.webp",
+    "sha256": "e6111d0d4e2d9555e83590846cebe9d23f5171e175068c0745e58d9a1973e538",
+    "bytes": 9876,
+    "purpose": "Transparent industrial audio mixing console settings icon",
+    "postprocess": "Preserved original; image resized proportionally and encoded as WebP; existing alpha preserved",
+    "alpha": true
+  },
+  {
+    "id": "project-module",
+    "provider": "OpenAI Image Gen built-in tool",
+    "source": "assets/source/post-mvp/r1/illustrations/project-module.png",
+    "sourceSha256": "7770abd37e9adecdba3e447901f4e8d74633f42173c3912ff199a69cb2e20b7a",
+    "runtime": "/assets/post-mvp/r1/v1/previews/project-module.webp",
+    "sha256": "121ca0940ccadbfb5ff242739b5986b4b59c42e6e2ad6679dbcbeedbf37d530f",
+    "bytes": 12534,
+    "purpose": "Transparent gantry and prefab module project-goals icon",
+    "postprocess": "Preserved original; image resized proportionally and encoded as WebP; existing alpha preserved",
+    "alpha": true
+  }
+]

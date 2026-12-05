@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "newPaidCost": 0,
+  "ownerVisualAcceptance": "pending",
+  "assets": [
+    {
+      "path": "Assets/VectorLogistics/Resources/TownKit.json",
+      "sha256": "21ece70d9c5417cee36123b57fb2f719d9b559cd0839c6e4d630e539e8e50fb8",
+      "author": "Codex по заданию владельца Vector Logistics",
+      "source": "Оригинальная генерация проекта",
+      "externalSourceUrl": null,
+      "rights": "Порядок распространения проекта определяет владелец; новый внешний ассет не приобретался",
+      "date": "2026-11-06",
+      "inPlayer": true
+    },
+    {
+      "path": "scripts/build-town-kit.py",
+      "sha256": "2e7ef012ea6d2cc16d58c6583e6115da8f932a2de63b5e80c42714dd4e04e88d",
+      "author": "Codex по заданию владельца Vector Logistics",
+      "source": "Оригинальная генерация проекта",
+      "externalSourceUrl": null,
+      "rights": "Порядок распространения проекта определяет владелец; новый внешний ассет не приобретался",
+      "date": "2026-11-06",
+      "inPlayer": false
+    },
+    {
+      "path": "Assets/VectorLogistics/Runtime/Views/TownArt.cs",
+      "sha256": "d1e40810144cab11c47704bb6b194249be28c73ac8f434e38090829dd46aea02",
+      "author": "Codex по заданию владельца Vector Logistics",
+      "source": "Оригинальная генерация зданий и служебной сумки; редактируемый C#",
+      "externalSourceUrl": null,
+      "rights": "Порядок распространения проекта определяет владелец; новый внешний ассет не приобретался",
+      "date": "2026-11-06",
+      "inPlayer": true,
+      "updated": "2026-11-07"
+    },
+    {
+      "path": "art-source/town/build_blender.py",
+      "sha256": "f7532fd58d283c013182ce238b0e490c7e25c49350956cfa1481bf6803930fad",
+      "author": "Codex по заданию владельца Vector Logistics",
+      "source": "Оригинальная генерация проекта",
+      "externalSourceUrl": null,
+      "rights": "Порядок распространения проекта определяет владелец; новый внешний ассет не приобретался",
+      "date": "2026-11-06",
+      "inPlayer": false
+    },
+    {
+      "path": "art-source/town/m2-town-kit.blend",
+      "sha256": "cf2f088a16e8a5e5dea2369f91568fd0dde2913ad9e287047f95438774d2543a",
+      "author": "Codex по заданию владельца Vector Logistics",
+      "source": "Оригинальная генерация проекта",
+      "externalSourceUrl": null,
+      "rights": "Порядок распространения проекта определяет владелец; новый внешний ассет не приобретался",
+      "date": "2026-11-06",
+      "inPlayer": false
+    },
+    {
+      "path": "docs/art/concepts/m2-town-20261106.png",
+      "sha256": "fc7f617dc5b33c0819c0c4689aab7bb49f1c22fd6416bac4fc82af9fafb94169",
+      "author": "Codex по заданию владельца Vector Logistics",
+      "source": "Встроенный ImageGen; точный запрос в m2-town-20261106.prompt.json",
+      "externalSourceUrl": null,
+      "rights": "Порядок распространения проекта определяет владелец; новый внешний ассет не приобретался",
+      "date": "2026-11-06",
+      "inPlayer": false
+    },
+    {
+      "path": "Assets/VectorLogistics/Runtime/Views/TownOverlayView.cs",
+      "sha256": "69d8feb40a597aa8baf6fe7e217418f48a1624f43d0dbd996110e9221271f69a",
+      "author": "Codex по заданию владельца Vector Logistics",
+      "source": "Оригинальные программные линии путей и знаки входов; общий материал проекта",
+      "externalSourceUrl": null,
+      "rights": "Порядок распространения проекта определяет владелец; новый внешний ассет не приобретался",
+      "date": "2026-11-07",
+      "inPlayer": true
+    }
+  ]
+}

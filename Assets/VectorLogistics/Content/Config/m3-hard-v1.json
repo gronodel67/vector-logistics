@@ -1,0 +1,498 @@
+{
+  "SchemaVersion": 4,
+  "RulesVersion": "m3.1",
+  "GeneratorVersion": 4,
+  "PresetId": "m3-hard-v1",
+  "WorldSize": 256,
+  "TickMilliseconds": 100,
+  "CellMillimeters": 4000,
+  "DayTicks": 600,
+  "Advance": 2800000,
+  "StarterCharge": 300000,
+  "TargetProfit": 900000,
+  "TargetSteel": 0,
+  "DeadlineTicks": 72000,
+  "InsolvencyTicks": 4200,
+  "Wage": 200,
+  "AgencyFee": 10000,
+  "HireShipping": 1000,
+  "AgencyDelay": 200,
+  "ImportPrices": [
+    500,
+    2000,
+    0,
+    0,
+    500,
+    800
+  ],
+  "GoodsShippingBase": 2000,
+  "GoodsShippingUnit": 100,
+  "GoodsDelay": 150,
+  "TruckPrice": 100000,
+  "TruckShipping": 10000,
+  "TruckDelay": 300,
+  "SteelSalePrice": 30000,
+  "WorkerLimit": 300,
+  "TruckLimit": 5,
+  "TruckCapacity": 10,
+  "WorkerSpeed": 1200,
+  "TruckSpeed": 800,
+  "MachineSpeed": 400,
+  "BusSpeed": 400,
+  "ServiceTicksPerUnit": 2,
+  "MineWork": 40,
+  "SteelWork": 80,
+  "DepositQuantity": 10000,
+  "Buildings": [
+    {
+      "Kind": 0,
+      "Width": 3,
+      "Height": 3,
+      "Boards": 0,
+      "Steel": 0,
+      "Fee": 0,
+      "Work": 0,
+      "Beds": 8,
+      "Maintenance": 200
+    },
+    {
+      "Kind": 1,
+      "Width": 2,
+      "Height": 2,
+      "Boards": 8,
+      "Steel": 2,
+      "Fee": 20000,
+      "Work": 400,
+      "Beds": 0,
+      "Maintenance": 100
+    },
+    {
+      "Kind": 2,
+      "Width": 2,
+      "Height": 2,
+      "Boards": 6,
+      "Steel": 2,
+      "Fee": 15000,
+      "Work": 400,
+      "Beds": 12,
+      "Maintenance": 100
+    },
+    {
+      "Kind": 3,
+      "Width": 3,
+      "Height": 3,
+      "Boards": 6,
+      "Steel": 4,
+      "Fee": 30000,
+      "Work": 800,
+      "Beds": 0,
+      "Maintenance": 300
+    },
+    {
+      "Kind": 4,
+      "Width": 3,
+      "Height": 3,
+      "Boards": 12,
+      "Steel": 12,
+      "Fee": 50000,
+      "Work": 1200,
+      "Beds": 0,
+      "Maintenance": 300
+    },
+    {
+      "Kind": 5,
+      "Width": 1,
+      "Height": 1,
+      "Boards": 1,
+      "Steel": 0,
+      "Fee": 500,
+      "Work": 40,
+      "Beds": 0,
+      "Maintenance": 0
+    }
+  ],
+  "Town": {
+    "ResidentLimit": 1000,
+    "BuildingLimit": 512,
+    "WorkWindowTicks": 450,
+    "InitialMood": 70,
+    "FoundationSlopeDm": 3,
+    "DepartureThreshold": 30,
+    "DepartureDays": 3,
+    "GraceDays": 3,
+    "SettlementMood": 60,
+    "SettlementCoverage": 800,
+    "SettlementDays": 3,
+    "MaxDailyFall": 10,
+    "MaxDailyRise": 5,
+    "ResidentsPerUnit": 10,
+    "ServiceDistance": 160000,
+    "ServiceInventoryCapacity": 120,
+    "BaseCandidateInterval": 60,
+    "MinAttraction": 100,
+    "BusCapacity": 8,
+    "HouseholdDelay": 200,
+    "HouseholdShipping": 1000,
+    "MarketWages": [
+      200,
+      300,
+      250
+    ],
+    "ServiceCapacity": [
+      100,
+      100,
+      250
+    ],
+    "MoodWageWeight": 8,
+    "WageFall": 4,
+    "WageRise": 2,
+    "ServiceMoodWeight": 3,
+    "ServiceMoodBase": 2,
+    "DebtMoodWeight": 4,
+    "DebtAgeCap": 2,
+    "PermanentMood": 1,
+    "AttractionMoodWeight": 500,
+    "AttractionMoodBase": 70,
+    "AttractionCoverageWeight": 250,
+    "AttractionDebtBonus": 250,
+    "AttractionMin": 250,
+    "AttractionMax": 1000,
+    "TargetResidents": 72,
+    "Buildings": [
+      {
+        "Kind": 25,
+        "Width": 3,
+        "Height": 3,
+        "Boards": 12,
+        "Steel": 8,
+        "Fee": 45000,
+        "Work": 1200,
+        "Beds": 24,
+        "Maintenance": 400
+      },
+      {
+        "Kind": 26,
+        "Width": 3,
+        "Height": 2,
+        "Boards": 8,
+        "Steel": 4,
+        "Fee": 30000,
+        "Work": 800,
+        "Beds": 0,
+        "Maintenance": 300
+      },
+      {
+        "Kind": 27,
+        "Width": 2,
+        "Height": 2,
+        "Boards": 8,
+        "Steel": 4,
+        "Fee": 25000,
+        "Work": 600,
+        "Beds": 0,
+        "Maintenance": 300
+      },
+      {
+        "Kind": 28,
+        "Width": 2,
+        "Height": 2,
+        "Boards": 8,
+        "Steel": 6,
+        "Fee": 35000,
+        "Work": 800,
+        "Beds": 0,
+        "Maintenance": 400
+      }
+    ]
+  },
+  "Industry": {
+    "Difficulty": 2,
+    "AssignmentVersion": 1,
+    "MinDelivery": 56,
+    "MaxDelivery": 72,
+    "Products": [
+      9,
+      10,
+      11
+    ],
+    "SurveyCost": 60000,
+    "SurveyTicks": 1200,
+    "PressureMax": 1000,
+    "PressurePerUnit": 50,
+    "RecoveryTicks": 6,
+    "SaleBase": [
+      1200,
+      2500,
+      300,
+      200,
+      0,
+      0,
+      200,
+      400,
+      2000,
+      135000,
+      110000,
+      125000
+    ],
+    "SaleFloor": [
+      600,
+      1250,
+      150,
+      100,
+      0,
+      0,
+      100,
+      200,
+      1000,
+      67500,
+      55000,
+      62500
+    ],
+    "Recipes": [
+      {
+        "Building": {
+          "Kind": 3,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 6,
+          "Steel": 4,
+          "Fee": 30000,
+          "Work": 800,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 2,
+        "Quantity": 2,
+        "Labor": 40,
+        "Capacity": 40,
+        "InputCapacity": 0,
+        "OutputCapacity": 40,
+        "Jobs": 2,
+        "Inputs": []
+      },
+      {
+        "Building": {
+          "Kind": 29,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 6,
+          "Steel": 4,
+          "Fee": 30000,
+          "Work": 800,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 3,
+        "Quantity": 2,
+        "Labor": 50,
+        "Capacity": 40,
+        "InputCapacity": 0,
+        "OutputCapacity": 40,
+        "Jobs": 2,
+        "Inputs": []
+      },
+      {
+        "Building": {
+          "Kind": 30,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 6,
+          "Steel": 4,
+          "Fee": 30000,
+          "Work": 800,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 6,
+        "Quantity": 2,
+        "Labor": 40,
+        "Capacity": 40,
+        "InputCapacity": 0,
+        "OutputCapacity": 40,
+        "Jobs": 2,
+        "Inputs": []
+      },
+      {
+        "Building": {
+          "Kind": 31,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 6,
+          "Steel": 4,
+          "Fee": 30000,
+          "Work": 800,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 7,
+        "Quantity": 2,
+        "Labor": 50,
+        "Capacity": 40,
+        "InputCapacity": 0,
+        "OutputCapacity": 40,
+        "Jobs": 2,
+        "Inputs": []
+      },
+      {
+        "Building": {
+          "Kind": 4,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 12,
+          "Steel": 12,
+          "Fee": 50000,
+          "Work": 1200,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 1,
+        "Quantity": 1,
+        "Labor": 160,
+        "Capacity": 100,
+        "InputCapacity": 40,
+        "OutputCapacity": 20,
+        "Jobs": 2,
+        "Inputs": [
+          {
+            "Resource": 2,
+            "Quantity": 2
+          },
+          {
+            "Resource": 3,
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Building": {
+          "Kind": 32,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 12,
+          "Steel": 12,
+          "Fee": 50000,
+          "Work": 1200,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 0,
+        "Quantity": 2,
+        "Labor": 140,
+        "Capacity": 100,
+        "InputCapacity": 40,
+        "OutputCapacity": 20,
+        "Jobs": 2,
+        "Inputs": [
+          {
+            "Resource": 6,
+            "Quantity": 2
+          }
+        ]
+      },
+      {
+        "Building": {
+          "Kind": 33,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 12,
+          "Steel": 12,
+          "Fee": 50000,
+          "Work": 1200,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 8,
+        "Quantity": 1,
+        "Labor": 160,
+        "Capacity": 100,
+        "InputCapacity": 40,
+        "OutputCapacity": 20,
+        "Jobs": 2,
+        "Inputs": [
+          {
+            "Resource": 7,
+            "Quantity": 2
+          }
+        ]
+      },
+      {
+        "Building": {
+          "Kind": 34,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 12,
+          "Steel": 12,
+          "Fee": 50000,
+          "Work": 1200,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 9,
+        "Quantity": 1,
+        "Labor": 1200,
+        "Capacity": 100,
+        "InputCapacity": 40,
+        "OutputCapacity": 20,
+        "Jobs": 2,
+        "Inputs": [
+          {
+            "Resource": 1,
+            "Quantity": 2
+          }
+        ]
+      },
+      {
+        "Building": {
+          "Kind": 35,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 12,
+          "Steel": 12,
+          "Fee": 50000,
+          "Work": 1200,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 10,
+        "Quantity": 1,
+        "Labor": 1100,
+        "Capacity": 100,
+        "InputCapacity": 40,
+        "OutputCapacity": 20,
+        "Jobs": 2,
+        "Inputs": [
+          {
+            "Resource": 0,
+            "Quantity": 4
+          }
+        ]
+      },
+      {
+        "Building": {
+          "Kind": 36,
+          "Width": 3,
+          "Height": 3,
+          "Boards": 12,
+          "Steel": 12,
+          "Fee": 50000,
+          "Work": 1200,
+          "Beds": 0,
+          "Maintenance": 300
+        },
+        "Output": 11,
+        "Quantity": 1,
+        "Labor": 1250,
+        "Capacity": 100,
+        "InputCapacity": 40,
+        "OutputCapacity": 20,
+        "Jobs": 2,
+        "Inputs": [
+          {
+            "Resource": 8,
+            "Quantity": 2
+          }
+        ]
+      }
+    ]
+  }
+}

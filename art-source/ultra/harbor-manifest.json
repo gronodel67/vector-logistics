@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "catalogVersion": "ultra.20261203.harbor.2",
+  "baseCatalogVersion": "ultra.20261201.wildlife.2",
+  "rights": "private-review-only",
+  "provider": "Tripo Studio MCP",
+  "operation": "text_to_model",
+  "modelVersion": "Nexus-v2.0-20260801",
+  "created": "2026-12-03",
+  "models": [
+    {
+      "visualId": "scenery.HarborVessel.Default.Visible",
+      "folder": "harbor-vessel",
+      "taskId": "01a23c71-0942-75d2-8e02-8ee7bc3ca206",
+      "modelId": "01a23c73-2bfd-7d31-92a1-0627156beb31",
+      "sourceForward": "+x",
+      "sha256": "55519cc5169a13d12c50f5262d431dc485a0e44b09799a9aed9f05d520577990",
+      "triangles": [8260, 3964, 1734]
+    },
+    {
+      "visualId": "scenery.HarborCrane.Default.Visible",
+      "folder": "harbor-crane",
+      "taskId": "01a23c71-e05d-7c95-8271-d4095894b352",
+      "modelId": "01a23c72-ad9f-7aca-999a-4b275fb341b1",
+      "sourceForward": "-x",
+      "sha256": "4f8d4fd60a5cb96f550c2e100d35b84399d46ea3fbc6545e46fc0582a9b32591",
+      "triangles": [6392, 3068, 1342]
+    }
+  ]
+}

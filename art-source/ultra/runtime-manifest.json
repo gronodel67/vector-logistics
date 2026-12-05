@@ -1,0 +1,2609 @@
+{
+  "schema": 1,
+  "catalogVersion": "ultra.20261129.acceptance.13",
+  "rights": "private-review-only",
+  "blender": "5.3.0",
+  "unity": "2022.3.62f3",
+  "models": [
+    {
+      "folder": "worker-female",
+      "glb": "worker-female-rig.glb",
+      "sha256": "62fe4ad1bcef088f82ed6dd681ed655912794ef35356a025bcc62f3b429d8035",
+      "provider": "Tripo Studio",
+      "taskId": "01a22558-03d4-77c8-8f48-151010060fe0",
+      "modelId": "01a22558-25d6-7537-bd24-4a2551cd241b",
+      "parentModelId": "01a22555-c5d4-7cab-ac91-f372646d5193",
+      "operation": "rig_model",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        22578,
+        10159,
+        3837
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male",
+      "glb": "worker-male-rig.glb",
+      "sha256": "229af8608207b9035e2b607cfd311eecba9a5235bdb2c3019247482fd2d2ad12",
+      "provider": "Tripo Studio",
+      "taskId": "01a22559-71c6-7ce4-bab7-120f5df7ffb3",
+      "modelId": "01a22559-91be-7d78-9f53-96361f42dac7",
+      "parentModelId": "01a22557-4f32-75fa-aefd-bd1c8e13ac98",
+      "operation": "rig_model",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        22602,
+        10170,
+        3842
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "residence",
+      "glb": "residence.glb",
+      "sha256": "47c7a8bcb846b18609d5f960b2ed1d9d27cd5be8c580f05b7d05a4487f8f5a75",
+      "provider": "Tripo Studio",
+      "taskId": "01a22594-bfe1-7564-a147-5f41cddbda87",
+      "modelId": "01a22595-f5c2-755b-8837-a17f2932c532",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "externalReferences": [],
+      "forward": "+y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        32886,
+        15126,
+        5918,
+        2794
+      ]
+    },
+    {
+      "folder": "sawmill",
+      "glb": "sawmill.glb",
+      "sha256": "d7aeb633ea4cad26f03d37ad3f4d894024dc4a628eeaef9ebbd5cb4598db5c4d",
+      "provider": "Tripo Studio",
+      "taskId": "01a22596-c9be-718a-9303-13f3121098ce",
+      "modelId": "01a22598-1fd8-709c-b763-f92ceab3f7bd",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "externalReferences": [],
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        39092,
+        17982,
+        7036,
+        3322
+      ]
+    },
+    {
+      "folder": "truck",
+      "glb": "truck-cab-clean.glb",
+      "sha256": "6cf4cf59ef2578a6e6f85af0db02f5d902711b83b7c29f53b0b6c08b0dafda06",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a22760-80ae-71a5-81ac-5fa73f89074a",
+      "modelId": "01a22761-64d7-710f-abb1-ff37be8140da",
+      "parentModelId": null,
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.42,
+        0.14
+      ],
+      "triangles": [
+        27801,
+        12198,
+        4811
+      ]
+    },
+    {
+      "folder": "train",
+      "glb": "train-cab-clean.glb",
+      "sha256": "e8ab77b30ebae14c257101f586efcb5a3625e5f141dfa3086e789f89f1aee543",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a22761-d6d9-7532-a481-5943ed651016",
+      "modelId": "01a22762-b010-7411-91b6-807e6a74a29a",
+      "parentModelId": null,
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.42,
+        0.14
+      ],
+      "triangles": [
+        14917,
+        6362,
+        2232
+      ]
+    },
+    {
+      "folder": "pine",
+      "glb": "pine.glb",
+      "sha256": "32e42fcf2d0f8afefa337063e276bd3bcd094f83a403ba507fa196a155ce0924",
+      "provider": "Tripo Studio",
+      "taskId": "01a225a2-3b08-7595-b1c5-5aa7e8dc7be8",
+      "modelId": "01a225a3-322e-7a13-b5ec-365acfe3f0fa",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.37,
+        0.12
+      ],
+      "triangles": [
+        17326,
+        6410,
+        2078
+      ]
+    },
+    {
+      "folder": "bridge",
+      "glb": "bridge.glb",
+      "sha256": "87de66eb815fc3826876cb6f4439129e295c995477aa53fe637e077545f947f7",
+      "provider": "Tripo Studio",
+      "taskId": "01a225a7-4cee-737d-b495-c07f27d21427",
+      "modelId": "01a225a8-3f48-77e9-bc3b-89062463abcc",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 0.23,
+      "ratios": [
+        1,
+        0.4,
+        0.14
+      ],
+      "triangles": [
+        5972,
+        2388,
+        835
+      ]
+    },
+    {
+      "folder": "worker-female-02",
+      "glb": "female-02-rig.glb",
+      "origin": "variants",
+      "sha256": "f41784338cd8fb018aa623f8e965fd7cb03fbd55749c8a2e35671774b5b035be",
+      "provider": "Tripo Studio",
+      "modelId": "01a225be-2854-79f7-bf5c-6a19ad611bf0",
+      "taskId": "01a225be-0168-7c6a-9886-790f2b76bfbf",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225bd-cb09-7558-817a-34b241762702",
+      "parentTaskId": "01a225bc-db58-790c-9bc6-121d57ca7da3",
+      "parentSourceSha256": "a951774c799e56c5d14846202b268e2c80e5639d3528e2dd40bc672f6e858edf",
+      "generationKey": "vector-logistics-ultra-worker-female-02-v1",
+      "rigKey": "vector-logistics-ultra-worker-female-02-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult woman of East Asian ancestry, slim build, light warm skin, a softly angular face and straight black hair in a low compact ponytail. Wearing muted teal utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        23102,
+        10395,
+        3927
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-female-03",
+      "glb": "female-03-rig.glb",
+      "origin": "variants",
+      "sha256": "baf3efee15a3f7f44a1d4c37c1e967af12e8a626e65aad684f1536f70403bd39",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c0-f187-752e-9734-c9e20e2d7060",
+      "taskId": "01a225c0-b76c-78fa-b8e2-1547f1a0377a",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c0-9096-745b-8344-21b7854eeea4",
+      "parentTaskId": "01a225be-6312-7c26-9a19-bf389fc44d4b",
+      "parentSourceSha256": "63e4b8a979a3d6cb9654646c37783a16e43d6d7f3bb61215ffe584523a04de12",
+      "generationKey": "vector-logistics-ultra-worker-female-03-v1",
+      "rigKey": "vector-logistics-ultra-worker-female-03-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult woman of European ancestry, medium build, fair skin with a few freckles, a long face and auburn hair in one short swept braid. Wearing charcoal utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        23488,
+        10569,
+        3992
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-female-04",
+      "glb": "female-04-rig.glb",
+      "origin": "variants",
+      "sha256": "04b50fef47dacbd4cc9b236700cc6ba6e59f324bbe6e0adbbf7c890ce68ce608",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c2-b095-7c11-8b64-3914121cf9c7",
+      "taskId": "01a225c2-69ac-7bbe-a045-e0f2aea87398",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c2-372d-759a-898e-21430e5e6c23",
+      "parentTaskId": "01a225c1-437b-7bda-b3ae-3a32e4b9f5b3",
+      "parentSourceSha256": "de8db9a38f1c7d7192946708c39fd8460457e1529c3a70ed534ecd2c4a5bbf94",
+      "generationKey": "vector-logistics-ultra-worker-female-04-v1",
+      "rigKey": "vector-logistics-ultra-worker-female-04-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult woman of mixed African and European ancestry, sturdy build, medium brown skin, rounded cheeks and two short textured braids. Wearing desaturated moss utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        23334,
+        10500,
+        3966
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-female-05",
+      "glb": "female-05-rig.glb",
+      "origin": "variants",
+      "sha256": "a002d9658614e0579bc8bbaf72c322e45b6686f64aff0ea0792cdb81951c06ca",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c4-a13f-7aff-8e83-27cf9c424d49",
+      "taskId": "01a225c4-62ea-7110-a253-4a8ef6007fd7",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c4-1c97-7dd9-8385-073d58dd15aa",
+      "parentTaskId": "01a225c3-1019-78cd-b341-62345cf9ad01",
+      "parentSourceSha256": "a2cf2f890a59aa32cc35504ef8a4d9408e6e0cce221836bd859e5f0506156388",
+      "generationKey": "vector-logistics-ultra-worker-female-05-v1",
+      "rigKey": "vector-logistics-ultra-worker-female-05-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult woman of Southeast Asian ancestry, average build, olive skin, expressive tapered eyes and an angular short black bob. Wearing faded navy utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        23418,
+        10538,
+        3981
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-female-06",
+      "glb": "female-06-rig.glb",
+      "origin": "variants",
+      "sha256": "b2de67ae27ad2cbc0f51ddbfa10ef9ff5a04fb129030054226da45e8c204d2fe",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c6-6052-7bbb-ad43-03ff574a6722",
+      "taskId": "01a225c5-ce01-7417-9f4f-6036ee46bcd7",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c5-7acd-7ba8-bc85-f71590084090",
+      "parentTaskId": "01a225c4-bb31-7a05-a943-85cd082a6b3e",
+      "parentSourceSha256": "70aff90ad5747a78e37f7e336b12da6d4c7988ce84a8ab25e5bcfa96d54c32d3",
+      "generationKey": "vector-logistics-ultra-worker-female-06-v1",
+      "rigKey": "vector-logistics-ultra-worker-female-06-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult woman of mixed South Asian and European ancestry, slim build, medium olive-brown skin, oval face and a tight bun. Wearing muted blue utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        22690,
+        10209,
+        3856
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male-02",
+      "glb": "male-02-rig.glb",
+      "origin": "variants",
+      "sha256": "16bd3d94d594ea4571d5eb19c921813a3c8f10bd66ff07220504edec3e845745",
+      "provider": "Tripo Studio",
+      "modelId": "01a225bf-800f-77a4-a143-9df0cca0c631",
+      "taskId": "01a225be-39d0-7eea-a1b8-0b3d8967532d",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225be-1134-7909-89c1-04b60e4eaf03",
+      "parentTaskId": "01a225bd-1ef5-7245-9143-1b84306cd3a9",
+      "parentSourceSha256": "9f804caae64c3fdfafafea67010b25c8661aba2d40e423d0d636c99f831c47d4",
+      "generationKey": "vector-logistics-ultra-worker-male-02-v1",
+      "rigKey": "vector-logistics-ultra-worker-male-02-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult man of West African ancestry, broad muscular build, deep brown skin, broad cheekbones and a very short tightly coiled haircut. Wearing earth red utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        23468,
+        10559,
+        3988
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male-03",
+      "glb": "male-03-rig.glb",
+      "origin": "variants",
+      "sha256": "2c957af86ac39c3a60ebbca6bbf5b800356f33cd027fc0377d57c8c4855af15e",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c1-3e48-78ab-9dfb-262d14156af2",
+      "taskId": "01a225c0-f763-767f-97e9-435cf1e762ea",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c0-cc69-7e58-96ae-ae58b0047e37",
+      "parentTaskId": "01a225bf-da40-7a5b-85c5-2ed5c8be1577",
+      "parentSourceSha256": "ae1ce0064ab1c360e806ea219c22bf78b9b0b90cf082a15c336e187f4da484b5",
+      "generationKey": "vector-logistics-ultra-worker-male-03-v1",
+      "rigKey": "vector-logistics-ultra-worker-male-03-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult man of South Asian ancestry, medium build, warm tan skin, strong brow, dark wavy hair and neatly trimmed short beard. Wearing navy utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        22606,
+        10172,
+        3842
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male-04",
+      "glb": "male-04-rig.glb",
+      "origin": "variants",
+      "sha256": "6375bf2a137b7f666ec70cd33878acc17f194233d45a394ba904c532f751e7b0",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c2-df7d-7f04-93c9-278385faee4d",
+      "taskId": "01a225c2-afbd-736c-aae2-199940fa8480",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c2-8a5c-7331-ae78-3fd36c5ddd77",
+      "parentTaskId": "01a225c1-a080-72b9-ad09-5c283b4513b7",
+      "parentSourceSha256": "493d7403b6e6640e63d6f2ecddefbb51aa044859849baa9b12ef8ce8b98602b9",
+      "generationKey": "vector-logistics-ultra-worker-male-04-v1",
+      "rigKey": "vector-logistics-ultra-worker-male-04-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult man of European ancestry, slender build, pale cool skin, a narrow face, cropped chestnut hair with a side part. Wearing dusty green utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        22554,
+        10148,
+        3833
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male-05",
+      "glb": "male-05-rig.glb",
+      "origin": "variants",
+      "sha256": "88c5368fddb70d7384bb24488173201d3868ce5adadca852a94d6b68f5b35139",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c4-4f4b-7a02-ae00-b269ecee246c",
+      "taskId": "01a225c4-283f-739f-953d-e5f44d926ecf",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c3-dbf0-76c5-83cb-9381f3dfd57b",
+      "parentTaskId": "01a225c3-14d4-7706-92cf-5918aab733f3",
+      "parentSourceSha256": "bf78d796087e5752c045016941f6934cf770761206d424d1ac4f9220ec2bc699",
+      "generationKey": "vector-logistics-ultra-worker-male-05-v1",
+      "rigKey": "vector-logistics-ultra-worker-male-05-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult man of East Asian ancestry, solid build, light golden skin, a broad square jaw, black crew cut and clean shaven cheeks. Wearing slate gray utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        23136,
+        10411,
+        3933
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male-06",
+      "glb": "male-06-rig.glb",
+      "origin": "variants",
+      "sha256": "6ceea150d5e27078c421b5e0d36f84fd07be961d4ba4ece8147d3451ef4eff0e",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c5-ccde-76c2-af93-6dc83b1117c0",
+      "taskId": "01a225c5-9226-738d-85d0-4c4e37f18108",
+      "rigModelVersion": "v3.0-20260909",
+      "operation": "rig_model",
+      "modelVersion": "v3.1-20260211",
+      "parentModelId": "01a225c5-4650-723b-a9ee-eb497e5a16a0",
+      "parentTaskId": "01a225c4-8083-707b-8709-9ed93cb8926c",
+      "parentSourceSha256": "aa93efb2ba924f6eb09f0a8c353a18579f69e9ac2a4c291ed7a9f11856532dd4",
+      "generationKey": "vector-logistics-ultra-worker-male-06-v1",
+      "rigKey": "vector-logistics-ultra-worker-male-06-v1-rig-unity",
+      "prompt": "One single photorealistic full-body 3D game character, an adult man of mixed African and European ancestry, average athletic build, caramel brown skin, oval head, short curly textured fade and light stubble. Wearing muted safety orange utility jacket, work trousers with sturdy practical pockets, matte hard hat and steel-toe boots. Natural skin and credible facial anatomy, clean hands with five separated fingers. Standing alone in a neutral A-pose with arms extended down at forty-five degrees, space under both arms, legs straight with a clear gap, boots level. Single centered body for humanoid rig; no duplicate figure, no sheet of views, no logos, no tools, no stand or ground plane.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        23930,
+        10768,
+        4067
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "warehouse",
+      "glb": "warehouse.glb",
+      "origin": "expansion",
+      "sha256": "ffa0d21183e66b405b6629d09f9bd55a628107a845083577d68f2cf7ef01dd58",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c8-2048-79fe-92b9-61ec3ef318d6",
+      "taskId": "01a225c6-efc2-7eae-b8ea-97a3af21ba67",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-warehouse-catalog-v1",
+      "prompt": "One isolated realistic 3D game mesh, one complete asset. A low industrial goods warehouse, footprint rectangular about 8 by 8 meters. Worn cream corrugated steel siding, charcoal shallow gable metal roof, concrete dock apron WITHIN the building footprint, two roll-up cargo shutters on the front, one separate small worker door, ventilation louvers and gutters. Authentic current Russian and European industrial scale, no real brand, no readable markings, no adjacent landscaping. No logos, text, turntable, alternate versions, duplicate assets or display plinth.",
+      "externalReferences": [],
+      "forward": "+y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        30812,
+        14173,
+        5545,
+        2618
+      ]
+    },
+    {
+      "folder": "bunkhouse",
+      "glb": "bunkhouse.glb",
+      "origin": "expansion",
+      "sha256": "a0de73848adfc77ed1f889d5dd6815845895a5112e2b50e7d66fd44b9c4186b7",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c9-de91-7c86-997e-db02a391af69",
+      "taskId": "01a225c8-3419-755b-b526-a5a47f4adea7",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-bunkhouse-catalog-v1",
+      "prompt": "One isolated realistic 3D game mesh, one complete asset. A compact modern workforce bunkhouse for a logistics settlement, two floors, plain rectangular 8 by 8 meter footprint. Warm light cement fiber siding and dark galvanized trim, short rectangular windows, visible front door centered on the facade under a tiny steel canopy, rain gutters and short rooftop vent pipes. Durable practical construction, restrained wear, no signage. No logos, text, turntable, alternate versions, duplicate assets or display plinth.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        25236,
+        11607,
+        4541,
+        2144
+      ]
+    },
+    {
+      "folder": "camp",
+      "glb": "camp.glb",
+      "origin": "expansion",
+      "sha256": "0fa248d692b7f61915d01837b602bbddfe87ea4017a1a0dda7ecdff36ea44094",
+      "provider": "Tripo Studio",
+      "modelId": "01a225c9-a8be-762d-bbf6-69adfd792ef2",
+      "taskId": "01a225c8-59ad-72c3-8351-457f0f7e694a",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-camp-catalog-v1",
+      "prompt": "One isolated realistic 3D game mesh, one complete asset. A single compact industrial operations camp building with a rectangular timber-and-metal modular office, about 12 by 8 meters. Steel corrugated cladding charcoal blue lower band, small clear windows with realistic frames, practical double-door front entrance and flat shallow gray roof. Grounded modern industrial site, no antennas beyond roof, no adjacent parking, no ground plane. No logos, text, turntable, alternate versions, duplicate assets or display plinth.",
+      "externalReferences": [],
+      "forward": "+y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        27238,
+        12529,
+        4902,
+        2314
+      ]
+    },
+    {
+      "folder": "coal-mine",
+      "glb": "coal-mine.glb",
+      "origin": "expansion",
+      "sha256": "4ce756be2fd0824d2430c5ca9fa22267b77edfbbfcd4c294738bebb3751efbe0",
+      "provider": "Tripo Studio",
+      "modelId": "01a225cb-8b82-7805-b140-74fe6acbd33c",
+      "taskId": "01a225ca-0525-779d-8e51-60164a16b93e",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-coal-mine-catalog-v1",
+      "prompt": "One isolated realistic 3D game mesh, one complete asset. A compact single 12 by 8 meter modern coal mine processing shed and paired hopper for an industrial logistics game. Deep gray clean corrugated siding, structural steel posts, compact textured matte coal storage opening, railings safety yellow only inside footprint, enclosed belt going from hopper down to short transfer deck. A credible roof and enclosed back, accessible door at one end, realistic dusty wear and concrete base, no exterior heaps or ground. No logos, text, turntable, alternate versions, duplicate assets or display plinth.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        37434,
+        17219,
+        6737,
+        3181
+      ]
+    },
+    {
+      "folder": "shop",
+      "glb": "shop.glb",
+      "origin": "expansion",
+      "sha256": "57cc3443ddeb979eb2716f65b3eb3270f24787c1c6444c8f4d1e35a5667e357e",
+      "provider": "Tripo Studio",
+      "modelId": "01a225d5-2654-722f-bad8-5966d6b21b04",
+      "taskId": "01a225d3-8665-72ab-9140-77ea674b73d4",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-shop-catalog-v1",
+      "prompt": "One isolated realistic 3D game mesh, one complete asset. One compact supply shop at a modern industrial settlement. One story and square 8 by 8 meter footprint centered entrance, surrounding blue-gray painted sheet metal, small front display windows, rear metal delivery door under narrow canopy, muted brick plinth, clean nearly flat roof. Practical workplace architecture and realistic neutral PBR material. No logos, text, turntable, alternate versions, duplicate assets or display plinth.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        25487,
+        11724,
+        4587,
+        2166
+      ]
+    },
+    {
+      "folder": "steelworks",
+      "glb": "steelworks.glb",
+      "origin": "expansion",
+      "sha256": "92f1693a3984c813219e4c93668f6f8b17ebc68ee5476550a6a27d3d2541a79e",
+      "provider": "Tripo Studio",
+      "modelId": "01a225d6-64fe-7a52-b16a-4b742400c5cd",
+      "taskId": "01a225d4-c3bf-764d-a7da-f5743a22e008",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-steelworks-catalog-v1",
+      "prompt": "Compact integrated steel works for a logistics simulation, one standalone current industrial building with two joined rectilinear halls around a small central furnace bay. Two steel flue stacks with believable dampers, clerestory roof, robust grey cladding and concrete footings, weathered warm grey structural steel, mechanically plausible covered raw ore intake and one separated dispatch roller shutter. Self-contained rectangular shape, predominantly horizontal form, clear door scale, no outside road, no pad, no text, no people, no smoke or emitted fire, neutral materials.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        48324,
+        22228,
+        8697,
+        4106
+      ]
+    },
+    {
+      "folder": "oil-field",
+      "glb": "oil-field-rigged.glb",
+      "sha256": "d663c3102e0df3f78daa105bc763310303f84e1e068d1392883b3d286fcfdc8d",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a225d2-2b13-7b49-817f-ac28c94b788a",
+      "modelId": "01a225d3-3e5c-7cc0-8cfc-6c1ce14fd0ee",
+      "operation": "segment_model+blender_rig",
+      "notes": "Articulated Base/UltraPumpBeam/UltraPumpCrank/UltraPumpPitman from oil-field-segmented.glb",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        35876,
+        16499,
+        6454,
+        3046
+      ]
+    },
+    {
+      "folder": "mine",
+      "glb": "mine.glb",
+      "origin": "expansion",
+      "sha256": "126af0089eb49f84e9a09e32dbe8e94553e1f1b3bb4aac4a2bc2b33b5683e3a3",
+      "provider": "Tripo Studio",
+      "modelId": "01a225d8-310e-73f8-87d9-fdb9e5fea14f",
+      "taskId": "01a225d6-a71b-734f-afa5-ac6b5129edba",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-mine-catalog-v1",
+      "prompt": "One isolated contemporary iron ore mine loading station. Compact steel-frame 7 by 7 metre loading structure on a level foundation, steel ore hopper under an open modular shed, visible sloped transfer belt from the hopper into a slate grey chute, realistic protective railing, clear recessed vehicle slot, one accessible worker door, orange safety plates on the conveyor end; muted graphite and oxidized red. No rock pile, terrain, dirt plinth, smoke, figures, words, or display stand. Closed structurally plausible industrial shape made for a city-building game.",
+      "externalReferences": [],
+      "forward": "+y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        43206,
+        19873,
+        7776,
+        3672
+      ]
+    },
+    {
+      "folder": "clinic",
+      "glb": "clinic.glb",
+      "origin": "expansion",
+      "sha256": "cb7bea1b5a1d0299f0602426e1e9df1e0c95b6d8b7142599aee82d8349a1f708",
+      "provider": "Tripo Studio",
+      "modelId": "01a225da-02ea-72b7-9c56-45acb5f0bdd0",
+      "taskId": "01a225d8-81b5-7790-b7ea-9eec274166f1",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-clinic-catalog-v1",
+      "prompt": "One clean realistic standalone single-story first-aid building for a working logistics town, modern northern regional architecture. Low rectangular shell, orderly pale cream fiber cement facade, muted desaturated deep blue base trim, dark shallow gabled roof with gutters, two modest frosted intact pale blue glass window panes, wide accessible front door under a shallow canopy, another plain service door. Clean building at human scale without architectural landscaping, markings, text, logo, furniture, signage, cobblestones, sidewalk or display plinth.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        31440,
+        14462,
+        5659,
+        2672
+      ]
+    },
+    {
+      "folder": "tree-birch",
+      "glb": "tree-birch.glb",
+      "origin": "expansion",
+      "sha256": "d02b046ee753dd347d40ea7f007da1c972b32484b62b3a54e541f0f914b4bffe",
+      "provider": "Tripo Studio",
+      "modelId": "01a225db-7c4f-72e6-b9aa-ff7988a2955d",
+      "taskId": "01a225da-5356-77d2-962b-9a81c5f6a8df",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-tree-birch-catalog-v1",
+      "prompt": "One game-ready realistic small northern birch tree, complete isolated birch, one trunk with natural silver and charcoal patches, rooted at a single point, young interior forest tree approximately seven metres tall, irregular small leaves on thin dark branches, loose rounded summer crown, keep trunk and several branch forks visible. Green fresh broadleaf shape. No roots protruding sideways, soil, base, duplicate trees, photogrammetry bubble, terrain or landscape. Neutral shadow-free material; fine readable leaf clusters from overhead.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.37,
+        0.12
+      ],
+      "triangles": [
+        15580,
+        5764,
+        1869
+      ]
+    },
+    {
+      "folder": "canteen-v2",
+      "glb": "canteen-v2.glb",
+      "origin": "expansion",
+      "sha256": "dd744695844360a2b1240d2baa1e03e07a99876ff4a1fd56505efafd4e3ed6f7",
+      "provider": "Tripo Studio",
+      "modelId": "01a225dc-f888-7e70-b7ec-46e59e5bb886",
+      "taskId": "01a225db-b778-7c7f-914a-cf840b6c0ce9",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-canteen-v2-catalog-v1",
+      "prompt": "One finished rectangular canteen building for a European industrial campus, one single-storey building with a modest grey shallow gable roof, cream stucco and stone base, a front red double door with a canopy and an accessible step-free entrance under it. Small simple rectangular intact closed opaque blue-grey windows flush to fully enclosed solid walls, subtle ventilation hood, modest gutters, neutral sunlight. Complete clean functional building, independent prop and level foundation. Avoid transparent glazing, missing walls, shattered glass, ruination, distressed text, signs, food, benches, plants, pavement or plinth.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        32616,
+        15003,
+        5870,
+        2771
+      ]
+    },
+    {
+      "folder": "sawmill-cargo",
+      "glb": "sawmill-cargo.glb",
+      "origin": "expansion",
+      "sha256": "e5e1da6ebde127239977a21c1a4f2b5119818a7788720eea6530fd3ecc482508",
+      "provider": "Tripo Studio",
+      "modelId": "01a225df-19c2-7a53-9811-7c73238a1644",
+      "taskId": "01a225dd-1676-79b3-931b-4eefd5c395ec",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-sawmill-cargo-catalog-v1",
+      "prompt": "Small isolated neat bundle of four spruce timber logs tied into a low squared stack, game prop for an industrial woodland logistics yard. Cut ends visible on both sides with warm grain rings, irregular dark brown bark, slight naturally varied diameter, two narrow dark bands keeping the bundle together, no pallet, no soil or stand, no characters, no trees, no labels. Approximately 2 metres long and 70 centimetres wide, short realistic bark detail, clear low silhouette.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        3510,
+        1509,
+        526
+      ]
+    },
+    {
+      "folder": "refinery",
+      "glb": "refinery.glb",
+      "origin": "expansion",
+      "sha256": "5d4fb2024f2ddc0bae3ca5bc81d93bca927ee189f7b1286c955e58456f46be82",
+      "provider": "Tripo Studio",
+      "modelId": "01a2263c-383f-7a5e-b5cb-cc902ec0fa05",
+      "taskId": "01a2263a-4fe8-7234-b952-db9b0903b1a9",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-refinery-catalog-v1",
+      "prompt": "One isolated small modular oil refinery processing unit within a single 12 by 10 metre rectangular footprint for a logistics strategy game. Two modest thin fractional distillation columns, short side ladder and catwalk, grey heat exchangers, compact visible processing drum and bends in plausible bolted pipework. Cream pump house with a clearly accessible grey service door along the front. Subtle industrial safety orange, weathered industrial grey metal. Level metal footings, restrained height. No landscape, vehicles, oil rig, real logo, writing, smoke, flare, skid outside the main footprint or scenery.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        54068,
+        24871,
+        9732,
+        4595
+      ]
+    },
+    {
+      "folder": "parts-plant",
+      "glb": "parts-plant.glb",
+      "origin": "expansion",
+      "sha256": "d09790565d64854dec58c0b52d005392aef013fabb9fa8c40eca29c110eaf03c",
+      "provider": "Tripo Studio",
+      "modelId": "01a2263d-7ac9-7a1d-b834-7b4ac765c323",
+      "taskId": "01a2263b-fbb2-74e9-9655-1049e35b20c2",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-parts-plant-catalog-v1",
+      "prompt": "Single compact modern machine parts workshop building, one realistic industrial architecture mesh for a logistics town. Two compact joined grey corrugated workshops with a medium-height central tool bay, roof monitors and vent stack, closed dark grey delivery roller shutter with red steel trim, a worker entry under a short canopy on the same facade. Small matte dark blue grey intact glazing in flush windows. Weathered muted neutral steel, pale high skirting, black asphalt absent, no stage or scene, no cars, workers, signs, text, brands or duplicate parts.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        31970,
+        14706,
+        5753,
+        2716
+      ]
+    },
+    {
+      "folder": "furniture-factory",
+      "glb": "furniture-factory.glb",
+      "origin": "expansion",
+      "sha256": "25d20a7892f0fe815718c15db6d6496872c6e203ec85100d3240d24dde28b6f4",
+      "provider": "Tripo Studio",
+      "modelId": "01a2263d-f552-7f3c-a9ff-aa36e45103ac",
+      "taskId": "01a2263c-6913-719e-a356-8ee2acd2a461",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-furniture-factory-catalog-v1",
+      "prompt": "One isolated small furniture factory for a realistic logistics settlement. Rectangular low workshop building with closed pale wood slatted cladding over a dark brick base, industrial dark metal sawtooth roof, dark flush intact glass panels, a contained shipping roller door, small canopy over the separate front worker entry. A plausible exterior sawdust collection system with one squat silver cyclone and duct entering the wall, fully within footprint. No props, landscaping, vehicles, smoke, signs, text or brands.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        34421,
+        15833,
+        6195,
+        2925
+      ]
+    },
+    {
+      "folder": "logging-camp-v2",
+      "glb": "logging-camp-v2.glb",
+      "origin": "expansion",
+      "sha256": "e526a8d71557158b491bdf6f9179ddfc1a40fb2bf7ce2ec566e93bcff6b4874d",
+      "provider": "Tripo Studio",
+      "modelId": "01a22641-ed90-71e2-9aa1-4226a107fa9b",
+      "taskId": "01a22640-ce2f-7aab-89e2-b80fbf36d08c",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-logging-camp-v2-catalog-v1",
+      "prompt": "One standalone rectangular grey corrugated timber loading shed, single enclosed graphite metal office wing adjoining a simple open timber transfer bay all beneath one level shallow-pitch roof. Logistics town game architecture, no hoist, no signage, no markings, no brand, no decals or readable letters. Only two small closed opaque dark blue window panels flush to the office wall and one plain painted front door. Under the open portion are two rigid cradles and a short separate conveyor on safety-orange stands. Clean flat exterior footings within the footprint, no paving, ground plane, surrounding landscape or trees. Soft neutral material and modern compact industrial proportions.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        31362,
+        14426,
+        5644,
+        2665
+      ]
+    },
+    {
+      "folder": "recovery-cache",
+      "glb": "recovery-cache.glb",
+      "origin": "expansion",
+      "sha256": "c336301db64a9747f65f5ac667c40284f11b2773532518e26abfb7d1616dce65",
+      "provider": "Tripo Studio",
+      "modelId": "01a22641-d271-7810-a37d-800259d6ea29",
+      "taskId": "01a2263f-e360-76f9-923e-3e304274dee2",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-recovery-cache-catalog-v1",
+      "prompt": "One standalone small cache for recovered materials at a logistics construction site, compact dark polymer pallet box with slatted timber inserts and two simple metallic corner brackets on a low, clean wood pallet. A tightly secured plain muted orange tarp across the top, matte texture with wear, visually distinct from regular warehouse pallets. Game prop on a flat footprint, no terrain, plants, ground, text, surrounding debris, or second object.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        4198,
+        1805,
+        629
+      ]
+    },
+    {
+      "folder": "stock-boards",
+      "glb": "stock-boards.glb",
+      "origin": "expansion",
+      "sha256": "ce0d2709e412dd7d2237b9072162a71d9919ecf6cccbcd5d3de900b5927f692c",
+      "provider": "Tripo Studio",
+      "modelId": "01a22645-69e9-7e46-95af-9bdd72b919f2",
+      "taskId": "01a22644-60a6-78f3-804b-9a3298854e90",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-boards-catalog-v1",
+      "prompt": "Single isolated low game prop: neatly banded stack of pale planed lumber boards (flat rectangular straight pieces of kiln dried spruce, sawn edges), approximately 1.4 m long, two dark packing bands, some subtle grain and end grain face. Stack must rest flat, overhang absent, compact shape. PBR neutral light, no dirt platform, no scene, no writing, no display stand, no character, no log bark.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        2426,
+        1043,
+        363
+      ]
+    },
+    {
+      "folder": "stock-coal",
+      "glb": "stock-coal.glb",
+      "origin": "expansion",
+      "sha256": "16559a25c0cf3417265b32ac412a9096998e27b1abcc5df96f37af173400746c",
+      "provider": "Tripo Studio",
+      "modelId": "01a22647-191b-77d2-914b-099f9bd5f727",
+      "taskId": "01a22645-e19a-787a-8eec-6b184e350c70",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-coal-catalog-v1",
+      "prompt": "One isolated small low industrial stockpile of black bituminous coal, slabby segmented anthracite-black rocks with readable angular shapes and subtle warm charcoal highlights, arranged in one joined compact heap, flat underside and clear silhouette from elevated game camera. No logo, dirt plane, props, separate clusters, grass, display stand or surrounding landscape.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        2678,
+        1151,
+        400
+      ]
+    },
+    {
+      "folder": "stock-food",
+      "glb": "stock-food.glb",
+      "origin": "expansion",
+      "sha256": "0a33e8f26e9fead4d05dd4a6554a81a21816c23812011e814aabd633b061fe0f",
+      "provider": "Tripo Studio",
+      "modelId": "01a22649-7080-7d1d-8d63-3d44351363f8",
+      "taskId": "01a22647-96e9-7185-8895-bbaba4ecdd6a",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-food-catalog-v1",
+      "prompt": "One compact industrial pallet of neatly stacked closed matte kraft brown food boxes inside a pale orange stretch wrap band, plain containers with no readable print, packing tape seam and a low wooden pallet, contemporary logistics strategy game movable prop. Accurate shape, neutral light, no landscape, texture ground, second object, characters, labels, logo or damage.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        2256,
+        970,
+        338
+      ]
+    },
+    {
+      "folder": "stock-household",
+      "glb": "stock-household.glb",
+      "origin": "expansion",
+      "sha256": "a84305fbb60173e588e1e5a532539cc7beb2ebf4777ce81ec84b53853d3b7ce9",
+      "provider": "Tripo Studio",
+      "modelId": "01a2264a-3d20-774e-9853-9935ef6740b6",
+      "taskId": "01a22647-66c3-7cbb-b36a-91ad7cd61dda",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-household-catalog-v1",
+      "prompt": "One compact closed stack of household-goods crates, straight dark blue rectangular plastic bins with rounded ribbed edges, two dark retaining bands on a low wooden pallet. Realistic storage prop, matte painted dark blue, clear distinct shape from overhead, single object with no loose parts, no ground plane, platform, text, lettering, printed labels, people or scenery.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        2418,
+        1039,
+        362
+      ]
+    },
+    {
+      "folder": "rail-depot",
+      "glb": "rail-depot.glb",
+      "sha256": "d456203f456a315bea02f4cb2c0b93c40a0fab495b5a5f85631441ef4b1dd055",
+      "provider": "Tripo Studio",
+      "taskId": "01a22664-0ca7-736e-880f-9039c337b364",
+      "modelId": "01a22664-ea3e-7ee3-9c98-a824f789d020",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "externalReferences": [],
+      "origin": "expansion",
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        38204,
+        17572,
+        6876,
+        3247
+      ]
+    },
+    {
+      "folder": "bus-body",
+      "glb": "bus-clean.glb",
+      "sha256": "fe0645cbe701a91a21da6f8970706a13e8ed89534384bb29acac0356cc298208",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a22761-341c-7655-acc6-4e108124758a",
+      "modelId": "01a22762-6906-7291-b453-6e098203efdc",
+      "parentModelId": null,
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.44,
+        0.15
+      ],
+      "triangles": [
+        24060,
+        10770,
+        4328
+      ]
+    },
+    {
+      "folder": "stock-steel-v2",
+      "glb": "stock-steel-v2.glb",
+      "origin": "expansion",
+      "sha256": "1515969eefcd248fd47f672e284abf5a060d68e5a80f1282f42aff23ea5d0cf1",
+      "provider": "Tripo Studio",
+      "taskId": "01a22666-a119-7ec3-9357-7761a32c4217",
+      "modelId": "01a22668-93ca-7d02-b11d-24f326c2169d",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-steel-v2-priority-v1",
+      "prompt": "One small industrial prop, a single solid rectangular stack of new galvanized steel sheets on one plain wood pallet. Clear flat rectangular bundle with thin layered straight edges and two simple worn black packing straps. Matte brushed medium cool grey finish with low reflections, a geometric solid silhouette. Flat underside no road, ground, labels, other stacks or props.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        3447,
+        1482,
+        516
+      ]
+    },
+    {
+      "folder": "stock-crude",
+      "glb": "stock-crude.glb",
+      "origin": "expansion",
+      "sha256": "0eaa3b647e579318e70195bc6b028674dbe6f6e008e1cf2fef068ebb055f90d0",
+      "provider": "Tripo Studio",
+      "taskId": "01a22666-ec17-77e6-baa5-6c24ad58325c",
+      "modelId": "01a22668-5047-711f-84b5-8d4094dcd484",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-crude-priority-v1",
+      "prompt": "One small industrial cargo assembly, two olive black round sealed oil drums of same size strapped to a compact wood pallet, simple muted handling rings, solid ends, subtle wear on matte painted steel. Modern logistics game prop. Flat base, no spill, external ground, external apparatus, writing, logo or other objects.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        3922,
+        1686,
+        588
+      ]
+    },
+    {
+      "folder": "stock-fuel",
+      "glb": "stock-fuel.glb",
+      "origin": "expansion",
+      "sha256": "b49571245de57514a322000b66de755ebc8e36156b6c4e28f4d53015350bd3f9",
+      "provider": "Tripo Studio",
+      "taskId": "01a22668-dffb-73dc-9e21-b71adec63265",
+      "modelId": "01a2266a-9b47-7054-a38a-ef689a5c7700",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-fuel-priority-v1",
+      "prompt": "A single compact orange-red sealed fuel cargo assembly formed by three tightly banded large hard-shell metal jerry cans with ribbed sides and solid narrow handles on a thin pallet. Contemporary professional logistics game art. Flat base, restrained dark red and red brown paint, no branding, letters, hazard text, shine, scenery or external objects.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        3888,
+        1671,
+        582
+      ],
+      "roughnessFloor": 0.35
+    },
+    {
+      "folder": "stock-parts",
+      "glb": "stock-parts.glb",
+      "origin": "expansion",
+      "sha256": "591d6782847fe15bad46fc46cf1696c5c85625bcc6a192869661eb117085ef25",
+      "provider": "Tripo Studio",
+      "taskId": "01a22668-83ff-7117-8542-fef2bf12e048",
+      "modelId": "01a2266a-54e5-77bb-b59d-9e2556ded71f",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-parts-priority-v1",
+      "prompt": "One compact shallow open packing crate of machine parts, clearly visible nonmoving pair of medium-sized grey machined cogs and one squared flange inside on a tan raw wood skid. Stack as one rigid coherent prop with flat underside and a clear low silhouette. Low reflectivity, no text, logo, other props or ground.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        4246,
+        1825,
+        636
+      ]
+    },
+    {
+      "folder": "stock-furniture",
+      "glb": "stock-furniture.glb",
+      "origin": "expansion",
+      "sha256": "c07f08f709bd16c58f28ddca2a0cd6b9ed5597f06376f73f4a76fd24060a208e",
+      "provider": "Tripo Studio",
+      "taskId": "01a2266a-e236-754c-aefd-705d6916a129",
+      "modelId": "01a2266c-ff1a-79ff-8151-a5b19221f942",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-furniture-priority-v1",
+      "prompt": "One single low wood pallet loaded with a tightly packed brown cardboard flatpack furniture kit and restrained pale green retention straps, layers of larger flat rectangles and shorter rails visible in a side cut, enclosed cargo, simple readable silhouette, no brand, text, staging ground, extra pallets or people.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        3232,
+        1389,
+        484
+      ]
+    },
+    {
+      "folder": "stock-chemicals",
+      "glb": "stock-chemicals.glb",
+      "origin": "expansion",
+      "sha256": "16575f795edebe291c47dcca6b44092adfc53451839cbecdd1081ad077bfa6ef",
+      "provider": "Tripo Studio",
+      "taskId": "01a2266a-8bd1-7cd3-9d0e-8bcc187fe842",
+      "modelId": "01a2266c-ae30-70c4-8764-34e642958ddf",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-stock-chemicals-priority-v1",
+      "prompt": "One single modern industrial logistics cargo prop, a white opaque square intermediate bulk container, robust wider pale off-white tank in a continuous matte galvanized square protective cage with a double blue center band and low pallet. Flat base, no label, text, hazard icon, high gloss, ground, additional props, or floating pieces.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        3664,
+        1575,
+        549
+      ]
+    },
+    {
+      "folder": "site-footings",
+      "glb": "site-footings.glb",
+      "origin": "expansion",
+      "sha256": "711920fb755a7c2c2c04a864fbe7bd43540c213eda510a177c37bca3c2afe304",
+      "provider": "Tripo Studio",
+      "taskId": "01a2266d-55e0-76b8-a17b-ae3e23971f62",
+      "modelId": "01a2266e-a99e-7754-ac45-84f1d6493fd4",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-site-footings-priority-v1",
+      "prompt": "A compact isolated 3D building construction site foundation kit for an industrial logistics game. Rectangular low poured concrete floor with dark crushed stone center and a simple perimeter of low rectangular footings and held thin timber forms. Keep every part low and inside rectangular bounds, realistic materials and one flat underside. No machinery, persons, doors, scaffold, upper floor, grass, mud spills, signage, text or ground beyond footprint.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        13750,
+        6325,
+        2475,
+        1168
+      ]
+    },
+    {
+      "folder": "site-frame",
+      "glb": "site-frame.glb",
+      "origin": "expansion",
+      "sha256": "1a21979eefba4ed324d24285a8e511f608cefdf9e4250f7e83aa7f5b37e2cf32",
+      "provider": "Tripo Studio",
+      "taskId": "01a2266d-0212-74b3-b71c-52a4159247b1",
+      "modelId": "01a2266e-65f5-77cb-ad22-ec1b8a4329ac",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-site-frame-priority-v1",
+      "prompt": "Single isolated unfinished compact rectilinear building skeleton for a realistic industrial logistics game. Six upright steel columns evenly spaced on rectangular frames, exposed joints, credible diagonal bracing and four beams at the top, thin dark grey column anchors on a low flat concrete slab, frame without walls and roof. Muted slate steel, tactile rough concrete. No crane, scenery, text, ground outside slab, loose props or logos.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1.0,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        14936,
+        6869,
+        2687,
+        1268
+      ]
+    },
+    {
+      "folder": "chemical-plant-v2",
+      "glb": "chemical-plant-v2.glb",
+      "origin": "expansion",
+      "sha256": "9a2a71a253aab4a16c1ee41257e363905a0f0638c902b1b01c777d78ee99e4ac",
+      "provider": "Tripo Studio",
+      "taskId": "01a2266e-f987-74d6-b239-06c386e8ed2c",
+      "modelId": "01a22670-3238-7ccd-850a-753c588be2a4",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-chemical-plant-v2-priority-v1",
+      "prompt": "One isolated compact industrial chemical processing building prop. One closed matte pale grey rectangular utility building with a shallow roof and concrete base. Two short broad closed light grey covered mixing drums attached by two thick enclosed dull blue pipes, restrained safety orange, one plain dark worker door. No external thin piping, metallic glints, lighting artifacts, signage, readable words, real logos, flames, people, or scenery.",
+      "externalReferences": [],
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        40300,
+        18538,
+        7254,
+        3425
+      ],
+      "roughnessFloor": 0.28
+    },
+    {
+      "folder": "stock-ore-v3",
+      "glb": "stock-ore-v3.glb",
+      "origin": "expansion",
+      "sha256": "6887e5b3e540671870a88e24066b48e2674971aa892316e7e67010f5a86c7183",
+      "provider": "Tripo Studio",
+      "taskId": "01a2266e-f4d1-7725-a66c-b8e52aa6522c",
+      "modelId": "01a2266f-a6f0-7690-86c1-b05979446630",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "generationKey": "vector-logistics-ultra-stock-ore-v3-priority-v1",
+      "prompt": "An isolated small game prop, a low broad pile of deep brick-red angular mineral stones. Realistic matte dry rust-colored rock fragments with a plain flat underside, chunky distinct surfaces, one connected small pile for a freight yard. No dirt ground, text, labels, people, or surrounding objects.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        4462,
+        1918,
+        669
+      ]
+    },
+    {
+      "folder": "rail-module",
+      "glb": "rail-module.glb",
+      "origin": "expansion",
+      "sha256": "442f1ed01f370ec26e43f1836ac5999f118987d917584d607b9cd3bc49ca0f55",
+      "provider": "Tripo Studio",
+      "taskId": "01a2266f-e25f-787d-b276-cc15f2af647f",
+      "modelId": "01a22670-be90-770d-8dab-8b93af1337c2",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-rail-module-priority-v1",
+      "prompt": "One straight modular 4 metre industrial railroad track section game object. Two perfectly straight slender parallel matte polished steel rails, seven uniform dark brown worn wooden ties across them fixed by small fasteners, a thin dark ballast aggregate rectangular base, clean flat underside. Standard industrial scale, rails aligned to the length axis, no platform, signage, vehicles, background, terrain, curved rails, or additional track.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        2852,
+        1226,
+        427
+      ],
+      "roughnessFloor": 0.33,
+      "crossSection": [
+        0.244,
+        0.741,
+        0.1810810811,
+        0.8189189189
+      ]
+    },
+    {
+      "folder": "road-module",
+      "glb": "road-module-v2.glb",
+      "sha256": "5b4d44846842643541ec8f5eacaaa8205549f6f8ad2b053fd32566d92dba63af",
+      "provider": "Tripo Studio",
+      "taskId": "01a22756-b217-71ef-b3af-7fb3dd1a0a08",
+      "modelId": "01a22758-4571-7de8-992c-4a02d5195f6c",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-road-module-img-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "crop": [
+        0.13,
+        0.87,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.48,
+        0.2
+      ],
+      "triangles": [
+        7570,
+        3632,
+        1513
+      ],
+      "roughnessFloor": 0.62
+    },
+    {
+      "folder": "wagon-bed",
+      "glb": "wagon-clean.glb",
+      "sha256": "4fc6c3924a511a7c2dc1b4ec72874d8ee80dd9cf069d6177f993ce50c8e1b6a6",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a22762-b1d9-7360-b899-b32bc23c1d8d",
+      "modelId": "01a22764-86e5-7847-8afe-d05377842997",
+      "parentModelId": null,
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.44,
+        0.15
+      ],
+      "triangles": [
+        18594,
+        10293,
+        6628
+      ]
+    },
+    {
+      "folder": "truck-bed",
+      "glb": "truck-bed.glb",
+      "sha256": "af827cba41c50b1e0d315c671e97f85667d90c6a025ebe245498b80076d3f5da",
+      "provider": "Tripo Studio",
+      "taskId": "01a226cd-7abc-752c-b536-983d15e23653",
+      "modelId": "01a226ce-c26a-7616-b72d-53ebf26b2d4f",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "externalReferences": [],
+      "origin": "expansion",
+      "forward": "-x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.44,
+        0.15
+      ],
+      "triangles": [
+        12786,
+        5624,
+        1917
+      ],
+      "crop": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "folder": "tree-aspen",
+      "glb": "tree-aspen.glb",
+      "origin": "expansion",
+      "sha256": "556abc53a071dc39eb8418bf0dbf25731dd38ecee1f19c8f2fe9c20dd30078f6",
+      "provider": "Tripo Studio",
+      "taskId": "01a226ce-ffb5-72e7-87db-d194f8309cd6",
+      "modelId": "01a226d0-a1ea-7341-8dba-2e6bd0fae32e",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-tree-aspen-priority-v1",
+      "prompt": "One isolated realistic European aspen tree summer form, tall slender grey green trunk, slightly oblong open crown with round jade green leaves, a few visible smaller forks, healthy soft green foliage. Ground pivot at trunk base, no rocks, dirt, background, multiple plants, or stand.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.37,
+        0.12
+      ],
+      "triangles": [
+        12444,
+        4604,
+        1493
+      ]
+    },
+    {
+      "folder": "tree-spruce",
+      "glb": "tree-spruce.glb",
+      "origin": "expansion",
+      "sha256": "0e5a002b0f9810252e3e9bc47b8a2c600e65978b7871ba053bd1224ffd1bd7b0",
+      "provider": "Tripo Studio",
+      "taskId": "01a226d0-e10d-77e9-9767-db85f16d4083",
+      "modelId": "01a226d2-1e5f-77da-ba87-fec86b368bc8",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-tree-spruce-priority-v1",
+      "prompt": "One isolated tall dark green Norwegian spruce game tree, narrow conical triangular crown tapering to a fine leader, airy stepped branch masses with subtle descending needles, accurate reddish grey trunk with bare lower stem, coarse forest silhouette. No clump, forest, ground, text, scene, base or roots outside trunk.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.37,
+        0.12
+      ],
+      "triangles": [
+        15102,
+        5587,
+        1811
+      ]
+    },
+    {
+      "folder": "scenery-rock",
+      "glb": "scenery-rock.glb",
+      "origin": "expansion",
+      "sha256": "8af61066f94ddc1be5a047d4e7f2446b95f5542712b109327df015e4bf1331db",
+      "provider": "Tripo Studio",
+      "taskId": "01a226d2-b672-7c4a-844c-eeeccdfccb08",
+      "modelId": "01a226d3-f706-7b23-bffb-6293482667e1",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "generationKey": "vector-logistics-ultra-scenery-rock-priority-v1",
+      "prompt": "One isolated low river-bank boulder, broad asymmetrical realistic slate grey sedimentary rock with warm grey seams, worn chipped edges, subtle moss only in cracks. Clear chunky silhouette and flat buried underside. One rock only, no terrain, shore, soil, grass, stand, water or baked background.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.4,
+        0.14
+      ],
+      "triangles": [
+        4530,
+        1812,
+        634
+      ]
+    },
+    {
+      "folder": "scenery-fern",
+      "glb": "scenery-fern.glb",
+      "origin": "expansion",
+      "sha256": "eea2f1de625afb040d7c08b36805267b53b88ba665eade1df9c22f2cfe4a7a4d",
+      "provider": "Tripo Studio",
+      "taskId": "01a226d6-83f5-70bc-9cc6-ea50e535af2e",
+      "modelId": "01a226d7-487c-79c8-bf42-b32be8ce413a",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "generationKey": "vector-logistics-ultra-scenery-fern-priority-v1",
+      "prompt": "One isolated small woodland fern for a game, five upward arching bright green feathered fronds and three short fronds, all joined at one rooted center. Thin matte green leaves, no pot, ground, soil, shadow plate, background, other objects or text.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.48,
+        0.18
+      ],
+      "triangles": [
+        3119,
+        1497,
+        561
+      ],
+      "roughnessFloor": 0.55
+    },
+    {
+      "folder": "gate-booth-v2",
+      "glb": "gate-booth-v2.glb",
+      "origin": "expansion",
+      "sha256": "b5225ec55ddf2f8479485dcb3c4573c7f50c0707e5336a3e7b19d06434f0b4be",
+      "provider": "Tripo Studio",
+      "taskId": "01a226d9-28d2-7a0b-8c88-164962d7c65e",
+      "modelId": "01a226da-1072-7541-9ecd-b4aefd5c83da",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "generationKey": "vector-logistics-ultra-gate-booth-v2-priority-v1",
+      "prompt": "One isolated single-storey compact modern prefabricated industrial security booth, closed graphite grey corrugated walls, opaque rectangular dark blue office window and a simple plain outward worker door. Small light grey flat roof and base skirting. No traffic arm, gate, rails, bollards, turnstiles, ground, platform, signs, labels, text or other objects.",
+      "externalReferences": [],
+      "forward": "+y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.16
+      ],
+      "triangles": [
+        18834,
+        8475,
+        3013
+      ],
+      "crop": [
+        0.0,
+        0.78,
+        0.05,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "roughnessFloor": 0.48
+    },
+    {
+      "folder": "machine-upper-v2",
+      "glb": "excavator-rigged.glb",
+      "sha256": "0908239ed1d4a0c59313da5abe2ab9a7d0b14159c14706a19b51e3aab12b1405",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a2276a-6dc4-76e0-a30e-14fdb0ed9875",
+      "modelId": "01a2276b-575a-7758-992b-0115de588131",
+      "parentModelId": null,
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.16
+      ],
+      "triangles": [
+        11020,
+        4956,
+        1759
+      ],
+      "roughnessFloor": 0.38
+    },
+    {
+      "folder": "bridge-abutment",
+      "glb": "bridge-abutment.glb",
+      "origin": "expansion",
+      "sha256": "6a895741d440aecf77177ea8f0e6990657578ebbe32f4ba1d6287aff6b2e0e78",
+      "provider": "Tripo Studio",
+      "taskId": "01a226e2-0aae-7dd3-88c2-749bbf197e2e",
+      "modelId": "01a226e2-e163-7f2b-bbdd-301da47becdd",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "generationKey": "vector-logistics-ultra-bridge-abutment-priority-v1",
+      "prompt": "One compact cast concrete railway bridge end abutment, isolated object, flat back and flat rectangular foundation, rectangular head with two heavy rectangular internal bearing plates on top and a thin dark weather line under the top lip. Front is a single battered straight wall. Horizontal width 3.2 metres, front to back depth 1.15 metres, height 1.3 metres. Newly maintained modern industrial infrastructure. Visible subtle shallow horizontal panel seams and edge bevels, restrained blue-gray mineral color and a little warm aggregate in pores. A simple clear silhouette for an isometric logistics game, with baked fine neutral PBR material. Include only this repeating structural module. Centered, full visible, clean neutral studio background.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.43,
+        0.15
+      ],
+      "triangles": [
+        13164,
+        5659,
+        1974
+      ],
+      "roughnessFloor": 0.54
+    },
+    {
+      "folder": "deposit-iron",
+      "glb": "deposit-iron.glb",
+      "origin": "expansion",
+      "sha256": "b2c7d627522e537f9adac248c06972932dd43551aeb19ffda210da61f57e4e8d",
+      "provider": "Tripo Studio",
+      "taskId": "01a226e4-9547-7a09-b8d8-9e391365c422",
+      "modelId": "01a226e5-c2e5-7866-8da8-50b3f434682b",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "generationKey": "vector-logistics-ultra-deposit-iron-priority-v1",
+      "prompt": "One ground-level iron ore outcrop, isolated flat-based terrain prop for a modern stylized logistics game. Only one low wide formation of rough angular charcoal stone with rusty reddish brown iron-rich exposed strata and small loose oxidized fragments at its base. Horizontal footprint 3.5 metres across, 2.9 metres deep, maximum height 0.84 metres, low profile and steep fractured faces. Painterly neutral PBR, geological rather than shiny precious-metal crystals, matte. View centered, complete standalone object on plain studio background.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.38,
+        0.13
+      ],
+      "triangles": [
+        12404,
+        4713,
+        1612
+      ],
+      "roughnessFloor": 0.57
+    },
+    {
+      "folder": "deposit-coal",
+      "glb": "deposit-coal.glb",
+      "origin": "expansion",
+      "sha256": "a8efaaeae887a968f3e63703e4758df5d184f7e9169ec015a086e7adf56372d2",
+      "provider": "Tripo Studio",
+      "taskId": "01a226e4-9079-7f03-8d60-8fd935b95de8",
+      "modelId": "01a226e5-6358-7bc7-9cf1-cfc98fef5ab5",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "generationKey": "vector-logistics-ultra-deposit-coal-priority-v1",
+      "prompt": "One isolated natural coal seam outcrop prop for an industrial logistics game. Low broad ground-level section of fractured slate with layered sooty matte black coal exposed in two near-horizontal bands and subtle gray shale above. Cluster of natural angular rock planes, flat bottom. Width 3.4 metres, depth 3 metres, maximum height 0.80 metres, flat and low. Distinct geological outcrop silhouette, broken strata and sparse small rubble integrated in the base. Neutral studio background, modern stylized PBR 3D game asset.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.38,
+        0.13
+      ],
+      "triangles": [
+        12638,
+        4801,
+        1642
+      ],
+      "roughnessFloor": 0.57
+    },
+    {
+      "folder": "deposit-crude",
+      "glb": "deposit-crude.glb",
+      "origin": "expansion",
+      "sha256": "daa04ba3ecf3469275688606dd17a381cf3200b77907a62be579688061e088b3",
+      "provider": "Tripo Studio",
+      "taskId": "01a226e5-e0d8-70ca-8e4f-6c2bc3ad261c",
+      "modelId": "01a226e7-1c11-78b7-970d-dadd2a5e1cd9",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "generationKey": "vector-logistics-ultra-deposit-crude-priority-v1",
+      "prompt": "Single isolated petroleum seep outcrop on an earthy low irregular mound, a flat ground prop for a modern isometric industrial game. Rough gently sloping charcoal underlayer with subtle brown sediment at edges and a shallow dark petroleum patch in a depression, weathered rock emerging around it. Width 3.5m and height 0.5m. Quiet natural features only, dimensional with flat underside. Distinct from coal. Neutral studio light and background, color and roughness surface PBR.",
+      "externalReferences": [],
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.38,
+        0.13
+      ],
+      "triangles": [
+        12588,
+        4783,
+        1636
+      ],
+      "roughnessFloor": 0.24
+    },
+    {
+      "folder": "worker-female-07",
+      "glb": "female-07-rig.glb",
+      "sha256": "37cd5a5c57387384fd1ec8582af52b78967db960124369098a8c8eeba79a7b72",
+      "provider": "Tripo Studio",
+      "taskId": "01a22772-32bd-7833-93b7-d4aaf82cf05e",
+      "modelId": "01a22773-2bcd-723e-897a-62a88c7d530e",
+      "parentModelId": "01a2276e-fa28-76ff-8d7d-9d1a3db09bdc",
+      "operation": "rig_model",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        19838,
+        8927,
+        3371
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-female-08",
+      "glb": "female-08-rig.glb",
+      "sha256": "918df2fa072c1cbc94974ac6401e613f29037bb7d20b234e605d78d1f039a875",
+      "provider": "Tripo Studio",
+      "taskId": "01a22773-c786-7a9a-8b01-cbea38801794",
+      "modelId": "01a22774-d32d-7af1-9311-d684e83eed9e",
+      "parentModelId": "01a22771-b5e1-7935-bfde-925ba86cbddb",
+      "operation": "rig_model",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        17002,
+        7650,
+        2890
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male-07",
+      "glb": "male-07-rig.glb",
+      "sha256": "41fda5ab6374f1adb7501f69dcbeb3bd23cd7afb6bad27d685e7a531dc5d74a7",
+      "provider": "Tripo Studio",
+      "taskId": "01a2276d-f893-7cc2-9815-762896952a20",
+      "modelId": "01a2276e-3453-731e-a23b-1a2240380189",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20260909",
+      "idempotencyKey": "vl-ultra-v2-rig-male-07-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        19850,
+        8932,
+        3374
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "worker-male-08",
+      "glb": "male-08-rig.glb",
+      "sha256": "1f3a83b1bf8d8679a4e8d1a71c67c18fed4e4ce5269bff6d540402ee2d295b9b",
+      "provider": "Tripo Studio",
+      "taskId": "01a22774-d7c5-7eae-94ae-f76fda54e756",
+      "modelId": "01a22775-f8d4-72d3-96b6-d505074acb74",
+      "parentModelId": "01a22772-1e14-7ade-8a1a-690987a9883e",
+      "operation": "rig_model",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        17788,
+        8004,
+        3023
+      ],
+      "roughnessFloor": 0.76
+    },
+    {
+      "folder": "prop-satchel",
+      "glb": "prop-satchel.glb",
+      "sha256": "14d109d68dcb6ad65a6b57df2d4bc9040881c3307df3ee0a08414314319c5557",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a22777-e73a-72a4-9e9d-3fc568c7e290",
+      "modelId": "01a22778-9af5-7ac6-a7a0-ecbceec14e84",
+      "parentModelId": "01a22776-a2e8-7c57-b549-3c7ee903a8fd",
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        6220,
+        2799,
+        1057
+      ],
+      "roughnessFloor": 0.72
+    },
+    {
+      "folder": "prop-wrench",
+      "glb": "prop-wrench.glb",
+      "sha256": "f8a7e32e4bb253c0f09578dd342b2bc6467e754501a75c13e62da3fc1318f179",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a22777-e73a-72a4-9e9d-3fc568c7e290",
+      "modelId": "01a22778-9af5-7ac6-a7a0-ecbceec14e84",
+      "parentModelId": "01a22776-a2e8-7c57-b549-3c7ee903a8fd",
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        2838,
+        1276,
+        482
+      ],
+      "roughnessFloor": 0.35
+    },
+    {
+      "folder": "prop-hammer",
+      "glb": "prop-hammer.glb",
+      "sha256": "e0bd8ecf00ccffff7a1fe2b2baa8d8fdb1aece8270e5f7917e66cbd225035206",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a22777-e73a-72a4-9e9d-3fc568c7e290",
+      "modelId": "01a22778-9af5-7ac6-a7a0-ecbceec14e84",
+      "parentModelId": "01a22776-a2e8-7c57-b549-3c7ee903a8fd",
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        2638,
+        1187,
+        448
+      ],
+      "roughnessFloor": 0.55
+    },
+    {
+      "folder": "dump-bed",
+      "glb": "dump-bed.glb",
+      "sha256": "f4ad3d8b650b3920739754a5f736ed9d8221a97c11afd1482a33a10eb495a8af",
+      "provider": "Tripo Studio",
+      "taskId": "01a2275c-3a36-7a9e-bcb3-301648f2d0d0",
+      "modelId": "01a2275d-adce-7742-9fe7-1146d9bf0b87",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-dump-bed-img-01",
+      "origin": "acceptance",
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.44,
+        0.15
+      ],
+      "triangles": [
+        9536,
+        4195,
+        1430
+      ]
+    },
+    {
+      "folder": "wheel-road",
+      "glb": "wheel-road.glb",
+      "sha256": "dcd76cddcb5b824bce958913d0d0983073163312eaa5a72b26e10bbb2a223899",
+      "provider": "Tripo Studio",
+      "taskId": "01a2275e-2210-755a-b1f0-c7a91d2dcce0",
+      "modelId": "01a2275f-b4c9-70da-aeed-6dddb77b1827",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-wheel-road-img-01",
+      "origin": "acceptance",
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.42,
+        0.15
+      ],
+      "triangles": [
+        7358,
+        3089,
+        1103
+      ],
+      "roughnessFloor": 0.55
+    },
+    {
+      "folder": "wheel-rail",
+      "glb": "wheel-rail.glb",
+      "sha256": "0318fcc975fecb5d96cfbf22af08aac1118c8a862c09eefac397c42ce8659448",
+      "provider": "Tripo Studio",
+      "taskId": "01a2275e-e651-7e17-9cb6-91cff0cfd9f3",
+      "modelId": "01a22760-0c74-7dc0-9e9e-e1907e52a51b",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-wheel-rail-img-01",
+      "origin": "acceptance",
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.42,
+        0.15
+      ],
+      "triangles": [
+        7618,
+        3198,
+        1142
+      ],
+      "roughnessFloor": 0.35
+    },
+    {
+      "folder": "ind-exhaust-fan",
+      "glb": "ind-exhaust-fan-rigged.glb",
+      "sha256": "c16efbf0536502076a0b94cf8d3da46d3d938571ab0c538fb8ea8be99a2b1a2b",
+      "provider": "Tripo Studio + Blender 5.3 assembly",
+      "taskId": "01a2276e-a81f-75a5-9e27-677eb3475c29",
+      "modelId": "01a22770-0738-7ba8-9611-50078e21ac06",
+      "parentModelId": "01a2276d-1250-74cf-a664-7de2b93bbaa9",
+      "operation": "segment_model+blender_rig",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        9120,
+        4102,
+        1549
+      ],
+      "roughnessFloor": 0.35
+    },
+    {
+      "folder": "ind-sheave-wheel",
+      "glb": "ind-sheave-wheel.glb",
+      "sha256": "6181a86c8f2d954edfa16a6c59486ea017410489762888ec6cfb0edcec41ce62",
+      "provider": "Tripo Studio",
+      "taskId": "01a22772-9ac6-7013-9216-063325f368d3",
+      "modelId": "01a22774-7b0d-79af-b35e-f8580552a5cd",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        7750,
+        3487,
+        1317
+      ],
+      "roughnessFloor": 0.35
+    },
+    {
+      "folder": "road-junction",
+      "glb": "road-junction.glb",
+      "sha256": "e5a8bcde1b029c0c31ea9bba8dc525dc84e6e71be4c927aec8c735f7db21de53",
+      "provider": "Tripo Studio",
+      "taskId": "01a2275b-2ae8-7e66-9b46-efbdcbb074c4",
+      "modelId": "01a2275c-98e9-78ae-9a39-5986240d2755",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-road-junction-img-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.48,
+        0.2
+      ],
+      "triangles": [
+        12320,
+        5913,
+        2463
+      ],
+      "roughnessFloor": 0.62
+    },
+    {
+      "folder": "track-works",
+      "glb": "track-works.glb",
+      "sha256": "cc5c9a4d2a03d7c6ad623f148c75e2ab64c927e84db9a73d81ca0f87451986e2",
+      "provider": "Tripo Studio",
+      "taskId": "01a2275c-d183-7141-9596-bcd58a82a946",
+      "modelId": "01a2275e-626d-7420-b412-d79145b87980",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-track-works-img-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.46,
+        0.18,
+        0.085
+      ],
+      "triangles": [
+        14542,
+        6688,
+        2617,
+        1235
+      ],
+      "roughnessFloor": 0.42
+    },
+    {
+      "folder": "bridge-pier",
+      "glb": "bridge-pier.glb",
+      "sha256": "75af46c70cc93571af472351b75e1b33155da5677c3996908a24dece44b0d7be",
+      "provider": "Tripo Studio",
+      "taskId": "01a22765-43e5-7529-a7cd-e9b9025974f7",
+      "modelId": "01a22766-76c7-797d-8d78-a26d75c7c0b7",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-bridge-pier-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        11482,
+        5166,
+        1950
+      ],
+      "roughnessFloor": 0.55
+    },
+    {
+      "folder": "closing-barrier",
+      "glb": "closing-barrier.glb",
+      "sha256": "e4cb824349c4e71bc2484e3bee4724e39b746a7e0a1c02eb9804644e0a80b469",
+      "provider": "Tripo Studio",
+      "taskId": "01a22765-ea3b-796a-b2aa-c6cb71d55f93",
+      "modelId": "01a22766-fc73-768a-a198-be52ec9fc6aa",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-closing-barrier-01",
+      "origin": "acceptance",
+      "forward": "-y",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        10928,
+        4917,
+        1857
+      ],
+      "roughnessFloor": 0.45
+    },
+    {
+      "folder": "rail-siding",
+      "glb": "rail-siding.glb",
+      "sha256": "bbd0b6a45db8aae6367ec7a031e17afe8605b1769570f0d22c4b9e47ca75531b",
+      "provider": "Tripo Studio",
+      "taskId": "01a22766-fcb0-7559-81c8-d4836fe37ce1",
+      "modelId": "01a22767-eca6-79ed-9457-85a358f05768",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-rail-siding-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        11110,
+        4999,
+        1888
+      ],
+      "roughnessFloor": 0.42
+    },
+    {
+      "folder": "tree-larch",
+      "glb": "tree-larch.glb",
+      "sha256": "2681f8c24d39fe9911c0b82113324d263053bd15ecfa6d517327f079a7e96438",
+      "provider": "Tripo Studio",
+      "taskId": "01a22746-e3c3-7ec1-a569-d03eb1553eba",
+      "modelId": "01a22748-8c82-7d68-a142-6d70b8c688dc",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-tree-larch-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.37,
+        0.12
+      ],
+      "triangles": [
+        15748,
+        5826,
+        1889
+      ],
+      "roughnessFloor": 0.58
+    },
+    {
+      "folder": "tree-willow",
+      "glb": "tree-willow.glb",
+      "sha256": "0e50ecb0ed90e93eb9ad688d28e43f38c45786403b03c49aedb8d5d612182040",
+      "provider": "Tripo Studio",
+      "taskId": "01a22749-b10c-728b-b918-42e34a9ddca0",
+      "modelId": "01a2274b-3dcb-7b87-a8ae-b9835a13b73a",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-tree-willow-02",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.37,
+        0.12
+      ],
+      "triangles": [
+        15518,
+        5741,
+        1861
+      ],
+      "roughnessFloor": 0.58
+    },
+    {
+      "folder": "scenery-shrub",
+      "glb": "scenery-shrub.glb",
+      "sha256": "14621272f102c24bd61608f36cd7398dd7f1b92db3acd88068b10a769f5e0149",
+      "provider": "Tripo Studio",
+      "taskId": "01a22776-71f4-7e3d-8221-d2237187293b",
+      "modelId": "01a22777-3f15-76be-820b-bfd3d4223281",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        10998,
+        4949,
+        1869
+      ],
+      "roughnessFloor": 0.55
+    },
+    {
+      "folder": "scenery-grass",
+      "glb": "scenery-grass.glb",
+      "sha256": "e05276a62323e08ed9e6092ee5e5a407e3d415d5cd6c43646cd7c8bceff44a4a",
+      "provider": "Tripo Studio",
+      "taskId": "01a2274e-27f7-790e-be87-1ed2b41c719a",
+      "modelId": "01a2274e-f47e-7203-8824-2371f03cfc15",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "idempotencyKey": "vl-ultra-v2-scenery-grass-02",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        4660,
+        2097,
+        792
+      ],
+      "roughnessFloor": 0.65
+    },
+    {
+      "folder": "scenery-dry-grass",
+      "glb": "scenery-dry-grass.glb",
+      "sha256": "640973f298e82d841424fbc4e20a9e5cb79b4e894e197973bc05d620f1f3a4ed",
+      "provider": "Tripo Studio",
+      "taskId": "01a22751-a453-7901-a106-da8878abf846",
+      "modelId": "01a22752-a591-7318-b5ac-eb1e964cc45c",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "idempotencyKey": "vl-ultra-v2-scenery-drygrass-02",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        7419,
+        3338,
+        1261
+      ],
+      "roughnessFloor": 0.72
+    },
+    {
+      "folder": "scenery-reeds",
+      "glb": "scenery-reeds.glb",
+      "sha256": "392a935dce72ecbbd084bb6dbbe57d78dc0252132f30047b42639d8b3c731e96",
+      "provider": "Tripo Studio",
+      "taskId": "01a22753-2b41-7d20-9848-fe7c576ed34b",
+      "modelId": "01a22754-31f0-77ca-a983-8a04c66c0635",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "idempotencyKey": "vl-ultra-v2-scenery-reeds-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        9373,
+        4216,
+        1592
+      ],
+      "roughnessFloor": 0.62
+    },
+    {
+      "folder": "scenery-clover",
+      "glb": "scenery-clover.glb",
+      "sha256": "4e2b38862716e85606158a8f38b913989238db36b59db3326b329cabe0c41534",
+      "provider": "Tripo Studio",
+      "taskId": "01a22753-2474-79a8-b76f-70b720619027",
+      "modelId": "01a22754-4587-73f2-9350-41bcb2f26c0f",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "idempotencyKey": "vl-ultra-v2-scenery-clover-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        7427,
+        3342,
+        1262
+      ],
+      "roughnessFloor": 0.65
+    },
+    {
+      "folder": "scenery-flowers",
+      "glb": "scenery-flowers.glb",
+      "sha256": "f812a2401b5d6c955748a0b001b6dd5f1d7628ee731c7f0e3357114986d76e61",
+      "provider": "Tripo Studio",
+      "taskId": "01a2275a-a034-7714-92e1-4669a318c328",
+      "modelId": "01a2275b-e24b-72c4-b9ff-75a7ab0e00ec",
+      "operation": "text_to_model",
+      "modelVersion": "v3.0-20250812",
+      "idempotencyKey": "vl-ultra-v2-scenery-flowers-02",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        8595,
+        3867,
+        1460
+      ],
+      "roughnessFloor": 0.65
+    },
+    {
+      "folder": "scenery-pebbles",
+      "glb": "scenery-pebbles.glb",
+      "sha256": "189bd7f195418b2323723402b22d272025e8755c31805d4ba54f50fae790eec0",
+      "provider": "Tripo Studio",
+      "taskId": "01a22754-c700-7bbc-8f67-09d39c7c2e94",
+      "modelId": "01a22756-611f-711b-9384-39780bd9264a",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-scenery-pebbles-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.45,
+        0.17
+      ],
+      "triangles": [
+        9566,
+        4303,
+        1625
+      ],
+      "roughnessFloor": 0.68
+    },
+    {
+      "folder": "scenery-rock-b",
+      "glb": "scenery-rock-b.glb",
+      "sha256": "499cfcc120fa8f765761054072664d2ab5d75907e474a3ebbed4ea1cfffe6339",
+      "provider": "Tripo Studio",
+      "taskId": "01a22768-6154-751b-9a9a-2769ec84d6a0",
+      "modelId": "01a2276a-0514-7aa0-a244-0e940a0c605e",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-rock-b-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.4,
+        0.14
+      ],
+      "triangles": [
+        9818,
+        3926,
+        1374
+      ],
+      "roughnessFloor": 0.68
+    },
+    {
+      "folder": "scenery-rock-c",
+      "glb": "scenery-rock-c.glb",
+      "sha256": "3856fcc13b4992eb5fd8bb45420a11d9f9e510f93ab5eb3457c1a17fb09f5cd9",
+      "provider": "Tripo Studio",
+      "taskId": "01a22769-02fb-7597-9568-3d8eab87240b",
+      "modelId": "01a2276a-cb9b-7c21-93aa-c26079c22b52",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-rock-c-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.4,
+        0.14
+      ],
+      "triangles": [
+        9742,
+        3896,
+        1363
+      ],
+      "roughnessFloor": 0.68
+    },
+    {
+      "folder": "deposit-timber",
+      "glb": "deposit-timber.glb",
+      "sha256": "2d85b760d43c83740f2d55822ce62adb7987ed55eca33297883ee2ffdccdad7d",
+      "provider": "Tripo Studio",
+      "taskId": "01a22754-cd7b-76fc-94eb-692bd4f2f5f0",
+      "modelId": "01a22756-339d-7440-ac75-c70e5955c7c0",
+      "operation": "text_to_model",
+      "modelVersion": "v3.1-20260211",
+      "idempotencyKey": "vl-ultra-v2-deposit-timber-01",
+      "origin": "acceptance",
+      "forward": "+x",
+      "cutBottom": 0,
+      "baseRatio": 1,
+      "ratios": [
+        1,
+        0.38,
+        0.13
+      ],
+      "triangles": [
+        15798,
+        6003,
+        2053
+      ],
+      "roughnessFloor": 0.68
+    }
+  ]
+}

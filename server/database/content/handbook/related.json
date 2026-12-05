@@ -1,0 +1,13 @@
+{
+  "first-contract": ["field-manual", "opening-plan", "expedition-and-imports", "difficulty-and-goals", "production-chains"],
+  "controls": ["touch-and-camera", "hud-and-time", "graphics-and-accessibility", "local-saves"],
+  "contract-results": ["difficulty-and-goals", "contract-finances", "rival-strategy", "market-and-shipping"],
+  "buildings": ["building-reference", "world-and-survey", "construction-workflow", "construction-costs", "recipe-reference"],
+  "production": ["production-chains", "recipe-reference", "resources-and-goods", "stock-and-batches", "market-and-shipping", "factory-troubleshooting"],
+  "rail-network": ["station-yard", "links-and-bridges", "loading-and-queues"],
+  "road-route": ["route-editor", "vehicle-classes", "loading-and-queues", "freight-troubleshooting"],
+  "workers-town": ["workforce-and-shifts", "town-services", "mood-and-migration"],
+  "regional-events": ["crisis-and-strike", "fire-and-repairs"],
+  "account-cloud": ["identity-and-privacy", "social-and-statistics", "cloud-and-conflicts", "local-saves", "encyclopedia-assistant"],
+  "diagnostics": ["field-manual", "freight-troubleshooting", "factory-troubleshooting", "logistics-glossary"]
+}

@@ -1,0 +1,118 @@
+{
+  "style": "Low-Poly Modern Industrial",
+  "palette": {
+    "dark": "#344B52",
+    "light": "#D9DED4",
+    "accent": "#C7672B",
+    "grass": "#7D9866",
+    "wood": "#BE9464",
+    "ore": "#A65C36"
+  },
+  "blender": "5.2.2 LTS",
+  "export": {
+    "format": "GLB",
+    "YUp": true,
+    "selfContained": true
+  },
+  "jobs": [
+    {
+      "key": "island_base_variants",
+      "footprintRadius": null,
+      "requiredNodes": [
+        "island_variant_01",
+        "island_variant_02",
+        "island_variant_03",
+        "island_variant_04"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "port_terminal",
+      "footprintRadius": 8,
+      "requiredNodes": [
+        "terminal_body",
+        "waterfront",
+        "berth_anchor"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "iron_quarry",
+      "footprintRadius": 4.5,
+      "requiredNodes": [
+        "quarry_body",
+        "rotor"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "coal_mine",
+      "footprintRadius": 4.5,
+      "requiredNodes": [
+        "rotor"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "logging_camp",
+      "footprintRadius": 4,
+      "requiredNodes": [],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "coal_power_plant",
+      "footprintRadius": 5.5,
+      "requiredNodes": [
+        "plant_body",
+        "smoke_anchor"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "coke_battery",
+      "footprintRadius": 5,
+      "requiredNodes": [],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "blast_furnace",
+      "footprintRadius": 6,
+      "requiredNodes": [],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "sawmill",
+      "footprintRadius": 4.5,
+      "requiredNodes": [],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "module_assembly_plant",
+      "footprintRadius": 6.5,
+      "requiredNodes": [
+        "plant_body",
+        "roof_accent"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "machinery_assembly_plant",
+      "footprintRadius": 6.5,
+      "requiredNodes": [
+        "plant_body",
+        "roof_accent"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    },
+    {
+      "key": "coastal_freighter",
+      "footprintRadius": null,
+      "requiredNodes": [
+        "hull",
+        "cargo_visual",
+        "bow_anchor"
+      ],
+      "description": "Generate named industrial geometry using generate.py; origin at base; three shared palette materials; bow along glTF +Z."
+    }
+  ]
+}

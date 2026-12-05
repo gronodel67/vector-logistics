@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@milkdown/crepe": "7.23.1",
+    "chart.js": "4.6.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "help",
+  "key": "road-route",
+  "locale": "ru",
+  "title": "Маршрут машины",
+  "summary": "Свяжите источник груза с пунктом назначения.",
+  "category": "transport",
+  "tags": [],
+  "synonyms": [
+    "маршрут",
+    "грузовик"
+  ],
+  "rulesets": [],
+  "clientBuilds": [],
+  "revision": 2,
+  "publishedAt": "2026-12-02T05:30:00Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "anchor": "stops",
+      "children": [
+        {
+          "type": "text",
+          "text": "Настройка остановок"
+        }
+      ]
+    }
+  ]
+}

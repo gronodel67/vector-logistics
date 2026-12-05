@@ -1,0 +1,178 @@
+{
+  "34820a4a-9c5d-4c8b-8450-d08edf738f80": {
+    "author": "Vector Logistics",
+    "source": "m6.20261202.online-staging.1 / Linux, WSLg, 1280×720 / m0 win / tick 6600 / 2026-12-02",
+    "licence": "Кадр собственной игры. Права на включённые ассеты перечислены в licenses."
+  },
+  "a5358c1a-4ced-57b4-988e-503e11a97b66": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / android-staging-contract-setup.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/android-staging-contract-setup.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "6f56d071d5e5e029ccd06bee18414a68cac7e531a2bbde8aa95a8d2a72f41ef9",
+    "sha256": "17ca66000da27422fcf5efd3674af5956474927d00920351c811b450c34e95b3"
+  },
+  "c9bc124f-a250-553a-9059-1a5a683bc3a8": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / android-staging-preview.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/android-staging-preview.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "4abcc811645b4a24df015a9881c04dcbc9b5279b017d187a90b54d77c010be41",
+    "sha256": "9afb948e9037742a47bb8547244c90ddbfaf2295bd112e7cfafd1a6b9f903679"
+  },
+  "f41b7ad5-1e92-55a9-b514-807038f9b620": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / android-staging-rotated.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/android-staging-rotated.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "0d3551f898d21767f6056c54d57ab7b09bbcf44359796cde37f6d317b95cda73",
+    "sha256": "28b8baf6318fbd07d3b0359162f464e1d73bd36524b5a94f2a419e01abc41c13"
+  },
+  "f1bdf118-db25-5334-992c-5b03227a14ba": {
+    "author": "Vector Logistics",
+    "source": "m6.20261202.main-menu.3 / 0069-ru-1920x1080-menu-settings-0.png",
+    "buildId": "m6.20261202.main-menu.3",
+    "evidence": "out/M6/evidence/main-menu-20261202T114830160Z/final-players/evidence/windows-layout/0069-ru-1920x1080-menu-settings-0.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "9c688872a2830d4f2d13ff5e6db647bc47766ac98291ed86ac9893abbb232611",
+    "sha256": "0a99869109217a21bea032d2ff4e16d4f3d4182fdb217c9bcc79eae50f74cb98"
+  },
+  "26b3f258-9b80-543c-94c8-521bf5acc010": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / android-staging-confirmed.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/android-staging-confirmed.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "64329f019b35bc212f4d26b3ae4901cb0b92becec3a0c7d6a5f3a08c2856fbd7",
+    "sha256": "036f84cf87b8154677a4333d9f77c1359f29c4392af8b7b8b66bd9827f94d0ee"
+  },
+  "c25ec471-3c9c-5a23-a253-3da4f4ed76c6": {
+    "author": "Vector Logistics",
+    "source": "m1.20261105.1-network / detail-dump.png",
+    "buildId": "m1.20261105.1-network",
+    "evidence": "docs/reports/M1-20261105/evidence/20261105T135419804Z-visual-windows/detail-dump.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "13092ac2bdf63a493344a37319e6802ed3e0cd987c5a709a9fb2d4d05c176c2b",
+    "sha256": "058d04a97f69813ae8d77f01a412b5cd25fedd46e2ee6b82d3b749fb5c0f48e9"
+  },
+  "34d85121-af1e-5ec0-9a39-f94d46ffafcc": {
+    "author": "Vector Logistics",
+    "source": "m1.20261105.1-network / detail-train.png",
+    "buildId": "m1.20261105.1-network",
+    "evidence": "docs/reports/M1-20261105/evidence/20261105T135419804Z-visual-windows/detail-train.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "4cd4ae1f571bdb2cad31e68431b0868566d0c405b6df12aa0d1bf4b68229c33d",
+    "sha256": "a1bcb8f1978f7eff65a90c5991128c94873e6921b71ed41c2dd7ba1b3795f125"
+  },
+  "e0bc9a09-797a-55fd-94a0-bfed57858ba9": {
+    "author": "Vector Logistics",
+    "source": "m1.20261105.1-network / detail-load.png",
+    "buildId": "m1.20261105.1-network",
+    "evidence": "docs/reports/M1-20261105/evidence/20261105T135419804Z-visual-windows/detail-load.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "97ed1d8c1c3df11f98d49e7124131f46f82dc97b836b6bf9e7f4f1d5e9d50a3f",
+    "sha256": "2b64233db9d93b663862c78226974e8db59d5ce761e48a10e3b6335cfa2ff108"
+  },
+  "ed794fe7-4825-5f04-9ffb-d1decaa92de5": {
+    "author": "Vector Logistics",
+    "source": "m1.20261105.1-network / detail-bridge.png",
+    "buildId": "m1.20261105.1-network",
+    "evidence": "docs/reports/M1-20261105/evidence/20261105T135419804Z-visual-windows/detail-bridge.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "3f4fc3776c22811d88a9453f08d43a41417b2404f8686c0eedb5e9ffa7881955",
+    "sha256": "fe9c1f2ff4ac5ce6d273c484520474dc9dad59c565a55dbd0011b71ac76cc22a"
+  },
+  "0dd40f5a-8b63-5ede-bbb1-c5baab3bb9ec": {
+    "author": "Vector Logistics",
+    "source": "m1.20261105.1-network / detail-station.png",
+    "buildId": "m1.20261105.1-network",
+    "evidence": "docs/reports/M1-20261105/evidence/20261105T135419804Z-visual-windows/detail-station.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "e727a5a2de73197fd1cb830dca5598755ee96090cf71d5a869925e903ef16a1d",
+    "sha256": "c209328cf3944238a1ff4c85181dba892bf548e8f5280a17f597487e3852b914"
+  },
+  "32f1ec8e-9cb2-5f6d-b831-2f81370e9a5f": {
+    "author": "Vector Logistics",
+    "source": "m6.20261128.forest-fire / fire-high-overview.png",
+    "buildId": "m6.20261128.forest-fire",
+    "evidence": "docs/reports/Forest-Fire-20261128/fire-high-overview.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "59233d2ba4995c25b002b23a5bcefacfd4fd02f56626bfcf83a386945a182bb1",
+    "sha256": "9a19f5a3b913196c3b69cacc37c745a15fc2fee7282e74c96078beff5f07eea1"
+  },
+  "71baee24-9a0b-5071-8229-ff46c97ba67e": {
+    "author": "Vector Logistics",
+    "source": "m6.20261128.forest-fire / fire-containment.png",
+    "buildId": "m6.20261128.forest-fire",
+    "evidence": "docs/reports/Forest-Fire-20261128/fire-containment.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "b317f23b41921f04a01bcaddba845d1f78a40da9c66513fd8cf2c5cb9821d525",
+    "sha256": "9a0d01a015649dec4bb9e45a7c2312d0ab0cb2ae2893e36729c976f2c66bc083"
+  },
+  "65657a84-d70d-578a-8deb-f54e4a095bf8": {
+    "author": "Vector Logistics",
+    "source": "m6.20261202.main-menu.3 / 0098-ru-1920x1080-save-top.png",
+    "buildId": "m6.20261202.main-menu.3",
+    "evidence": "out/M6/evidence/main-menu-20261202T114830160Z/final-players/evidence/windows-layout/0098-ru-1920x1080-save-top.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "ad3bd977c228807fcb34f082a293dc3d0d6d8a02a2b59e8089631e20c692b156",
+    "sha256": "9f4fc1dc729eea4b796dd37c3ea55b3deb33ee7cdb0b2f85733d1b0b9f0d5f51"
+  },
+  "e1c2b0ab-3162-5bfc-b2bd-08677a016381": {
+    "author": "Vector Logistics",
+    "source": "m6.20261202.main-menu.3 / 0023-ru-1280x720-profile.png",
+    "buildId": "m6.20261202.main-menu.3",
+    "evidence": "out/M6/evidence/main-menu-20261202T114830160Z/final-players/evidence/windows-visual-2/0023-ru-1280x720-profile.png",
+    "licence": "???? ??????????? ????. ????? ?? ?????????? ?????? ??????????? ? licenses.",
+    "sourceSha256": "53d42b52c0d42463cc0d31533006cda376e4b03e7177017eed835d2124f788c3",
+    "sha256": "cc329e964722a83ffdd01c063f875437f50429aebe214104fe0643378df182dc"
+  },
+  "c9b29f6b-4c30-5c06-8e54-5f53d105dbbe": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / tick-600.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/github-macos-intel-graphics/macos-m0-metal/tick-600.png",
+    "licence": "Кадр собственной игры. Права на включённые ассеты перечислены в licenses.",
+    "sourceSha256": "c151852cba2d3a40d3474b81276cdf2dfb954cdff102c45c761f6bd168fba763",
+    "sha256": "f5a7b8556975adf76a6214d456ea826abb40adf179fa58da63b501a53136b393"
+  },
+  "2353ace4-9e1d-5ba9-ad6a-e952d6976418": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / outcome.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/github-macos-intel-graphics/macos-m0-metal/outcome.png",
+    "licence": "Кадр собственной игры. Права на включённые ассеты перечислены в licenses.",
+    "sourceSha256": "97c9d99c42d05c33ecca2f1d3305e75a6d9680f08a0baa31b4af21ae4847eca0",
+    "sha256": "f2da0dd24392d585a63613b74ef3d719b07dcaab380a605a3ecdcf034e9b7bf7"
+  },
+  "cb13a07c-89a8-53cf-b8f7-afb7640331e3": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / tick-6600.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/platforms/m6.20261203.platforms.1/evidence/linux-m0-win-wslg/tick-6600.png",
+    "licence": "Кадр собственной игры. Права на включённые ассеты перечислены в licenses.",
+    "sourceSha256": "2decc4c24c17b872935ca4b22dc38b974755288e2c5d4757fb467d132ad3d37b",
+    "sha256": "44e734fcda7778a916d5111b8d1499351071f27490c1d787a6960c014733c1c1"
+  },
+  "f34cf0b8-70de-5d4f-ac51-522035746128": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / tick-1200.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/github-macos-intel-graphics/macos-m0-metal/tick-1200.png",
+    "licence": "Кадр собственной игры. Права на включённые ассеты перечислены в licenses.",
+    "sourceSha256": "410685641c9bce6aec1de57427d5adf8f176275cab49f8738fe6f8a4d7b5855a",
+    "sha256": "841a321a903103efd393427ff1d35fd1550293691d41a71b5c8826ff487f439d"
+  },
+  "bf2a3cdf-88be-585c-86f9-329c97bb567b": {
+    "author": "Vector Logistics",
+    "source": "m6.20261203.platforms.1 / tick-4800.png",
+    "buildId": "m6.20261203.platforms.1",
+    "evidence": "out/M6/evidence/platform-delivery-20261203/github-macos-intel-graphics/macos-m0-metal/tick-4800.png",
+    "licence": "Кадр собственной игры. Права на включённые ассеты перечислены в licenses.",
+    "sourceSha256": "ba01a0826917cee0865bd17202b185144dcd46bf2d6859ffae6e30127e9b083f",
+    "sha256": "b2cf86173c5b9d8223ef43c7d98b872d780766d95b1be08a96b812b36c7d6aa4"
+  }
+}

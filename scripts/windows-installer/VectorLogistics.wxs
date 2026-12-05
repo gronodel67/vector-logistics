@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+    <Product Id="*" Name="Vector Logistics" Language="1033" Version="$(var.ProductVersion)"
+             Manufacturer="Leocallidus Games" UpgradeCode="31E70496-4A92-4C99-9F4B-310952B31D26">
+        <Package InstallerVersion="500" Platform="x64" Compressed="yes" InstallScope="perMachine" />
+        <MajorUpgrade Schedule="afterInstallInitialize" AllowSameVersionUpgrades="yes"
+                      DowngradeErrorMessage="A newer version of Vector Logistics is already installed." />
+        <MediaTemplate EmbedCab="yes" />
+
+        <Property Id="WIXUI_INSTALLDIR" Value="INSTALLFOLDER" />
+        <Property Id="ARPPRODUCTICON" Value="VectorLogistics.ico" />
+        <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch Vector Logistics" />
+        <Property Id="WixShellExecTarget" Value="[#GameExecutable]" />
+        <Icon Id="VectorLogistics.ico" SourceFile="$(var.GameIcon)" />
+
+        <WixVariable Id="WixUIBannerBmp" Value="$(var.Banner)" />
+        <WixVariable Id="WixUIDialogBmp" Value="$(var.Dialog)" />
+        <WixVariable Id="WixUILicenseRtf" Value="$(var.License)" />
+
+        <Directory Id="TARGETDIR" Name="SourceDir">
+            <Directory Id="ProgramFiles64Folder">
+                <Directory Id="INSTALLFOLDER" Name="Vector Logistics" />
+            </Directory>
+            <Directory Id="ProgramMenuFolder">
+                <Directory Id="GameMenu" Name="Vector Logistics" />
+            </Directory>
+        </Directory>
+        <DirectoryRef Id="INSTALLFOLDER">
+            <Component Id="Executable" Guid="48C32597-E269-49BE-9008-7392ABE2CFE0" Win64="yes">
+                <File Id="GameExecutable" Name="VectorLogistics.exe" Source="$(var.PlayerRoot)\VectorLogistics.exe" KeyPath="yes">
+                    <Shortcut Id="LaunchGame" Directory="GameMenu" Name="Vector Logistics" Advertise="yes"
+                              WorkingDirectory="INSTALLFOLDER" Icon="VectorLogistics.ico" />
+                </File>
+                <RemoveFolder Id="RemoveGameMenu" Directory="GameMenu" On="uninstall" />
+            </Component>
+        </DirectoryRef>
+
+        <Feature Id="Game" Title="Vector Logistics" Level="1" Absent="disallow">
+            <ComponentRef Id="Executable" />
+            <ComponentGroupRef Id="GameData" />
+        </Feature>
+
+        <CustomAction Id="LaunchApplication" BinaryKey="WixCA" DllEntry="WixShellExec"
+                      Impersonate="yes" Return="ignore" />
+        <UI>
+            <UIRef Id="WixUI_InstallDir" />
+            <Publish Dialog="ExitDialog" Control="Finish" Event="DoAction" Value="LaunchApplication"
+                     Order="1">WIXUI_EXITDIALOGOPTIONALCHECKBOX = 1 AND NOT Installed</Publish>
+        </UI>
+    </Product>
+</Wix>

@@ -1,0 +1,73 @@
+name: Vector Logistics Windows Installer
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_id:
+        description: Private release tag containing the MSI
+        required: true
+        type: string
+      sha256:
+        description: Expected SHA-256 from the release registry
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 10
+    env:
+      BUILD_ID: ${{ inputs.build_id }}
+      MSI_SHA256: ${{ inputs.sha256 }}
+    steps:
+      - name: Install into a custom directory and uninstall
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:BUILD_ID -cnotmatch '^m6\.[A-Za-z0-9._-]{1,80}$' -or $env:MSI_SHA256 -notmatch '^[0-9a-f]{64}$') {
+              throw 'Invalid build ID or SHA-256'
+          }
+          $evidence = (New-Item -Type Directory (Join-Path $env:RUNNER_TEMP 'msi-evidence')).FullName
+          $filename = "vector-logistics-${env:BUILD_ID}-windows-x64.msi"
+          $msi = Join-Path $env:RUNNER_TEMP $filename
+          gh release download $env:BUILD_ID --repo $env:GITHUB_REPOSITORY --pattern $filename --dir $env:RUNNER_TEMP
+          if ($LASTEXITCODE -ne 0 -or (Get-FileHash $msi).Hash -ne $env:MSI_SHA256) { throw 'MSI download or SHA-256 check failed' }
+          $directory = Join-Path $env:RUNNER_TEMP 'Custom Vector Logistics Folder'
+          $programs = [Environment]::GetFolderPath('CommonPrograms')
+          $shortcut = Join-Path $programs 'Vector Logistics/Vector Logistics.lnk'
+          $player = Join-Path $directory 'VectorLogistics.exe'
+          $report = [ordered]@{ buildId = $env:BUILD_ID; sha256 = $env:MSI_SHA256 }
+          if ((Test-Path $directory) -or (Test-Path $shortcut)) { throw 'Installer destination already exists' }
+          try {
+              $log = Join-Path $evidence 'install.txt'
+              $install = Start-Process msiexec.exe -ArgumentList @('/i', ('"' + $msi + '"'), "INSTALLFOLDER=`"$directory`"", '/qn', '/norestart', '/l*v', ('"' + $log + '"')) -Wait -PassThru -WindowStyle Hidden
+              $report.installExitCode = $install.ExitCode
+              if ($install.ExitCode -ne 0 -or !(Test-Path $player) -or !(Test-Path $shortcut)) { throw 'Custom installation did not create Player and shortcut' }
+              $manifest = Get-Content -Raw (Join-Path $directory 'BuildManifest.json') | ConvertFrom-Json
+              if ($manifest.buildId -cne $env:BUILD_ID) { throw 'Installed Player reports a different build' }
+              $report.playerSha256 = (Get-FileHash $player).Hash
+              $report.startMenuShortcut = $true
+          } finally {
+              if (Test-Path $player) {
+                  $log = Join-Path $evidence 'uninstall.txt'
+                  $uninstall = Start-Process msiexec.exe -ArgumentList @('/x', ('"' + $msi + '"'), '/qn', '/norestart', '/l*v', ('"' + $log + '"')) -Wait -PassThru -WindowStyle Hidden
+                  $report.uninstallExitCode = $uninstall.ExitCode
+              }
+              $report.playerRemoved = !(Test-Path $player)
+              $report.shortcutRemoved = !(Test-Path $shortcut)
+              $report | ConvertTo-Json | Set-Content (Join-Path $evidence 'result.json')
+          }
+          if ($report.uninstallExitCode -ne 0 -or !$report.playerRemoved -or !$report.shortcutRemoved) { throw 'Uninstall did not remove the test installation' }
+
+      - name: Store installer evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: windows-msi-validation
+          path: ${{ runner.temp }}/msi-evidence
+          retention-days: 7

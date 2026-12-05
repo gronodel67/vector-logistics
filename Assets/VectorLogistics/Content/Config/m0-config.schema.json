@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$ref": "#/$defs/GameConfig",
+  "$defs": {
+    "GameConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "SchemaVersion",
+        "RulesVersion",
+        "GeneratorVersion",
+        "PresetId",
+        "WorldSize",
+        "TickMilliseconds",
+        "CellMillimeters",
+        "DayTicks",
+        "Advance",
+        "StarterCharge",
+        "TargetProfit",
+        "TargetSteel",
+        "DeadlineTicks",
+        "InsolvencyTicks",
+        "Wage",
+        "AgencyFee",
+        "HireShipping",
+        "AgencyDelay",
+        "ImportPrices",
+        "GoodsShippingBase",
+        "GoodsShippingUnit",
+        "GoodsDelay",
+        "TruckPrice",
+        "TruckShipping",
+        "TruckDelay",
+        "SteelSalePrice",
+        "WorkerLimit",
+        "TruckLimit",
+        "TruckCapacity",
+        "WorkerSpeed",
+        "TruckSpeed",
+        "MachineSpeed",
+        "BusSpeed",
+        "ServiceTicksPerUnit",
+        "MineWork",
+        "SteelWork",
+        "DepositQuantity",
+        "Buildings"
+      ],
+      "properties": {
+        "SchemaVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "RulesVersion": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "GeneratorVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "PresetId": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "WorldSize": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TickMilliseconds": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "CellMillimeters": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "DayTicks": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Advance": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "StarterCharge": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TargetProfit": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TargetSteel": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DeadlineTicks": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "InsolvencyTicks": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Wage": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "AgencyFee": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "HireShipping": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "AgencyDelay": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ImportPrices": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": -9223372036854775808.0,
+            "maximum": 9223372036854775807.0
+          }
+        },
+        "GoodsShippingBase": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "GoodsShippingUnit": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "GoodsDelay": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TruckPrice": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TruckShipping": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TruckDelay": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "SteelSalePrice": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "WorkerLimit": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TruckLimit": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TruckCapacity": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "WorkerSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TruckSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "MachineSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "BusSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "ServiceTicksPerUnit": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "MineWork": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "SteelWork": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DepositQuantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Buildings": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "$ref": "#/$defs/BuildingDefinition"
+          }
+        }
+      }
+    },
+    "BuildingDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Kind",
+        "Width",
+        "Height",
+        "Boards",
+        "Steel",
+        "Fee",
+        "Work",
+        "Beds",
+        "Maintenance"
+      ],
+      "properties": {
+        "Kind": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "Width": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Height": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Boards": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Steel": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Fee": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Work": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Beds": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Maintenance": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    }
+  }
+}

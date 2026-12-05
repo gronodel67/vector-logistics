@@ -1,0 +1,319 @@
+[
+  {
+    "kind": "help",
+    "key": "rail-network",
+    "locale": "ru",
+    "title": "Железная дорога",
+    "summary": "Положите непрерывный путь между станциями.",
+    "category": "transport",
+    "synonyms": [
+      "поезд",
+      "станция",
+      "тупик",
+      "рельсы"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Рельсовый маршрут {#rail}\n\nПоложите непрерывный путь между станциями. На маршруте укажите погрузку и выгрузку, затем назначьте состав. Проверьте, что у платформы есть доступ к складу.\n\n## Станция {#station}\n\nПри размещении проверьте весь двор, его парковку и подъезд. Дорога может пройти через подъезд, а двор держите свободным.\n\n## Стоянка состава {#siding}\n\nВыберите прямой тупик из двух звеньев. Для нескольких поездов оставьте свободную безопасную позицию. Передача на занятой платформе ждёт освобождения.\n\n## Мосты {#bridges}\n\nВ меню строительства выберите длину пролёта от 2 до 16 клеток. Проверьте сухой подход к обоим концам. Путь становится доступным после окончания стройки."
+  },
+  {
+    "kind": "help",
+    "key": "rail-network",
+    "locale": "en",
+    "title": "Rail network",
+    "summary": "Lay a continuous track between stations.",
+    "category": "transport",
+    "synonyms": [
+      "train",
+      "station",
+      "siding",
+      "rail"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Rail route {#rail}\n\nLay a continuous track between stations. Set load and unload stops and assign a train. Check that the platforms connect to storage.\n\n## Station {#station}\n\nCheck the whole yard, parking area and access tile when placing a station. A road may run through the access tile. Keep the yard clear.\n\n## Train siding {#siding}\n\nUse a straight two-link siding. Leave an available safe position for multiple trains. Transfers wait while a platform is occupied.\n\n## Bridges {#bridges}\n\nChoose a span of 2 to 16 cells in the build menu. Check for dry access at both ends. The link opens when construction finishes."
+  },
+  {
+    "kind": "help",
+    "key": "buildings",
+    "locale": "ru",
+    "title": "Строительство",
+    "summary": "Стартовый лагерь даёт опорную точку для первых работников и материалов.",
+    "category": "industry",
+    "synonyms": [
+      "здания",
+      "склад",
+      "стройка",
+      "постройки",
+      "препятствия"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Лагерь {#camp}\n\nСтартовый лагерь даёт опорную точку для первых работников и материалов. Проверьте в инспекторе его запасы и дорожный доступ.\n\n## Склад {#warehouse}\n\nПроверьте свободную ёмкость, происхождение партии и резервы. Для переноса используйте остановки с подходящими операциями.\n\n## Общежитие {#bunkhouse}\n\nПостройте жильё с доступным проходом. В настройках найма проверьте свободные места до оформления заказа.\n\n## Въезд {#gate}\n\nЧерез въезд прибывают заказы и выполняются операции с внешним рынком. Откройте «Заказы», чтобы проверить состояние доставки.\n\n## Резерв {#recovery}\n\nЕсли в сценарии появилась резервная площадка, откройте её инспектор. Проверьте запас и путь до потребителя перед назначением перевозки.\n\n## Дорога {#roads}\n\nУбедитесь, что выбранные отрезки образуют доступный путь между остановками. Закрытый участок перестаёт принимать новые проезды.\n\n## Рельеф и препятствия {#terrain}\n\nПри размещении читайте причину отказа. Вода требует подходящего пролёта; крутой склон и занятые клетки могут исключить площадку.\n\n## Порядок строительства {#build}\n\nВыберите объект и поверните план. Обеспечьте доступ и подвезите требуемые материалы. Готовность проверяйте в инспекторе."
+  },
+  {
+    "kind": "help",
+    "key": "buildings",
+    "locale": "en",
+    "title": "Buildings",
+    "summary": "The starting camp anchors the first workers and supplies.",
+    "category": "industry",
+    "synonyms": [
+      "building",
+      "warehouse",
+      "recovery",
+      "construction",
+      "placement"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Camp {#camp}\n\nThe starting camp anchors the first workers and supplies. Inspect its stock and road access.\n\n## Warehouse {#warehouse}\n\nCheck capacity, batch origin and reservations. Use route stops with matching operations to move cargo.\n\n## Bunkhouse {#bunkhouse}\n\nBuild lodging with a walkable approach. Check available beds before placing a recruitment order.\n\n## Entrance {#gate}\n\nOrders arrive through the entrance, where market transfers are completed. Open Orders to see delivery progress.\n\n## Recovery cache {#recovery}\n\nIf the scenario provides a recovery cache, inspect it. Check its stock and the path to its destination before assigning transport.\n\n## Road {#roads}\n\nMake sure completed links form a passable path between stops. A closing road stops accepting new trips.\n\n## Terrain and obstacles {#terrain}\n\nRead the reason when placement is refused. Water requires a suitable span, and steep slopes or occupied cells can rule out a site.\n\n## Construction {#build}\n\nSelect and rotate the plan. Provide access and deliver the required materials. Check progress in the inspector."
+  },
+  {
+    "kind": "help",
+    "key": "production",
+    "locale": "ru",
+    "title": "Производство",
+    "summary": "Месторождение проверяйте в инспекторе.",
+    "category": "industry",
+    "synonyms": [
+      "руда",
+      "уголь",
+      "металл",
+      "производство",
+      "лесопилка",
+      "переработка",
+      "рецепты"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Добыча {#extract}\n\nМесторождение проверяйте в инспекторе. Рудник использует железную руду, угольная шахта добывает уголь, лесозаготовка выдаёт древесину, нефтепромысел выдаёт нефть. Для неизвестного участка нужна разведка.\n\n## Передел {#process}\n\nЛесопилка превращает древесину в доски. Нефтепереработка выпускает нефтепродукты. Сталелитейный завод принимает руду и уголь. Точные входы, выходы, затраты и время смотрите в текущем рецепте инспектора.\n\n## Сборка {#assembly}\n\nЗавод запчастей использует сталь, мебельная фабрика использует доски, химический завод использует нефтепродукты. Проверьте смену, входы и место для результата.\n\n## Партии и грузы {#resources}\n\nДоски и сталь нужны для стройки. Руда, уголь, древесина, нефть и нефтепродукты идут в производство. Еда и бытовые товары снабжают поселение. Запчасти, мебель и химикаты служат продукцией для продажи и условий контракта.\n\n## Рынок и происхождение {#market}\n\nПроверьте цену, доставку и доступные деньги перед подтверждением. Целевой счётчик принимает только подходящую собственную продукцию. Резерв уменьшает остаток, доступный другим операциям."
+  },
+  {
+    "kind": "help",
+    "key": "production",
+    "locale": "en",
+    "title": "Production",
+    "summary": "Inspect the deposit.",
+    "category": "industry",
+    "synonyms": [
+      "ore",
+      "coal",
+      "logging",
+      "steel",
+      "refinery",
+      "parts",
+      "factory",
+      "recipes"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Extraction {#extract}\n\nInspect the deposit. Iron mines supply ore, coal mines supply coal, logging camps supply timber and oil fields supply crude oil. Survey an unknown site first.\n\n## Processing {#process}\n\nA sawmill turns timber into boards. The refinery makes petroleum products. The steelworks takes ore and coal. Check the inspector for your ruleset's recipe, quantities and time.\n\n## Assembly {#assembly}\n\nParts plants use steel, furniture factories use boards, and chemical plants use petroleum products. Check staffing, inputs and output capacity.\n\n## Batches and cargo {#resources}\n\nBoards and steel are used in construction. Ore, coal, timber, crude oil and petroleum products feed production. Food and household goods supply the settlement. Parts, furniture and chemicals are products for sale and contract targets.\n\n## Market and origin {#market}\n\nCheck the price, delivery cost and cash before confirming. The contract counter counts eligible cargo from your own production. Reservations reduce the stock other operations can use."
+  },
+  {
+    "kind": "help",
+    "key": "workers-town",
+    "locale": "ru",
+    "title": "Работа и поселение",
+    "summary": "Откройте «Найм» и выберите нужную профессию и предложение зарплаты.",
+    "category": "settlement",
+    "synonyms": [
+      "рабочие",
+      "жильё",
+      "столовая",
+      "магазин",
+      "амбулатория",
+      "автобус",
+      "поселение"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Найм и смены {#hire}\n\nОткройте «Найм» и выберите нужную профессию и предложение зарплаты. Проверьте жильё, путь и время прибытия. В инспекторе предприятия проверьте назначение смены.\n\n## Жильё и жители {#housing}\n\nПодготовьте жильё и сервисы до заказа прибытия. Свободное место для работника и постоянное заселение учитываются отдельно.\n\n## Услуги {#services}\n\nСтоловая требует снабжения едой, магазин — бытовыми товарами. Проверьте персонал, доступ и статус работы амбулатории. Для каждой услуги разберите причину простоя в инспекторе.\n\n## Автобус и пеший доступ {#bus}\n\nПроверьте ожидающих пассажиров и путь до остановки. Если люди не прибывают к смене, проверяйте жильё, профессию и доступ к самому объекту."
+  },
+  {
+    "kind": "help",
+    "key": "workers-town",
+    "locale": "en",
+    "title": "Workers and settlement",
+    "summary": "Open Hire and choose the profession and wage offer.",
+    "category": "settlement",
+    "synonyms": [
+      "workers",
+      "beds",
+      "canteen",
+      "shop",
+      "clinic",
+      "bus",
+      "services"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Recruitment and shifts {#hire}\n\nOpen Hire and choose the profession and wage offer. Check housing, access and the arrival time. Inspect the workplace to check shift assignment.\n\n## Housing and residents {#housing}\n\nPrepare homes and services before requesting arrivals. A worker bed and a permanent resident are counted separately.\n\n## Services {#services}\n\nThe canteen needs food and the shop needs household goods. Check staffing, access and the clinic’s operating status. Use each inspector to diagnose why a service has stopped.\n\n## Bus and walking access {#bus}\n\nCheck waiting passengers and access to the stop. If staff fail to arrive, check lodging, their profession and access to the workplace."
+  },
+  {
+    "kind": "help",
+    "key": "regional-events",
+    "locale": "ru",
+    "title": "Региональные события",
+    "summary": "Откройте «События», найдите зону и прочитайте действие по текущей фазе.",
+    "category": "settlement",
+    "synonyms": [
+      "забастовка",
+      "кризис",
+      "пожар",
+      "ремонт",
+      "авария",
+      "события"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Предупреждения {#warnings}\n\nОткройте «События», найдите зону и прочитайте действие по текущей фазе. Подготовьте запас и альтернативный путь до начала сбоя.\n\n## Кризис и забастовка {#work}\n\nВо время кризиса перепроверьте рыночное предложение. При риске забастовки проверьте выплату и рабочие места. Уведомление показывает следующий доступный шаг.\n\n## Пожар и авария {#repair}\n\nВыберите пострадавший объект. Инспектор показывает блокировку, ход восстановления и доступность ремонта. Если ремонт недоступен, проверьте требуемые условия в карточке."
+  },
+  {
+    "kind": "help",
+    "key": "regional-events",
+    "locale": "en",
+    "title": "Regional events",
+    "summary": "Open Events, locate the affected area and read the instruction for the current phase.",
+    "category": "settlement",
+    "synonyms": [
+      "strike",
+      "crisis",
+      "fire",
+      "repair",
+      "accident",
+      "events"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Warnings {#warnings}\n\nOpen Events, locate the affected area and read the instruction for the current phase. Prepare stock and an alternate route before disruption.\n\n## Crisis and strike {#work}\n\nRecheck market quotes during a crisis. For strike risk, check wages and workplaces. The notification lists the next available action.\n\n## Fire and accident {#repair}\n\nSelect the affected object. The inspector shows the blocker, recovery and repair availability. If repair is unavailable, check the listed requirements."
+  },
+  {
+    "kind": "help",
+    "key": "contract-results",
+    "locale": "ru",
+    "title": "Итоги контракта",
+    "summary": "Проверьте денежную цель, поставки собственной продукции и цель поселения, если она указана.",
+    "category": "first-contract",
+    "synonyms": [
+      "срок",
+      "банкротство",
+      "соперник",
+      "сложность",
+      "прибыль"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Цели и деньги {#targets}\n\nПроверьте денежную цель, поставки собственной продукции и цель поселения, если она указана. Прибыль в карточке считается относительно аванса, а не как весь остаток.\n\n## Срок и долги {#lose}\n\nПартия завершается при срыве срока или по правилу непрерывного отрицательного остатка. Отдельная причина отображается на итоговом экране.\n\n## Соперник и сложность {#rival}\n\nНовый контракт предлагает показываемый в меню пресет и отдельный мир соперника. Ваши склады и маршруты не используют его запасы. Старый одиночный слот продолжает свои исходные правила."
+  },
+  {
+    "kind": "help",
+    "key": "contract-results",
+    "locale": "en",
+    "title": "Contract results",
+    "summary": "Check the cash target, deliveries from your production and settlement target where shown.",
+    "category": "first-contract",
+    "synonyms": [
+      "deadline",
+      "insolvency",
+      "rival",
+      "difficulty",
+      "profit"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Targets and cash {#targets}\n\nCheck the cash target, deliveries from your production and settlement target where shown. The contract card displays profit relative to the advance.\n\n## Deadline and debt {#lose}\n\nThe contract ends when the deadline is missed or when the sustained negative cash rule is met. The result screen gives the specific reason.\n\n## Rival and difficulty {#rival}\n\nNew Contract starts the preset shown in the menu and gives the rival a separate world. Your routes and storage use your own stock. A legacy solo save continues under its original rules."
+  },
+  {
+    "kind": "help",
+    "key": "account-cloud",
+    "locale": "ru",
+    "title": "Профиль и облако",
+    "summary": "Зарегистрируйтесь и подтвердите почту.",
+    "category": "services",
+    "synonyms": [
+      "вход",
+      "профиль",
+      "друг",
+      "облако",
+      "сохранение",
+      "конфликт",
+      "версия"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Профиль {#account}\n\nЗарегистрируйтесь и подтвердите почту. Профиль и статистика имеют отдельные настройки видимости. Поиск по имени и записи друзей включаются отдельно.\n\n## Дружба и блокировки {#friends}\n\nНайдите игрока по имени или @handle. Встречная заявка остаётся во входящих до принятия. Блокировка прекращает дружбу и скрывает профиль.\n\n## Слоты и восстановление {#save}\n\nЛокальный слот записывается независимо от сети. В «Облаке» создайте копию явно. Для чужого устройства сначала скачайте и проверьте версию.\n\n## Две версии {#conflict}\n\nЕсли две копии изменились, сравните такт и версию. Можно оставить локальную, взять облачную с локальным резервом либо сохранить обе ветки. Отмена сохраняет обе исходные копии."
+  },
+  {
+    "kind": "help",
+    "key": "account-cloud",
+    "locale": "en",
+    "title": "Profile and cloud",
+    "summary": "Register and verify your email.",
+    "category": "services",
+    "synonyms": [
+      "login",
+      "profile",
+      "friend",
+      "save",
+      "cloud",
+      "revision",
+      "conflict"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Profile {#account}\n\nRegister and verify your email. Profile and statistics visibility have separate controls. Name search and posts by friends are independent options.\n\n## Friends and blocks {#friends}\n\nFind a player by name or @handle. A crossed request stays in Received until you accept it. Blocking ends the friendship and hides the profile.\n\n## Slots and recovery {#save}\n\nLocal saves work without a connection. Create a cloud copy explicitly. On another device, download and validate the version first.\n\n## Two versions {#conflict}\n\nIf both copies changed, compare their tick and revision. Keep local, take the cloud version with a local backup, or preserve both branches. Cancel keeps both original copies."
+  },
+  {
+    "kind": "help",
+    "key": "diagnostics",
+    "locale": "ru",
+    "title": "Решение проблем",
+    "summary": "Начните с [маршрута машины](help:road-route#blocked).",
+    "category": "help",
+    "synonyms": [
+      "простой",
+      "склад пуст",
+      "нет пути",
+      "ошибка загрузки",
+      "словарь"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Почему груз не идёт {#queue}\n\nНачните с [маршрута машины](help:road-route#blocked). Проверьте дорогу, назначение, наличие партии без резерва и свободное место получателя.\n\n## Пустой склад {#warehouse}\n\nСравните запас и резерв в инспекторе. Проверьте, что производитель закончил партию и маршрут использует тот же груз.\n\n## Ошибка слота {#load}\n\nПрочитайте причину. Если подходит резерв, загрузите его из меню сохранения. Скачанной копии требуется проверка версии и целостности перед установкой.\n\n## Термины {#terms}\n\nТакт — шаг симуляции. Партия — запас с происхождением. Резерв выделяет часть партии под операцию. Вектар — единица игрового расчёта."
+  },
+  {
+    "kind": "help",
+    "key": "diagnostics",
+    "locale": "en",
+    "title": "Troubleshooting",
+    "summary": "Start with [the truck route](help:road-route#blocked).",
+    "category": "help",
+    "synonyms": [
+      "blocked",
+      "empty stock",
+      "no route",
+      "load error",
+      "glossary"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "## Why cargo stalls {#queue}\n\nStart with [the truck route](help:road-route#blocked). Check access, assignment, unreserved cargo and capacity at the recipient.\n\n## Empty warehouse {#warehouse}\n\nCompare stock and reservations in the inspector. Make sure the producer finished a batch and the route uses that cargo type.\n\n## Save error {#load}\n\nRead the error first. If the backup is valid, load it from the save menu. A download must pass version and integrity checks before installation.\n\n## Terms {#terms}\n\nA tick is one simulation step. A batch is stock with a recorded origin. A reservation sets stock aside for an operation. The vectar is the in-game currency."
+  }
+]

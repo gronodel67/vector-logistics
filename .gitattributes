@@ -1,0 +1,13 @@
+# Сохраняем исходные байты: контрольные суммы сборок, JSON, Unity YAML и отчётов
+# должны совпадать в рабочем дереве и после checkout на Windows/Linux.
+* -text whitespace=cr-at-eol
+*.meta whitespace=-blank-at-eol,cr-at-eol
+*.prefab whitespace=-blank-at-eol,cr-at-eol
+*.unity whitespace=-blank-at-eol,cr-at-eol
+*.asset whitespace=-blank-at-eol,cr-at-eol
+*.mixer whitespace=-blank-at-eol,cr-at-eol
+docs/reports/M1-20261105/evidence/**/tests.xml whitespace=-blank-at-eol,cr-at-eol
+docs/reports/M1-20261105/evidence/**/abi-dependencies.txt whitespace=-blank-at-eol,cr-at-eol
+docs/reports/M1-20261106-bank-clock/evidence/**/tests.xml whitespace=-blank-at-eol,cr-at-eol
+docs/reports/M1-20261106-standard-start/evidence/**/tests.xml whitespace=-blank-at-eol,cr-at-eol
+docs/reports/M1-20261106-contract-report/evidence/**/tests.xml whitespace=-blank-at-eol,cr-at-eol

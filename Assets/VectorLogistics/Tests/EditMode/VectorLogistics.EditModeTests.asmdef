@@ -1,0 +1,1 @@
+{"name":"VectorLogistics.EditModeTests","references":["VectorLogistics.Core","VectorLogistics.Infrastructure"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}

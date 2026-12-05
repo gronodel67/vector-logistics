@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "catalog": "Assets/VectorLogistics/Content/M0Content.asset",
+  "registry": "licenses/GAMEPLAY_SFX.json",
+  "workScore": "Assets/music/mus_work_01.ogg",
+  "musicDefault": 50,
+  "sfxDefault": 70,
+  "maxSfxVoices": 28
+}

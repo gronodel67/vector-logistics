@@ -1,0 +1,32 @@
+{
+  "apiVersion": 1,
+  "contentSchema": 1,
+  "summaryVersions": [
+    1
+  ],
+  "locales": [
+    "ru",
+    "en"
+  ],
+  "rulesets": [
+    "m0.1",
+    "m1.1",
+    "m2.1",
+    "m3.1",
+    "m4.1"
+  ],
+  "features": {
+    "help": true,
+    "news": true,
+    "accounts": false,
+    "social": false,
+    "statistics": false,
+    "cloud": false,
+    "assistant": false
+  },
+  "limits": {
+    "pageSize": 20,
+    "maxPageSize": 50,
+    "uploadBytes": 137363456
+  }
+}

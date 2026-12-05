@@ -1,0 +1,154 @@
+{
+  "manifest.json": {
+    "bytes": 10729,
+    "sha256": "91c1d6a49be1e642a27c6b25084f1c7bbc1b3f02759c4de5dcd8097de828ecf0"
+  },
+  "models/blast_furnace.glb": {
+    "bytes": 38064,
+    "sha256": "1d94746deaae3528113f3ee0d3a83012261bd2b37224e4f3be70b112cfd3f66e"
+  },
+  "models/coal_mine.glb": {
+    "bytes": 33656,
+    "sha256": "66ab38e0645b9eff6f89937c9e4d6fb87fb09ab6e98eeafd4781ae97bea1d3cd"
+  },
+  "models/coal_power_plant.glb": {
+    "bytes": 47812,
+    "sha256": "94deaab7235ababa8be63df918ec69c47fde8abd65659e00abf4a66a4dac4726"
+  },
+  "models/coastal_freighter.glb": {
+    "bytes": 59416,
+    "sha256": "ddae163196cc34b0b21d90c0f39bae84f1b5cc40d2eedd540c253255b7660264"
+  },
+  "models/coke_battery.glb": {
+    "bytes": 37172,
+    "sha256": "180efe7f9da5f9fc821797e67944fec17ae223d6f43524ce31a8c88f13d5c559"
+  },
+  "models/iron_quarry.glb": {
+    "bytes": 39200,
+    "sha256": "5fae3b7b104e9076b878cc5e94eeb6da6287978210df220743e8b8c773d2bcf6"
+  },
+  "models/island_base_variants.glb": {
+    "bytes": 52416,
+    "sha256": "49aa301ccd58b070a768b97c316a6f96b03fcdcb65861afd240eef0ae566d7d5"
+  },
+  "models/logging_camp.glb": {
+    "bytes": 34272,
+    "sha256": "25d3fcb1adf2e90e8a96d1502d70c1c2b44ac2c23b93e5940e10becd27d3aa89"
+  },
+  "models/machinery_assembly_plant.glb": {
+    "bytes": 37408,
+    "sha256": "d404cdb11d896c2609dbf0ecacf4e131f01e5ba7a4aa5c31c2b9e67eefa2a6e7"
+  },
+  "models/module_assembly_plant.glb": {
+    "bytes": 36080,
+    "sha256": "7852b4ef247af8a28098aa8a7058916b0f8f5b18d691f60b1f8365164b4f47ab"
+  },
+  "models/port_terminal.glb": {
+    "bytes": 52320,
+    "sha256": "c94c785cd55f66d25326638a1611e1addf3df9d85e74f4e1a1f453c804e70248"
+  },
+  "models/sawmill.glb": {
+    "bytes": 30000,
+    "sha256": "a62da3dc85774f661442dd1af7d7984219b3f4ec3e0a5c5ae517f6e2209b4a09"
+  },
+  "previews/archipelago.webp": {
+    "bytes": 271958,
+    "sha256": "a49acb5d410e2ffaf3dbc1c21a6ade1297931d67a43364c7a2147cd67fbb1f71"
+  },
+  "previews/blast_furnace.webp": {
+    "bytes": 4364,
+    "sha256": "e5fceb40ff061b0f9872d031f3e74c0e5df9b88ac7e40805892d92fe9047f011"
+  },
+  "previews/coal_mine.webp": {
+    "bytes": 5116,
+    "sha256": "19503e3f86991e028f84ea4df8efcccff1ec28bd8712c180b0bcaab64a6fb227"
+  },
+  "previews/coal_power_plant.webp": {
+    "bytes": 4904,
+    "sha256": "c930cac23b7f9e97593d0fa3124cf857fef56271282d688d03b23c6f0deebe47"
+  },
+  "previews/coastal_freighter.webp": {
+    "bytes": 4350,
+    "sha256": "69eb76979bf5bd776d0f356c19f88306c4c0f3ffd8953acb3ab0cc32b0aa9098"
+  },
+  "previews/coke_battery.webp": {
+    "bytes": 6070,
+    "sha256": "9c03f2a6162b53b60c592f1d96d0a3527deb04dd2b66a2adae1d813fc7c1cb00"
+  },
+  "previews/coop.webp": {
+    "bytes": 61238,
+    "sha256": "c1a405c00b6f4326c82a2a989aa63bb5d3bd8df00d9bc2fb6f02c82727718fee"
+  },
+  "previews/iron_quarry.webp": {
+    "bytes": 5128,
+    "sha256": "fdbc2193bc3190bf8a13c9cb3b28dad86f2a3984c0418c4fae183d7a4bbb14f4"
+  },
+  "previews/island_base_variants.webp": {
+    "bytes": 4042,
+    "sha256": "a47fc2189883ca58e70dae93fe6abbd767502e046ac2a7c3217ca6923d26ddef"
+  },
+  "previews/logging_camp.webp": {
+    "bytes": 5258,
+    "sha256": "9a21e0c8fc50cc452d15354d3dba89c6fadd76eb0152afeec448af90d8f413da"
+  },
+  "previews/machinery_assembly_plant.webp": {
+    "bytes": 4668,
+    "sha256": "404adc926d3d03a98d741058bee2dec817a55d1a596d1ba106081c185568a21a"
+  },
+  "previews/market.webp": {
+    "bytes": 64340,
+    "sha256": "2e5a9786dd690bd4928a7ad9a3023f7fa0009cc223011cd6defba1b795da48c4"
+  },
+  "previews/module_assembly_plant.webp": {
+    "bytes": 5436,
+    "sha256": "320d0a712d7569b00766ad0704817ec2af68cd0494093568a5c41d9a655c4927"
+  },
+  "previews/port_terminal.webp": {
+    "bytes": 4586,
+    "sha256": "7d8100bbd1356c7016561c3c6091449ad81034881a32676948afa682f11bb856"
+  },
+  "previews/sawmill.webp": {
+    "bytes": 4648,
+    "sha256": "0401045a2ebbcefaeb150b828652ca47bc20a043b8253ceb9a06e2e5abb3952c"
+  },
+  "previews/solo.webp": {
+    "bytes": 77980,
+    "sha256": "983aedc3049d3488f863d74aa2bf55bfcd88e5cb3c423916e430931c913f03ed"
+  },
+  "resources/coal.svg": {
+    "bytes": 8634,
+    "sha256": "bc4f1f9546f5ee77d6eee197936de3129d0570b3768cf0409b3005cd95016f80"
+  },
+  "resources/coke.svg": {
+    "bytes": 9494,
+    "sha256": "2c006c451e34c1e9de99ceca984900c94b1ff98563d6bdc5b7e789efa17752bf"
+  },
+  "resources/industrial_machinery.svg": {
+    "bytes": 10746,
+    "sha256": "1f5268aaa066ed7d808bfe7e30b575a64bc6458e483c51c563296f915d2383b5"
+  },
+  "resources/iron_ore.svg": {
+    "bytes": 9718,
+    "sha256": "ea7fcbea098a85b6f558ffdf788b525f7e06f7fe64d96ae646d0b2c94baf3545"
+  },
+  "resources/lumber.svg": {
+    "bytes": 8742,
+    "sha256": "8c8c912f4cef45eee17c94266202ac52931f2e2f9bc24f5ebee9200ab91018c3"
+  },
+  "resources/prefab_modules.svg": {
+    "bytes": 9082,
+    "sha256": "3bdef7b427768e956eba826e109347940abd58f1ad1e75a86c017420dd42128d"
+  },
+  "resources/slag.svg": {
+    "bytes": 11806,
+    "sha256": "1ad918b055858ac9f378831c3736d446db71a7d51e2c329bd2ad538b4ceb86ad"
+  },
+  "resources/steel.svg": {
+    "bytes": 10402,
+    "sha256": "39eb0ed7e2f895f837d7f54e2966b5d085b6cf6b617c8a8f1f7596597ef06344"
+  },
+  "resources/timber.svg": {
+    "bytes": 10574,
+    "sha256": "2b7adf3812ed62ccbc82436159ffaf0fcc7769df4be6034c9c022a966ea65287"
+  }
+}

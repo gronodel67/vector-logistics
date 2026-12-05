@@ -1,0 +1,101 @@
+x-laravel: &laravel
+  image: vector-logistics-online:${ONLINE_RELEASE:?Set ONLINE_RELEASE}
+  restart: unless-stopped
+  env_file: ./secrets/online-app.env
+  environment:
+    PORTAL_DOWNLOAD_ROOT: /var/www/online-downloads
+  volumes:
+    - ./online-private:/var/www/online/storage/app/private
+    - ./online-downloads:/var/www/online-downloads:ro
+  networks: [backend]
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  app:
+    <<: *laravel
+    mem_limit: 416m
+    build:
+      context: ./releases/${ONLINE_RELEASE}
+    command: [php-fpm, -F]
+  system:
+    <<: *laravel
+    environment:
+      PORTAL_DOWNLOAD_ROOT: /var/www/online-downloads
+      MAIL_STAGING_TEST_HOST: mailpit
+    env_file:
+      - ./secrets/online-app.env
+      - path: ./secrets/online-system.env
+        required: false
+    networks:
+      backend: {}
+      mail_egress:
+        gw_priority: 1
+    mem_limit: 192m
+    user: www-data
+    command: [php, artisan, 'queue:work', '--queue=system', '--sleep=2', '--timeout=30', '--tries=3', '--max-time=3600']
+  assistant:
+    <<: *laravel
+    env_file:
+      - ./secrets/online-app.env
+      - path: ./secrets/online-assistant.env
+        required: false
+    networks:
+      backend: {}
+      assistant_egress:
+        gw_priority: 1
+    mem_limit: 192m
+    user: www-data
+    command: [php, artisan, 'queue:work', '--queue=assistant', '--sleep=2', '--timeout=23', '--tries=1', '--max-time=3600']
+  scheduler:
+    <<: *laravel
+    mem_limit: 192m
+    user: www-data
+    command: [php, artisan, 'schedule:work']
+  leaderboard:
+    <<: *laravel
+    profiles: [leaderboard]
+    volumes:
+      - ./online-private/bin:/var/www/online/storage/app/private/bin:ro
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 64
+    user: www-data
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+    command: [php, artisan, 'online:leaderboard-work']
+  migrator:
+    <<: *laravel
+    profiles: [maintenance]
+    restart: 'no'
+    env_file: ./secrets/online-migrator.env
+    command: [php, artisan, migrate, --force]
+  mailpit:
+    image: axllent/mailpit:v1.34.1
+    restart: unless-stopped
+    mem_limit: 96m
+    networks: [backend, mail_preview]
+    ports:
+      - "127.0.0.1:18025:8025"
+    environment:
+      MP_MAX_MESSAGES: '100'
+      MP_SMTP_ALLOWED_RECIPIENTS: '^[A-Za-z0-9._+-]+@example\.test$'
+      MP_SMTP_DISABLE_RDNS: 'true'
+      MP_ALLOWED_HOSTS: '127.0.0.1,localhost'
+      MP_DISABLE_VERSION_CHECK: 'true'
+  nginx:
+    volumes:
+      - ./releases/${ONLINE_RELEASE}/deploy/nginx.online.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./releases/${ONLINE_RELEASE}/public:/var/www/online/public:ro
+      - ./online-downloads:/var/www/online-downloads:ro
+    depends_on: [php, app]
+
+networks:
+  mail_preview:
+    driver: bridge
+  mail_egress:
+    driver: bridge
+  assistant_egress:
+    driver: bridge

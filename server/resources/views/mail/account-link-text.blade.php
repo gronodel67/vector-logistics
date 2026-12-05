@@ -1,0 +1,15 @@
+{!! implode("\n", [
+    __('account-mail.brand', [], $locale),
+    '',
+    $copy['title'],
+    '',
+    $copy['intro'],
+    '',
+    $copy['action'],
+    $url,
+    '',
+    $copy['expires'],
+    $copy['ignore'],
+    '',
+    'Leocallidus Games',
+]) !!}

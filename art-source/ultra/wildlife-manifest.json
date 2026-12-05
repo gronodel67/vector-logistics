@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "catalogVersion": "ultra.20261201.wildlife.2",
+  "extends": "runtime-manifest.json",
+  "baseCatalogVersion": "ultra.20261129.acceptance.13",
+  "rights": "private-review-only",
+  "created": "2026-12-01",
+  "models": [
+    {
+      "visualId": "wildlife.Crow",
+      "folder": "crow",
+      "topology": "avian",
+      "rig": "Blender Generic, Motion root, in-place",
+      "clips": [
+        "GroundIdle",
+        "Peck",
+        "Flap",
+        "Glide",
+        "Takeoff",
+        "Land"
+      ],
+      "taskId": "01a2300c-aae8-7316-b82b-027989c6e018",
+      "modelId": "01a2300d-698f-70ae-be3d-ed0ef56c56e8",
+      "parentModelId": null,
+      "operation": "tripo_text_to_model",
+      "idempotencyKey": "vector-logistics-wildlife-crow-20261201-v1",
+      "reference": null,
+      "parameters": {
+        "prompt": "Single adult hooded crow, natural grey torso and matte charcoal head, wings and fan tail, natural Eurasian proportions. Game-ready neutral rigging pose, both wings open symmetrically, primaries separated, both legs and feet distinct, clean readable silhouette from a high oblique strategy camera. Whole bird centered, plain background, no stand, no scenery, no text, no baked dramatic lighting.",
+        "family": "hd",
+        "modelVersion": "v2.5-20250123",
+        "texture": true,
+        "faceLimit": 5000
+      },
+      "modifications": [
+        "GLB meshopt decode",
+        "axis and size normalization",
+        "wing rest pose",
+        "UV retained",
+        "weighted armature",
+        "animation",
+        "decimated LOD"
+      ],
+      "source": {
+        "path": "art-source/wildlife/tripo/crow.glb",
+        "sha256": "adafaaa3758d1cda9c84a200282d0a4deff05ee35c3abbffc878928776ea3091",
+        "bytes": 744536
+      },
+      "blend": {
+        "path": "art-source/wildlife/tripo/crow.blend",
+        "sha256": "e24c53acf2cacee11bae7cf47ecb25b35bf9505317dcc79287beb7dbb9fcc655",
+        "bytes": 1238837
+      },
+      "exports": [
+        {
+          "path": "art-source/wildlife/ultra-export/crow/base-color.png",
+          "sha256": "2d81805d7e6ca4f079c90c8bac0fe7d757a353a30519873bd185230b65430c1e",
+          "bytes": 3482393
+        },
+        {
+          "path": "art-source/wildlife/ultra-export/crow/lod0.fbx",
+          "sha256": "72829c1e8fbf2b19be8301c1521d6621bd558f44c390e6a05eddb2139124f830",
+          "bytes": 760364
+        },
+        {
+          "path": "art-source/wildlife/ultra-export/crow/lod1.fbx",
+          "sha256": "215fa1cbd998fe57a2e3033cfde49f398c7889314a82ad3dde9eb4ba2d7cc47d",
+          "bytes": 195340
+        },
+        {
+          "path": "art-source/wildlife/ultra-export/crow/lod2.fbx",
+          "sha256": "362023b0c81dbfcbd81d731d185349f29d57a787c661070389814f890e954988",
+          "bytes": 137676
+        }
+      ],
+      "lodTriangles": [
+        4953,
+        2624,
+        1287
+      ]
+    },
+    {
+      "visualId": "wildlife.RoeDeer",
+      "folder": "roe-deer",
+      "topology": "quadruped",
+      "rig": "Blender Generic, Motion root, in-place",
+      "clips": [
+        "Idle",
+        "Graze",
+        "Walk",
+        "Trot",
+        "Alert",
+        "Turn"
+      ],
+      "taskId": "01a2300e-172f-7bc8-8778-8f2dc544a298",
+      "modelId": "01a2300e-c151-74a0-8aa0-abf1e0b06a2b",
+      "parentModelId": null,
+      "operation": "tripo_text_to_model",
+      "idempotencyKey": "vector-logistics-wildlife-roe-deer-20261201-v1",
+      "reference": null,
+      "parameters": {
+        "prompt": "Single adult female European roe deer without antlers. Slender natural proportions, long ears, short tail, muted warm-brown coat and subtly lighter rump. Neutral side-balanced standing rig pose, four separate legs and visible hooves, clear joints, entire body centered. Contemporary naturalistic strategy game asset, matte surfaces, no base, no scenery, no text, no baked dramatic lighting.",
+        "family": "hd",
+        "modelVersion": "v2.5-20250123",
+        "texture": true,
+        "faceLimit": 8000
+      },
+      "modifications": [
+        "GLB meshopt decode",
+        "axis and size normalization",
+        "antlers cut and capped",
+        "UV retained",
+        "weighted armature",
+        "animation",
+        "decimated LOD"
+      ],
+      "source": {
+        "path": "art-source/wildlife/tripo/roe-deer.glb",
+        "sha256": "57c5bc3fd4c9af0967decc7251d16a3e6749ecdafd6ef0cfb254b10f28ef045b",
+        "bytes": 939036
+      },
+      "blend": {
+        "path": "art-source/wildlife/tripo/roe-deer.blend",
+        "sha256": "f96ac0532c93e94680d47cf8a48b04cc1dc4a3db8b5a3e1ba70f2ccf02ba70d2",
+        "bytes": 1562948
+      },
+      "exports": [
+        {
+          "path": "art-source/wildlife/ultra-export/roe-deer/base-color.png",
+          "sha256": "195b952dc4f5524d4a2d1416540fc374d0ac98aeea1fb3fcec25984e5a28e27c",
+          "bytes": 4333854
+        },
+        {
+          "path": "art-source/wildlife/ultra-export/roe-deer/lod0.fbx",
+          "sha256": "dad1bfd796f148a33da24241070fd04792191c0703f9cba20eb336d7dc1ef592",
+          "bytes": 1081532
+        },
+        {
+          "path": "art-source/wildlife/ultra-export/roe-deer/lod1.fbx",
+          "sha256": "0d5a325471a67be0390cb1f56eec4d0ff6c5086a663f2498103b7806933d36de",
+          "bytes": 196796
+        },
+        {
+          "path": "art-source/wildlife/ultra-export/roe-deer/lod2.fbx",
+          "sha256": "43a70cf49b05524dc7daa65c0fd3fbbdedf16d816da297435eb521c19ff58311",
+          "bytes": 125516
+        }
+      ],
+      "lodTriangles": [
+        7539,
+        3995,
+        1959
+      ]
+    }
+  ]
+}

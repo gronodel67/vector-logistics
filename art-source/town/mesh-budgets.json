@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "Residence",
+    "lod0Triangles": 816,
+    "lod1Triangles": 444
+  },
+  {
+    "kind": "Canteen",
+    "lod0Triangles": 408,
+    "lod1Triangles": 228
+  },
+  {
+    "kind": "Shop",
+    "lod0Triangles": 384,
+    "lod1Triangles": 228
+  },
+  {
+    "kind": "Clinic",
+    "lod0Triangles": 408,
+    "lod1Triangles": 252
+  }
+]

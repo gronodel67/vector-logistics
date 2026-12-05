@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "presetId": "m0-endurance-v2",
+  "seed": 20261101,
+  "workers": 20,
+  "trucks": 5,
+  "warmupSeconds": 120,
+  "runs": 3,
+  "sampleSeconds": 600,
+  "boardOrder": 400,
+  "steelOrder": 24,
+  "coalOrder": 1000,
+  "roadBatches": 7,
+  "roadsPerBatch": 10,
+  "batchIntervalTicks": 600,
+  "authority": "Fixed protocol mirrored from ScenarioDriver and BenchmarkRunner; economic actions remain commands"
+}

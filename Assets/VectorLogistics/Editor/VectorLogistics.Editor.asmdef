@@ -1,0 +1,1 @@
+{"name":"VectorLogistics.Editor","references":["VectorLogistics.Core","VectorLogistics.Infrastructure","VectorLogistics.Runtime","Unity.InputSystem","UnityEngine.UI","Unity.TextMeshPro","Unity.RenderPipelines.Core.Runtime","Unity.RenderPipelines.Universal.Runtime"],"includePlatforms":["Editor"]}

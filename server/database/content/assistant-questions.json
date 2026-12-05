@@ -1,0 +1,446 @@
+[
+  {
+    "id": "ru-1",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Как начать первый контракт?",
+    "key": "first-contract",
+    "anchor": "start",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-1",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "How do I start my first contract?",
+    "key": "first-contract",
+    "anchor": "start",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-2",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Где увидеть первую поставку?",
+    "key": "first-contract",
+    "anchor": "delivery",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-2",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "Where can I see my first delivery?",
+    "key": "first-contract",
+    "anchor": "delivery",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "opening-plan",
+        "anchor": "check"
+      }
+    ]
+  },
+  {
+    "id": "ru-3",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Как задать остановки машины?",
+    "key": "road-route",
+    "anchor": "stops",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-3",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "How do I set truck stops?",
+    "key": "road-route",
+    "anchor": "stops",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-4",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Почему грузовик стоит?",
+    "key": "road-route",
+    "anchor": "blocked",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-4",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "Why is the truck stopped?",
+    "key": "road-route",
+    "anchor": "blocked",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-5",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "грузовикк",
+    "key": "road-route",
+    "anchor": "stops",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-5",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "truk route",
+    "key": "road-route",
+    "anchor": "stops",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-6",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Как настроить клавиши камеры?",
+    "key": "controls",
+    "anchor": "camera",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-6",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "Where are the camera keys?",
+    "key": "controls",
+    "anchor": "camera",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-7",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Где посмотреть управление игрой?",
+    "key": "controls",
+    "anchor": "save",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-7",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "Where are the current controls?",
+    "key": "controls",
+    "anchor": "save",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-8",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Как назначить поезд на рельсовый маршрут?",
+    "key": "rail-network",
+    "anchor": "rail",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-8",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "How do I assign a train to a rail route?",
+    "key": "rail-network",
+    "anchor": "rail",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-9",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Где расположить станцию?",
+    "key": "rail-network",
+    "anchor": "station",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-9",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "Where can I place a station?",
+    "key": "rail-network",
+    "anchor": "station",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-10",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Сколько звеньев требует тупик?",
+    "key": "rail-network",
+    "anchor": "siding",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "station-yard",
+        "anchor": "siding"
+      }
+    ]
+  },
+  {
+    "id": "en-10",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "How many links does a siding need?",
+    "key": "rail-network",
+    "anchor": "siding",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-11",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Чем занят склад?",
+    "key": "buildings",
+    "anchor": "warehouse",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-11",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What occupies warehouse capacity?",
+    "key": "buildings",
+    "anchor": "warehouse",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-12",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Какие препятствия мешают размещению?",
+    "key": "buildings",
+    "anchor": "terrain",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-12",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What terrain blocks building placement?",
+    "key": "buildings",
+    "anchor": "terrain",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "world-and-survey",
+        "anchor": "terrain"
+      }
+    ]
+  },
+  {
+    "id": "ru-13",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Как начать добывать руду?",
+    "key": "production",
+    "anchor": "extract",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "recipe-reference",
+        "anchor": "extractors"
+      }
+    ]
+  },
+  {
+    "id": "en-13",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "How do I start extracting ore?",
+    "key": "production",
+    "anchor": "extract",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "production-chains",
+        "anchor": "metal"
+      }
+    ]
+  },
+  {
+    "id": "ru-14",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Что выдаёт лесопилка?",
+    "key": "production",
+    "anchor": "process",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-14",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What does the sawmill produce?",
+    "key": "production",
+    "anchor": "process",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "production-chains",
+        "anchor": "wood"
+      }
+    ]
+  },
+  {
+    "id": "ru-15",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Из чего завод делает запчасти?",
+    "key": "production",
+    "anchor": "assembly",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-15",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What feeds a parts plant?",
+    "key": "production",
+    "anchor": "assembly",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-16",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Что привезти в столовую?",
+    "key": "workers-town",
+    "anchor": "services",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-16",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What does the canteen need?",
+    "key": "workers-town",
+    "anchor": "services",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-17",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Как восстановиться после пожара?",
+    "key": "regional-events",
+    "anchor": "repair",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "fire-and-repairs",
+        "anchor": "fire"
+      }
+    ]
+  },
+  {
+    "id": "en-17",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What can I do after a fire?",
+    "key": "regional-events",
+    "anchor": "repair",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-18",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Может ли соперник брать мои запасы?",
+    "key": "contract-results",
+    "anchor": "rival",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-18",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "Does the rival share my inventory?",
+    "key": "contract-results",
+    "anchor": "rival",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-19",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Что делать с конфликтом версий?",
+    "key": "account-cloud",
+    "anchor": "conflict",
+    "editorial": "pending",
+    "alternatives": [
+      {
+        "key": "cloud-and-conflicts",
+        "anchor": "conflict"
+      }
+    ]
+  },
+  {
+    "id": "en-19",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What should I do about a cloud conflict?",
+    "key": "account-cloud",
+    "anchor": "conflict",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-20",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "Термоядерный синтез трития",
+    "key": null,
+    "anchor": null,
+    "editorial": "pending"
+  },
+  {
+    "id": "en-20",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "What about interstellar fusion?",
+    "key": null,
+    "anchor": null,
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-handbook-station-yard",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "?????? ??????",
+    "key": "station-yard",
+    "anchor": "siding",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-handbook-recipe-reference",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "recipe table",
+    "key": "recipe-reference",
+    "anchor": "processing",
+    "editorial": "pending"
+  },
+  {
+    "id": "ru-handbook-world-and-survey",
+    "locale": "ru",
+    "ruleset": "m4.1",
+    "question": "??????",
+    "key": "world-and-survey",
+    "anchor": "survey",
+    "editorial": "pending"
+  },
+  {
+    "id": "en-handbook-cloud-and-conflicts",
+    "locale": "en",
+    "ruleset": "m4.1",
+    "question": "two devices",
+    "key": "cloud-and-conflicts",
+    "anchor": "conflict",
+    "editorial": "pending"
+  }
+]

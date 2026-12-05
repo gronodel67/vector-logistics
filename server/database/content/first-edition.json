@@ -1,0 +1,126 @@
+[
+  {
+    "kind": "help",
+    "key": "first-contract",
+    "locale": "ru",
+    "title": "Первый контракт",
+    "summary": "Прочитайте цели и проведите первую поставку.",
+    "category": "first-contract",
+    "synonyms": [
+      "начало",
+      "победа",
+      "первая поставка"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "Откройте «Контракт». Запишите нужный груз, объём, срок и денежную цель. Если контракт требует постоянных жителей, в карточке есть отдельный показатель.\n\n## Начало работы {#start}\n\n1. Найдите въезд и стартовый лагерь. Проверьте запас денег и стройматериалов.\n2. Выберите площадку у действующей дороги. В стройке проверьте доступ и материалы.\n3. Откройте «Найм» и закажите людей под ближайшие смены.\n\n## Первая поставка {#delivery}\n\nОткройте [маршруты](help:road-route#stops). Поставьте загрузку у источника и разгрузку у принимающего объекта, затем назначьте машину. Для конечной поставки выбирайте назначение по условиям контракта.\n\nПосле рейса проверьте счётчик доставки в карточке контракта. Если он не изменился, проверьте груз и операцию назначения.\n\n![Въезд слева, склад у дороги, рудник и завод справа. На HUD видно 25 из 40 единиц стали.](media:34820a4a-9c5d-4c8b-8450-d08edf738f80)"
+  },
+  {
+    "kind": "help",
+    "key": "road-route",
+    "locale": "ru",
+    "title": "Маршрут машины",
+    "summary": "Свяжите источник груза с пунктом назначения.",
+    "category": "transport",
+    "synonyms": [
+      "маршруты",
+      "грузовик",
+      "машина стоит",
+      "не едет",
+      "дороги"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "Начните с двух остановок, связанных доступной дорогой. Источник должен выдавать нужный груз, а назначение — принимать его.\n\n## Настройка остановок {#stops}\n\n1. В «Маршрутах» выберите дорожный транспорт и добавьте остановку у источника.\n2. Укажите груз и загрузку. Добавьте остановку назначения и разгрузку того же груза.\n3. Проверьте путь, включите маршрут и назначьте свободную машину.\n\n## Машина стоит {#blocked}\n\nОткройте инспектор машины. Проверьте назначение маршрута и наличие связной дороги до обеих остановок. У источника проверьте доступный груз, у получателя — свободное место и разрешённую операцию.\n\nПри включённом ожидании машина может ждать выполнения условий. Откройте инспектор остановки, чтобы найти причину."
+  },
+  {
+    "kind": "help",
+    "key": "controls",
+    "locale": "ru",
+    "title": "Управление",
+    "summary": "Посмотрите текущие назначения и настройте управление.",
+    "category": "controls",
+    "synonyms": [
+      "клавиши",
+      "камера",
+      "управление"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "Проверяйте клавиши в разделе «Назначение клавиш». Экран показывает текущие настройки.\n\n## Камера и выбор {#camera}\n\nПередвиньте камеру, выберите объект и прочитайте его инспектор. Сначала поставьте игру на паузу, если нужно спокойно просмотреть панель.\n\n## Сохранение {#save}\n\nВ меню сохранения укажите слот. По завершении записи слот появляется в списке. «Продолжить» в главном меню открывает быстрый слот, если он читается."
+  },
+  {
+    "kind": "news",
+    "key": "help-on-staging",
+    "locale": "ru",
+    "title": "Справка на стенде",
+    "summary": "Доступна памятка для первого маршрута.",
+    "category": "announcements",
+    "markdown": "Откройте [первый контракт](help:first-contract#delivery) и пройдите первую поставку.\n\n![Машина у склада. Въезд и завод соединены дорогой.](media:34820a4a-9c5d-4c8b-8450-d08edf738f80)"
+  },
+  {
+    "kind": "help",
+    "key": "first-contract",
+    "locale": "en",
+    "title": "First contract",
+    "summary": "Read the targets and complete your first delivery.",
+    "category": "first-contract",
+    "synonyms": [
+      "start",
+      "win",
+      "first shipment"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "Open Contract. Check the requested cargo, quantity, deadline and cash target. A permanent population target appears separately when your contract requires one.\n\n## Get started {#start}\n\n1. Find the entrance and starting camp. Check your cash and building supplies.\n2. Choose a site next to a working road. Check access and materials in the build panel.\n3. Open Hire and recruit workers for the next shifts.\n\n## First delivery {#delivery}\n\nOpen [road routes](help:road-route#stops). Add a load stop at the source and an unload stop at the recipient, then assign a truck. For a final delivery, choose the recipient specified in the contract.\n\nCheck the delivered quantity in the contract card after the trip. If it stays the same, check the cargo and the operation at the destination.\n\n![The entrance is on the left, the warehouse beside the road and the mine and steelworks on the right. The HUD shows 25 of 40 steel units.](media:34820a4a-9c5d-4c8b-8450-d08edf738f80)"
+  },
+  {
+    "kind": "help",
+    "key": "road-route",
+    "locale": "en",
+    "title": "Truck route",
+    "summary": "Connect a cargo source to a destination.",
+    "category": "transport",
+    "synonyms": [
+      "routes",
+      "truck",
+      "stopped truck",
+      "roads",
+      "lorry"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "Start with two stops connected by a usable road. The source must have the selected cargo and the destination must accept it.\n\n## Set up stops {#stops}\n\n1. In Routes, select road transport and add a stop at the source.\n2. Select the cargo and the load operation. Add a destination stop that unloads the same cargo.\n3. Check the path, enable the route and assign an available truck.\n\n## Truck stopped {#blocked}\n\nOpen the truck inspector. Check its route assignment and confirm that a connected road reaches both stops. At the source, check available cargo. At the destination, check free capacity and the permitted operation.\n\nWith waiting enabled, the truck can wait until the stop conditions are met. Inspect the stop to find the reason."
+  },
+  {
+    "kind": "help",
+    "key": "controls",
+    "locale": "en",
+    "title": "Controls",
+    "summary": "Find current bindings and adjust controls.",
+    "category": "controls",
+    "synonyms": [
+      "keys",
+      "camera",
+      "bindings"
+    ],
+    "tags": [],
+    "rulesets": [],
+    "clientBuilds": [],
+    "markdown": "Check your current keys in the key bindings panel.\n\n## Camera and selection {#camera}\n\nMove the camera, select an object and read its inspector. Pause first if you need time to read the panel.\n\n## Saves {#save}\n\nPick a slot in the save menu. The slot appears in the list when writing completes. Continue in the main menu opens the quick slot when it is readable."
+  },
+  {
+    "kind": "news",
+    "key": "help-on-staging",
+    "locale": "en",
+    "title": "Help on staging",
+    "summary": "A guide to your first route is available.",
+    "category": "announcements",
+    "markdown": "Open the [first contract guide](help:first-contract#delivery) and complete your first delivery.\n\n![A truck is next to the warehouse. A road connects the entrance to the steelworks.](media:34820a4a-9c5d-4c8b-8450-d08edf738f80)"
+  }
+]

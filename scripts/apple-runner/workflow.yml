@@ -1,0 +1,252 @@
+name: Vector Logistics Apple candidates
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_id:
+        description: Private release tag containing Apple inputs
+        required: true
+        type: string
+      compile_ios:
+        description: Compile the unsigned iOS target
+        default: true
+        type: boolean
+      macos_revision:
+        description: Optional macOS package revision, for example r2
+        required: false
+        type: string
+      macos_runner:
+        description: Runner architecture for macOS Player verification
+        type: choice
+        default: macos-15
+        options:
+          - macos-15
+          - macos-15-intel
+      run_ios_simulator:
+        description: Compile and run the separate iOS Simulator export
+        default: false
+        type: boolean
+      run_ultra:
+        description: Open the bundled Ultra catalogue with Metal in an offline Player
+        default: false
+        type: boolean
+      ios_revision:
+        description: Optional revision for the iOS device and Simulator exports
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ${{ inputs.macos_runner || 'macos-15' }}
+    timeout-minutes: 25
+    env:
+      BUILD_ID: ${{ inputs.build_id }}
+      MACOS_REVISION: ${{ inputs.macos_revision }}
+      IOS_REVISION: ${{ inputs.ios_revision }}
+    steps:
+      - name: Fetch and verify inputs
+        id: inputs
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$BUILD_ID" =~ ^m6\.[A-Za-z0-9._-]{1,80}$ ]]
+          [[ -z "$IOS_REVISION" || "$IOS_REVISION" =~ ^r[1-9][0-9]*$ ]]
+          mkdir -p "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/evidence"
+          cd "$RUNNER_TEMP/inputs"
+          gh release download "$BUILD_ID" --repo "$GITHUB_REPOSITORY" \
+            --pattern 'vector-logistics-*-macos-universal*.dmg' --pattern 'vector-logistics-*-ios-xcode.tar.gz' \
+            --pattern 'checksums.sha256'
+          tr -d '\r' < checksums.sha256 | shasum -a 256 -c | tee "$RUNNER_TEMP/evidence/input-checksums.txt"
+
+      - name: Verify the Universal DMG on macOS
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/inputs"
+          [[ -z "$MACOS_REVISION" || "$MACOS_REVISION" =~ ^r[1-9][0-9]*$ ]]
+          image="vector-logistics-$BUILD_ID-macos-universal${MACOS_REVISION:+-$MACOS_REVISION}.dmg"
+          hdiutil verify "$image"
+          mount="$RUNNER_TEMP/game-disk"
+          hdiutil attach -nobrowse -readonly -mountpoint "$mount" "$image"
+          trap 'hdiutil detach "$mount"' EXIT
+          app="$mount/Vector Logistics.app"
+          binary=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Contents/Info.plist")
+          lipo "$app/Contents/MacOS/$binary" -verify_arch x86_64 arm64
+          codesign --verify --deep --strict --verbose=2 "$app" 2>&1 | tee "$RUNNER_TEMP/evidence/macos-codesign.txt"
+          mkdir -p "$RUNNER_TEMP/player"
+          ditto "$app" "$RUNNER_TEMP/player/Vector Logistics.app"
+          "$RUNNER_TEMP/player/Vector Logistics.app/Contents/MacOS/$binary" -batchmode -nographics --m0-replay=win --m0-fast \
+            "--m0-output=$RUNNER_TEMP/evidence/macos-m0-win" -logFile "$RUNNER_TEMP/evidence/macos-player.log"
+          python3 -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["tick"]==7750 and r["hash"]=="bbe79aa75daaf973a2eb308501e315da76c05f2129856a88b21540675ec443e7"' \
+            "$RUNNER_TEMP/evidence/macos-m0-win/result.json"
+
+      - name: Check Metal graphics on the runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          proof="$RUNNER_TEMP/evidence"
+          swift -e 'import Metal; print(MTLCreateSystemDefaultDevice()?.name ?? "Unavailable")' > "$proof/macos-metal-device.txt"
+          cat "$proof/macos-metal-device.txt"
+          if grep -qx Unavailable "$proof/macos-metal-device.txt"; then exit 0; fi
+          app="$RUNNER_TEMP/player/Vector Logistics.app"
+          binary=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Contents/Info.plist")
+          python3 - "$app/Contents/MacOS/$binary" "$proof" <<'PY'
+          import json, pathlib, subprocess, sys
+
+          binary = sys.argv[1]
+          proof = pathlib.Path(sys.argv[2])
+          result = proof / "macos-m0-metal"
+          subprocess.run([binary, "-force-metal", "-screen-fullscreen", "0", "-screen-width", "1280", "-screen-height", "720",
+                          "--m0-replay=win", "--m0-fast", f"--m0-output={result}", "-logFile", str(proof / "macos-metal-player.log")],
+                         check=True, timeout=180)
+          environment = json.loads((result / "environment.json").read_text())
+          replay = json.loads((result / "result.json").read_text())
+          assert environment["api"] == "Metal", environment
+          assert replay["tick"] == 7750 and replay["hash"] == "bbe79aa75daaf973a2eb308501e315da76c05f2129856a88b21540675ec443e7"
+          assert (result / "outcome.png").stat().st_size > 0
+          PY
+
+      - name: Restore the bundled Ultra catalogue on Metal
+        if: ${{ inputs.run_ultra }}
+        shell: bash
+        env:
+          VL_ONLINE_URL: offline
+        run: |
+          set -euo pipefail
+          app="$RUNNER_TEMP/player/Vector Logistics.app"
+          executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Contents/Info.plist")
+          python3 - "$app/Contents/MacOS/$executable" "$RUNNER_TEMP/evidence/macos-ultra" <<'PY'
+          import hashlib, json, pathlib, struct, subprocess, sys
+
+          executable = sys.argv[1]
+          result = pathlib.Path(sys.argv[2]).resolve()
+          argument = f"--m0-output={result}"
+          encoded = argument.encode("utf-8")
+          digest = hashlib.sha256(b"VLM0HASH1" + struct.pack("<i", len(encoded)) + encoded).hexdigest()[:16]
+          settings = result / "runtime-state/Settings" / f"qualification-{digest}"
+          settings.mkdir(parents=True, exist_ok=True)
+          profile = dict(Width=1280, Height=720, UiScale=100, Music=0, Sfx=0, VSync=True,
+                         FrameLimit=60, Language="en", Quality=3, PreviousQuality=2, ControlOverrides=[])
+          (settings / "settings-v7.json").write_text(json.dumps(profile), encoding="utf-8")
+          subprocess.run([executable, "-force-metal", "-screen-fullscreen", "0", "-screen-width", "1280",
+                          "-screen-height", "720", "--m0-loading-audit", "--m0-loading-cold", argument,
+                          f"--m5-output={result}", "-logFile", str(result / "player.log")], timeout=170)
+          data = json.loads((result / "cold-ultra-startup.json").read_text())
+          assert data["api"] == "Metal" and data["applied"] == "Ultra" and data["failure"] is None, data
+          assert data["dioramaOk"] and data["unlockedClean"] and data["noConfirmPrompt"], data
+          assert (result / "cold-first-unlocked-menu.png").stat().st_size > 0
+          PY
+
+      - name: Compile the iOS device target without signing
+        if: ${{ !cancelled() && steps.inputs.outcome == 'success' && inputs.compile_ios }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/inputs"
+          name="vector-logistics-$BUILD_ID-ios-xcode${IOS_REVISION:+-$IOS_REVISION}.tar.gz"
+          if [[ -n "$IOS_REVISION" ]]; then
+            sums="ios-device-$IOS_REVISION.sha256"
+            gh release download "$BUILD_ID" --repo "$GITHUB_REPOSITORY" --pattern "$name" --pattern "$sums"
+            tr -d '\r' < "$sums" | shasum -a 256 -c | tee "$RUNNER_TEMP/evidence/ios-device-checksums.txt"
+          fi
+          mkdir xcode
+          tar -xzf "$name" -C xcode
+          project="$PWD/xcode/Unity-iPhone.xcodeproj"
+          xcodebuild -version | tee "$RUNNER_TEMP/evidence/xcode-version.txt"
+          xcodebuild -project "$project" -scheme Unity-iPhone -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/VectorLogistics.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO archive > "$RUNNER_TEMP/evidence/ios-archive.log" 2>&1 || {
+              tail -80 "$RUNNER_TEMP/evidence/ios-archive.log"
+              exit 1
+            }
+          apps=("$RUNNER_TEMP/VectorLogistics.xcarchive/Products/Applications/"*.app)
+          [[ ${#apps[@]} -eq 1 && -d ${apps[0]} ]]
+          app=${apps[0]}
+          binary=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Info.plist")
+          lipo "$app/$binary" -verify_arch arm64
+          shasum -a 256 "$app/$binary" > "$RUNNER_TEMP/evidence/ios-arm64-sha256.txt"
+          ditto -c -k --keepParent "$RUNNER_TEMP/VectorLogistics.xcarchive" "$RUNNER_TEMP/VectorLogistics-unsigned.xcarchive.zip"
+          cd "$RUNNER_TEMP"
+          shasum -a 256 VectorLogistics-unsigned.xcarchive.zip > "$RUNNER_TEMP/evidence/ios-archive-sha256.txt"
+
+      - name: Store the unsigned Xcode archive
+        if: ${{ !cancelled() && inputs.compile_ios }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ios-unsigned-xcode-archive
+          path: ${{ runner.temp }}/VectorLogistics-unsigned.xcarchive.zip
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Compile and launch in iOS Simulator
+        if: ${{ !cancelled() && steps.inputs.outcome == 'success' && inputs.run_ios_simulator }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          export DEVELOPER_DIR=/Applications/Xcode_16.4.app/Contents/Developer
+          proof="$RUNNER_TEMP/evidence"
+          cd "$RUNNER_TEMP/inputs"
+          name="vector-logistics-$BUILD_ID-ios-simulator-xcode${IOS_REVISION:+-$IOS_REVISION}.tar.gz"
+          sums="simulator${IOS_REVISION:+-$IOS_REVISION}.sha256"
+          gh release download "$BUILD_ID" --repo "$GITHUB_REPOSITORY" --pattern "$name" --pattern "$sums"
+          tr -d '\r' < "$sums" | shasum -a 256 -c | tee "$proof/ios-simulator-checksums.txt"
+          mkdir simulator
+          tar -xzf "$name" -C simulator
+          project="$PWD/simulator/Unity-iPhone.xcodeproj"
+          xcrun simctl list -j devices available > "$proof/ios-simulator-devices.json"
+          device=$(python3 - "$proof/ios-simulator-devices.json" <<'PY'
+          import json, sys
+
+          devices = json.load(open(sys.argv[1]))["devices"]
+          matches = [device for runtime, entries in devices.items() if runtime.endswith("iOS-18-5")
+                     for device in entries if device["name"] == "iPhone 16 Pro" and device["isAvailable"]]
+          if len(matches) != 1:
+              raise SystemExit("No available iPhone 16 Pro with iOS 18.5 on this runner")
+          print(matches[0]["udid"])
+          PY
+          )
+          derived="$RUNNER_TEMP/ios-simulator-build"
+          xcodebuild -project "$project" -scheme Unity-iPhone -configuration Release -sdk iphonesimulator \
+            -destination "platform=iOS Simulator,id=$device" -derivedDataPath "$derived" CODE_SIGNING_ALLOWED=NO \
+            build > "$proof/ios-simulator-build.log" 2>&1 || { tail -80 "$proof/ios-simulator-build.log"; exit 1; }
+          apps=("$derived/Build/Products/Release-iphonesimulator/"*.app)
+          [[ ${#apps[@]} -eq 1 && -d ${apps[0]} ]]
+          app=${apps[0]}
+          bundle=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")
+          binary=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Info.plist")
+          lipo "$app/$binary" -verify_arch arm64
+          xcrun vtool -show-build "$app/$binary" | tee "$proof/ios-simulator-binary.txt"
+          grep -q IOSSIMULATOR "$proof/ios-simulator-binary.txt"
+          if [[ -d "$app/Frameworks/UnityFramework.framework" ]]; then
+            codesign --force --sign - "$app/Frameworks/UnityFramework.framework"
+          fi
+          codesign --force --sign - "$app"
+          codesign --verify --deep --strict "$app"
+          xcrun simctl boot "$device"
+          trap 'xcrun simctl shutdown "$device" || true' EXIT
+          xcrun simctl bootstatus "$device" -b
+          xcrun simctl install "$device" "$app"
+          xcrun simctl launch "$device" "$bundle" | tee "$proof/ios-simulator-launch.txt"
+          sleep 20
+          xcrun simctl spawn "$device" launchctl list | grep -F "$bundle" | tee "$proof/ios-simulator-process.txt"
+          grep -Eq '^[0-9]+[[:space:]]' "$proof/ios-simulator-process.txt"
+          xcrun simctl io "$device" screenshot "$proof/ios-simulator-screen.png"
+          xcrun simctl terminate "$device" "$bundle"
+
+      - name: Store validation evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: apple-validation
+          path: ${{ runner.temp }}/evidence
+          retention-days: 7

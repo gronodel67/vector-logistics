@@ -1,0 +1,1 @@
+for(let t of document.querySelectorAll("[data-copy]"))navigator.clipboard&&(t.hidden=!1,t.addEventListener("click",async()=>{let e=t.nextElementSibling;try{await navigator.clipboard.writeText(document.getElementById(t.dataset.copy).textContent),e.textContent=t.dataset.done}catch{e.textContent=t.dataset.failed}}));

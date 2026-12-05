@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "created": "2026-12-01",
+  "models": [
+    {
+      "species": "Crow",
+      "creator": "Vector Logistics",
+      "source": "original Blender MCP model, material, rig and Actions",
+      "triangles": {
+        "Low": 408,
+        "Medium": 900,
+        "High": 1392,
+        "Distant": 280
+      },
+      "files": [
+        {
+          "path": "art-source/wildlife/Crow.blend",
+          "sha256": "c24672d9a4dd2d32a4961f07a616db0df6d8cfeb061f7e9ec93ce51d77a6313f"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow-Distant.fbx",
+          "sha256": "1f79dd29f8158b545d3a7ad41be2f543c997277faf32a583c4790876785c2d81",
+          "unityGuid": "3bddd30055cb6e2419498348d8fbf449"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow-High-View.prefab",
+          "sha256": "8553fd7c259f3a4431a79e27afa5b3aa4636de387fb73fcaef8d137328c66aeb",
+          "unityGuid": "2e0a480ebd1b7e842aec39ab03ec9f3c"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow-High.fbx",
+          "sha256": "438ba47c877bb398d75620b746d66e7323dcf5b700f8dc9c0f290d780be7556a",
+          "unityGuid": "a625e0e1e33568044854e0f18bad1fc5"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow-Low-View.prefab",
+          "sha256": "719520a40034c8bca55c1b2b55a1bceb20a5850f01e0999e1eb88a32941bc47e",
+          "unityGuid": "58bd36af0d4464d4785fa884c1c3d7c3"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow-Low.fbx",
+          "sha256": "204672f6f4a1b8b78d7449d0395943b052a7bf3c5cd7bdeb3ae6a89aa97e61d1",
+          "unityGuid": "34ba026b5d18a8d47ad3af730b55659c"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow-Medium-View.prefab",
+          "sha256": "f190124fbebc140e3b8a909fe552e3f1aa65a016e75e9bc0f70a24eae7010716",
+          "unityGuid": "cb833be0e0fb58145b501779fed458af"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow-Medium.fbx",
+          "sha256": "2954f5918df3db03cdeeaea0940b33b111e10fea9d1909854b80f5e3511c2058",
+          "unityGuid": "a6b6c4803265b1c4da570bdbdae88a4a"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow.mat",
+          "sha256": "4f7000b6d6a620f93a9ab47d20da9809a41c9b79875dca48a210706fd0035f85",
+          "unityGuid": "987050ddb2971e64983cbde13c5dd325"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/Crow.png",
+          "sha256": "db2736040a4d5291bd0c5c97cfec9a89a42ea553c2d39ca386b1d585db9d1137",
+          "unityGuid": "87953d7ef4e96e1498d80d523a535ba8"
+        }
+      ]
+    },
+    {
+      "species": "RoeDeer",
+      "creator": "Vector Logistics",
+      "source": "original Blender MCP model, material, rig and Actions",
+      "triangles": {
+        "Low": 608,
+        "Medium": 1200,
+        "High": 2176,
+        "Distant": 480
+      },
+      "files": [
+        {
+          "path": "art-source/wildlife/RoeDeer.blend",
+          "sha256": "15194159c1401e71aaaae77671db6a48541d713d005c1317b12f574604f2536c"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer-Distant.fbx",
+          "sha256": "1bc0eb3a93a882e4d6a5b0a3e4d8ffac561a9db58cda6847aad1fe73e22a1723",
+          "unityGuid": "9fc7fa498cd2e7b45802a7467ff05071"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer-High-View.prefab",
+          "sha256": "5874ac507cd73433dd1d2bae5eccc39ceae09a1fa00f11034dbbba321bae72c8",
+          "unityGuid": "35cfc4774a9dc654593e5a8a6711026c"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer-High.fbx",
+          "sha256": "da2c7ea46c3bfd79ddfbfc6d29bf18b5087c795c4f0fcc24c6d2f6ec5d609aef",
+          "unityGuid": "4c5ce722e91ceca4897485f2b5ea624c"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer-Low-View.prefab",
+          "sha256": "f2e0744984d0ab7b85d262cfdd1d6be5c46de489e54ee502bf0673b719484004",
+          "unityGuid": "07795c326644b8443a23a5d6f3033635"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer-Low.fbx",
+          "sha256": "09b0dfc8e81b018f1c8c31a3434621dcd26c09f8346ffd07e8b5724bb85384a6",
+          "unityGuid": "7b5c6bffe32380444b552d452faa253e"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer-Medium-View.prefab",
+          "sha256": "ee174ebb95c1b5531973932cbdc4ba1af00ad8cf0127a8de8071768ebbd0932a",
+          "unityGuid": "633e86ea22476eb46be2175dfe2a249c"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer-Medium.fbx",
+          "sha256": "a12369c02376a18061fba6e03aadf5634939e910e1c9812167669c0fc74bde0a",
+          "unityGuid": "b0556cb8bba84dc46a93571deaaf2fbf"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer.mat",
+          "sha256": "3597f6788732874e53cbc3ee45beb85ea58668a5c4d42f68501d912f9115641c",
+          "unityGuid": "3f72d7e46128f2344a7ea0c1dd5026c3"
+        },
+        {
+          "path": "Assets/VectorLogistics/Art/Wildlife/Resources/Wildlife/RoeDeer.png",
+          "sha256": "41d8f3c7f6c5e0b38be4ce9860b3c4b0b904cd58fc33e8b9c910dad6451bd893",
+          "unityGuid": "1c18fc50d83479b4c960e764014a587a"
+        }
+      ]
+    }
+  ]
+}

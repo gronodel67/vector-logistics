@@ -1,0 +1,30 @@
+{
+  "generator": "assets/source/post-mvp/r1/models/generate.py",
+  "derivedPrimitives": "assets/source/ux-v1/generate.py",
+  "blender": "5.2.2 LTS",
+  "palette": {
+    "dark": "#27343B",
+    "light": "#B8B7AB",
+    "accent": "#C59A42",
+    "wood": "#956E48",
+    "zinc": "#8D9C9E",
+    "oxide": "#934F3E"
+  },
+  "preview": "orthographic azimuth 45 elevation 45",
+  "assetIds": [
+    "port_terminal",
+    "coal_mine",
+    "coastal_freighter",
+    "iron_quarry",
+    "logging_camp",
+    "coal_power_plant",
+    "coke_battery",
+    "blast_furnace",
+    "sawmill",
+    "module_assembly_plant",
+    "machinery_assembly_plant",
+    "bulk_carrier",
+    "container_ship",
+    "island_base_variants"
+  ]
+}

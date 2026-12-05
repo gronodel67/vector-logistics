@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="810" viewBox="0 0 1180 810" role="img">
+<title>Варианты использования</title><desc>Акторы и сценарии Unity, портала и редакции</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#435768"/></marker></defs>
+<rect width="1180" height="810" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#162838">
+<rect x="156" y="22" width="868" height="744" rx="4" fill="#fbfcfd" stroke="#435768" stroke-width="2"/>
+<text x="590" y="59" text-anchor="middle" font-size="27" font-weight="700">Программный продукт «Вектор Логистики»</text>
+<text x="590" y="97" text-anchor="middle" font-size="17" font-weight="400">ЛОКАЛЬНАЯ ИГРА</text>
+<text x="590" y="312" text-anchor="middle" font-size="17" font-weight="400">СЕТЕВЫЕ ВОЗМОЖНОСТИ</text>
+<text x="590" y="657" text-anchor="middle" font-size="17" font-weight="400">РЕДАКЦИЯ</text>
+<polyline points="97,179 130,179" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,153 130,236" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,153 175,153" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,236 175,236" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1083,300 1050,300" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1050,300 1050,372" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1050,372 1005,372" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="97,450 130,450" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,372 130,547" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,372 175,372" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,459 175,459" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,547 175,547" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1083,498 1050,498" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1050,459 1050,547" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1050,459 1005,459" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1050,547 1005,547" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="97,704 130,704" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,704 130,709" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="130,709 175,709" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1083,704 1050,704" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1050,704 1050,709" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1050,709 1005,709" fill="none" stroke="#435768" stroke-width="2"/>
+<ellipse cx="304" cy="153" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="304" y="149" text-anchor="middle" font-size="19" font-weight="700">Начать контракт</text>
+<text x="304" y="170" text-anchor="middle" font-size="16" font-weight="400">Сложность и зерно</text>
+<ellipse cx="590" cy="153" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="590" y="149" text-anchor="middle" font-size="19" font-weight="700">Управлять регионом</text>
+<text x="590" y="170" text-anchor="middle" font-size="16" font-weight="400">Стройка, рейсы, поставки</text>
+<ellipse cx="876" cy="153" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="876" y="149" text-anchor="middle" font-size="19" font-weight="700">Завершить контракт</text>
+<text x="876" y="170" text-anchor="middle" font-size="16" font-weight="400">Итог по условиям</text>
+<ellipse cx="304" cy="236" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="304" y="243" text-anchor="middle" font-size="19" font-weight="700">Сохранить партию</text>
+<ellipse cx="590" cy="236" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="590" y="243" text-anchor="middle" font-size="19" font-weight="700">Загрузить партию</text>
+<ellipse cx="876" cy="236" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="876" y="232" text-anchor="middle" font-size="19" font-weight="700">Открыть справку</text>
+<text x="876" y="253" text-anchor="middle" font-size="16" font-weight="400">Встроенное издание</text>
+<ellipse cx="304" cy="372" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="304" y="379" text-anchor="middle" font-size="19" font-weight="700">Войти в аккаунт</text>
+<ellipse cx="590" cy="372" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="590" y="368" text-anchor="middle" font-size="19" font-weight="700">Управлять профилем</text>
+<text x="590" y="389" text-anchor="middle" font-size="16" font-weight="400">Видимость и друзья</text>
+<ellipse cx="876" cy="372" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="876" y="368" text-anchor="middle" font-size="19" font-weight="700">Читать портал</text>
+<text x="876" y="389" text-anchor="middle" font-size="16" font-weight="400">Новости и энциклопедия</text>
+<ellipse cx="304" cy="459" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="304" y="466" text-anchor="middle" font-size="19" font-weight="700">Перенести облачный слот</text>
+<ellipse cx="590" cy="459" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="590" y="455" text-anchor="middle" font-size="19" font-weight="700">Выбрать версию</text>
+<text x="590" y="476" text-anchor="middle" font-size="16" font-weight="400">При конфликте ревизий</text>
+<ellipse cx="876" cy="459" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="876" y="466" text-anchor="middle" font-size="19" font-weight="700">Участвовать в форуме</text>
+<ellipse cx="304" cy="547" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="304" y="554" text-anchor="middle" font-size="19" font-weight="700">Начать зачётный контракт</text>
+<ellipse cx="590" cy="547" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="590" y="543" text-anchor="middle" font-size="19" font-weight="700">Отправить повтор</text>
+<text x="590" y="564" text-anchor="middle" font-size="16" font-weight="400">После завершения</text>
+<ellipse cx="876" cy="547" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="876" y="554" text-anchor="middle" font-size="19" font-weight="700">Просмотреть рейтинг</text>
+<ellipse cx="304" cy="709" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="304" y="716" text-anchor="middle" font-size="19" font-weight="700">Подготовить материал</text>
+<ellipse cx="590" cy="709" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="590" y="716" text-anchor="middle" font-size="19" font-weight="700">Опубликовать редакцию</text>
+<ellipse cx="876" cy="709" rx="129" ry="33" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="876" y="716" text-anchor="middle" font-size="19" font-weight="700">Модерировать участие</text>
+<polyline points="433,153 461,153" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<polyline points="719,153 747,153" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<polyline points="433,372 461,372" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<polyline points="433,547 461,547" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<polyline points="433,709 461,709" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<polyline points="130,236 130,282 590,282 590,269" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="590,282 876,282 876,269" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="590,426 590,417 304,417 304,426" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<text x="446" y="410" text-anchor="middle" font-size="14" font-weight="400">«extend»</text>
+<circle cx="77" cy="157" r="11" fill="white" stroke="#435768" stroke-width="2.5"/>
+<polyline points="77,168 77,195 61,213" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="77,195 93,213" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="57,179 97,179" fill="none" stroke="#435768" stroke-width="2"/>
+<text x="77" y="237" text-anchor="middle" font-size="19" font-weight="700">Игрок</text>
+<circle cx="1103" cy="278" r="11" fill="white" stroke="#435768" stroke-width="2.5"/>
+<polyline points="1103,289 1103,316 1087,334" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1103,316 1119,334" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1083,300 1123,300" fill="none" stroke="#435768" stroke-width="2"/>
+<text x="1103" y="358" text-anchor="middle" font-size="19" font-weight="700">Гость сайта</text>
+<circle cx="77" cy="428" r="11" fill="white" stroke="#435768" stroke-width="2.5"/>
+<polyline points="77,439 77,466 61,484" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="77,466 93,484" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="57,450 97,450" fill="none" stroke="#435768" stroke-width="2"/>
+<text x="77" y="508" text-anchor="middle" font-size="19" font-weight="700">Участник</text>
+<circle cx="1103" cy="476" r="11" fill="white" stroke="#435768" stroke-width="2.5"/>
+<polyline points="1103,487 1103,514 1087,532" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1103,514 1119,532" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1083,498 1123,498" fill="none" stroke="#435768" stroke-width="2"/>
+<text x="1103" y="556" text-anchor="middle" font-size="19" font-weight="700">Игрок онлайн</text>
+<circle cx="77" cy="682" r="11" fill="white" stroke="#435768" stroke-width="2.5"/>
+<polyline points="77,693 77,720 61,738" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="77,720 93,738" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="57,704 97,704" fill="none" stroke="#435768" stroke-width="2"/>
+<text x="77" y="762" text-anchor="middle" font-size="19" font-weight="700">Редактор</text>
+<circle cx="1103" cy="682" r="11" fill="white" stroke="#435768" stroke-width="2.5"/>
+<polyline points="1103,693 1103,720 1087,738" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1103,720 1119,738" fill="none" stroke="#435768" stroke-width="2"/>
+<polyline points="1083,704 1123,704" fill="none" stroke="#435768" stroke-width="2"/>
+<text x="1103" y="762" text-anchor="middle" font-size="19" font-weight="700">Модератор</text>
+<text x="590" y="797" text-anchor="middle" font-size="17" font-weight="400">Сплошная линия — участие актора · пунктир — связь сценариев</text>
+</g></svg>

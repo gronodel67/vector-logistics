@@ -1,0 +1,10 @@
+{
+  "tested": 1007,
+  "negativeClosedVolumes": [],
+  "scope": "signed volumes of authored local primitives; double-sided foliage has zero volume",
+  "originalSceneObjects": [
+    "Cube",
+    "Light",
+    "Camera"
+  ]
+}

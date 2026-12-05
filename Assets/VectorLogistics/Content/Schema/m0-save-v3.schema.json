@@ -1,0 +1,2061 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$ref": "#/$defs/SnapshotDto",
+  "$defs": {
+    "SnapshotDto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "SchemaVersion",
+        "Config",
+        "State",
+        "LogicalHash",
+        "Host"
+      ],
+      "properties": {
+        "SchemaVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Config": {
+          "$ref": "#/$defs/GameConfig"
+        },
+        "State": {
+          "$ref": "#/$defs/GameState"
+        },
+        "LogicalHash": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "Host": {
+          "$ref": "#/$defs/HostMetadata"
+        }
+      }
+    },
+    "GameConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "SchemaVersion",
+        "RulesVersion",
+        "GeneratorVersion",
+        "PresetId",
+        "WorldSize",
+        "TickMilliseconds",
+        "CellMillimeters",
+        "DayTicks",
+        "Advance",
+        "StarterCharge",
+        "TargetProfit",
+        "TargetSteel",
+        "DeadlineTicks",
+        "InsolvencyTicks",
+        "Wage",
+        "AgencyFee",
+        "HireShipping",
+        "AgencyDelay",
+        "ImportPrices",
+        "GoodsShippingBase",
+        "GoodsShippingUnit",
+        "GoodsDelay",
+        "TruckPrice",
+        "TruckShipping",
+        "TruckDelay",
+        "SteelSalePrice",
+        "WorkerLimit",
+        "TruckLimit",
+        "TruckCapacity",
+        "WorkerSpeed",
+        "TruckSpeed",
+        "MachineSpeed",
+        "BusSpeed",
+        "ServiceTicksPerUnit",
+        "MineWork",
+        "SteelWork",
+        "DepositQuantity",
+        "Buildings"
+      ],
+      "properties": {
+        "SchemaVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "RulesVersion": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "GeneratorVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "PresetId": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "WorldSize": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TickMilliseconds": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "CellMillimeters": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "DayTicks": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Advance": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "StarterCharge": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TargetProfit": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TargetSteel": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DeadlineTicks": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "InsolvencyTicks": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Wage": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "AgencyFee": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "HireShipping": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "AgencyDelay": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ImportPrices": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": -9223372036854775808.0,
+            "maximum": 9223372036854775807.0
+          }
+        },
+        "GoodsShippingBase": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "GoodsShippingUnit": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "GoodsDelay": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TruckPrice": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TruckShipping": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TruckDelay": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "SteelSalePrice": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "WorkerLimit": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TruckLimit": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TruckCapacity": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "WorkerSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "TruckSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "MachineSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "BusSpeed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "ServiceTicksPerUnit": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "MineWork": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "SteelWork": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DepositQuantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Buildings": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "$ref": "#/$defs/BuildingDefinition"
+          }
+        }
+      }
+    },
+    "BuildingDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Kind",
+        "Width",
+        "Height",
+        "Boards",
+        "Steel",
+        "Fee",
+        "Work",
+        "Beds",
+        "Maintenance"
+      ],
+      "properties": {
+        "Kind": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "Width": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Height": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Boards": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Steel": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Fee": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Work": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Beds": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Maintenance": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    },
+    "GameState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "SchemaVersion",
+        "RulesVersion",
+        "GeneratorVersion",
+        "PresetId",
+        "ConfigHash",
+        "Seed",
+        "Tick",
+        "NextId",
+        "WorldRngState",
+        "EventRngState",
+        "ExpeditionState",
+        "ExpeditionProgress",
+        "StarterReservedIds",
+        "Cells",
+        "DepositId",
+        "DepositRemaining",
+        "DepositAnchor",
+        "Buildings",
+        "Workers",
+        "Vehicles",
+        "Inventories",
+        "Lots",
+        "Reservations",
+        "Roads",
+        "GraphVersion",
+        "Route",
+        "Orders",
+        "Ledger",
+        "Obligations",
+        "Resources",
+        "Production",
+        "Handovers",
+        "Pending",
+        "Receipts",
+        "Advance",
+        "Cash",
+        "NegativeTicks",
+        "LastAccrualDay",
+        "Delivered",
+        "Outcome",
+        "TerminalTick",
+        "TerminalVictoryPredicate",
+        "TerminalDebtPredicate",
+        "TerminalDeadlinePredicate"
+      ],
+      "properties": {
+        "SchemaVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "RulesVersion": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "GeneratorVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "PresetId": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "ConfigHash": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "Seed": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 4294967295.0
+        },
+        "Tick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "NextId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "WorldRngState": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 4294967295.0
+        },
+        "EventRngState": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 4294967295.0
+        },
+        "ExpeditionState": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "ExpeditionProgress": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "StarterReservedIds": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "type": "integer",
+            "minimum": -9223372036854775808.0,
+            "maximum": 9223372036854775807.0
+          }
+        },
+        "Cells": {
+          "type": "array",
+          "maxItems": 16384,
+          "items": {
+            "$ref": "#/$defs/Cell"
+          }
+        },
+        "DepositId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DepositRemaining": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DepositAnchor": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "Buildings": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "$ref": "#/$defs/Building"
+          }
+        },
+        "Workers": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "$ref": "#/$defs/Worker"
+          }
+        },
+        "Vehicles": {
+          "type": "array",
+          "maxItems": 7,
+          "items": {
+            "$ref": "#/$defs/Vehicle"
+          }
+        },
+        "Inventories": {
+          "type": "array",
+          "maxItems": 512,
+          "items": {
+            "$ref": "#/$defs/Inventory"
+          }
+        },
+        "Lots": {
+          "type": "array",
+          "maxItems": 16384,
+          "items": {
+            "$ref": "#/$defs/Lot"
+          }
+        },
+        "Reservations": {
+          "type": "array",
+          "maxItems": 4096,
+          "items": {
+            "$ref": "#/$defs/Reservation"
+          }
+        },
+        "Roads": {
+          "type": "array",
+          "maxItems": 4096,
+          "items": {
+            "$ref": "#/$defs/RoadEdge"
+          }
+        },
+        "GraphVersion": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Route": {
+          "$ref": "#/$defs/Route"
+        },
+        "Orders": {
+          "type": "array",
+          "maxItems": 128,
+          "items": {
+            "$ref": "#/$defs/ExternalOrder"
+          }
+        },
+        "Ledger": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "$ref": "#/$defs/LedgerEntry"
+          }
+        },
+        "Obligations": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "$ref": "#/$defs/Obligation"
+          }
+        },
+        "Resources": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/ResourceAccount"
+          }
+        },
+        "Production": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "$ref": "#/$defs/ProductionReceipt"
+          }
+        },
+        "Handovers": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "$ref": "#/$defs/HandoverReceipt"
+          }
+        },
+        "Pending": {
+          "type": "array",
+          "maxItems": 4096,
+          "items": {
+            "$ref": "#/$defs/GameCommand"
+          }
+        },
+        "Receipts": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "$ref": "#/$defs/CommandReceipt"
+          }
+        },
+        "Advance": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Cash": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "NegativeTicks": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "LastAccrualDay": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Delivered": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Outcome": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "TerminalTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TerminalVictoryPredicate": {
+          "type": "boolean"
+        },
+        "TerminalDebtPredicate": {
+          "type": "boolean"
+        },
+        "TerminalDeadlinePredicate": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Cell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "HeightDm",
+        "Surface"
+      ],
+      "properties": {
+        "HeightDm": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Surface": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "CellPos": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "X",
+        "Y"
+      ],
+      "properties": {
+        "X": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Y": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        }
+      }
+    },
+    "Building": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "Kind",
+        "Origin",
+        "Access",
+        "RoadEnd",
+        "Rotation",
+        "Stage",
+        "InventoryId",
+        "Work",
+        "StageWork",
+        "JobId",
+        "JobWork",
+        "ReadyTick",
+        "Committed"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Kind": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "Origin": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "Access": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "RoadEnd": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "Rotation": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Stage": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "InventoryId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Work": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "StageWork": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "JobId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "JobWork": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ReadyTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Committed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Worker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "InventoryId",
+        "HousingId",
+        "Employed",
+        "Mood",
+        "Task",
+        "TargetId",
+        "ReservationId",
+        "ReturnInventoryId",
+        "Motion",
+        "Profession",
+        "Wage",
+        "EmployedSinceTick",
+        "BedSlot"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "InventoryId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "HousingId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Employed": {
+          "type": "boolean"
+        },
+        "Mood": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Task": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "TargetId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ReservationId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ReturnInventoryId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Motion": {
+          "$ref": "#/$defs/Motion"
+        },
+        "Profession": {
+          "type": "integer",
+          "enum": [
+            0
+          ]
+        },
+        "Wage": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "EmployedSinceTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "BedSlot": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        }
+      }
+    },
+    "Motion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Cell",
+        "Path",
+        "Progress"
+      ],
+      "properties": {
+        "Cell": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "Path": {
+          "type": "array",
+          "maxItems": 16384,
+          "items": {
+            "$ref": "#/$defs/CellPos"
+          }
+        },
+        "Progress": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    },
+    "Vehicle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "Kind",
+        "Status",
+        "Motion",
+        "InventoryId",
+        "TargetId",
+        "OrderId",
+        "EdgeId",
+        "GraphVersion",
+        "FirstWaitingTick",
+        "ParkedAt",
+        "Assigned",
+        "RouteRevision",
+        "StopIndex",
+        "OperationIndex",
+        "EffectiveTarget",
+        "Transferred",
+        "WaitTicks",
+        "ServiceTicks",
+        "ReservationId",
+        "BaySlot"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Kind": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        },
+        "Status": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "Motion": {
+          "$ref": "#/$defs/Motion"
+        },
+        "InventoryId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "TargetId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "OrderId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "EdgeId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "GraphVersion": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "FirstWaitingTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ParkedAt": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Assigned": {
+          "type": "boolean"
+        },
+        "RouteRevision": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "StopIndex": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "OperationIndex": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "EffectiveTarget": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Transferred": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "WaitTicks": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "ServiceTicks": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "ReservationId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "BaySlot": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        }
+      }
+    },
+    "Inventory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "OwnerId",
+        "Capacity",
+        "Location",
+        "ResourceCaps"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "OwnerId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Capacity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Location": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "ResourceCaps": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": -9223372036854775808.0,
+            "maximum": 9223372036854775807.0
+          }
+        }
+      }
+    },
+    "Lot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "InventoryId",
+        "Resource",
+        "Quantity",
+        "Origin",
+        "SourceEventId",
+        "ProductionId",
+        "ParentId"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "InventoryId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Resource": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Origin": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "SourceEventId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ProductionId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ParentId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    },
+    "Reservation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "OwnerId",
+        "LotId",
+        "DestinationInventoryId",
+        "Quantity",
+        "Resource"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "OwnerId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "LotId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DestinationInventoryId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Resource": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "RoadEdge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "A",
+        "B",
+        "Closing",
+        "Mode"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "A": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "B": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "Closing": {
+          "type": "boolean"
+        },
+        "Mode": {
+          "type": "integer",
+          "enum": [
+            0
+          ]
+        }
+      }
+    },
+    "Route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "Name",
+        "Revision",
+        "Enabled",
+        "Stops"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Name": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "Revision": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Enabled": {
+          "type": "boolean"
+        },
+        "Stops": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "$ref": "#/$defs/RouteStop"
+          }
+        }
+      }
+    },
+    "RouteStop": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "BuildingId",
+        "Operations"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "BuildingId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Operations": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/RouteOperation"
+          }
+        }
+      }
+    },
+    "RouteOperation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Kind",
+        "Resource",
+        "Quantity",
+        "OwnOnly",
+        "Wait",
+        "Timeout"
+      ],
+      "properties": {
+        "Kind": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "Resource": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "OwnOnly": {
+          "type": "boolean"
+        },
+        "Wait": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "Timeout": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        }
+      }
+    },
+    "ExternalOrder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "CommandSequence",
+        "Kind",
+        "Status",
+        "Quantity",
+        "DueTick",
+        "ReservedHousingId",
+        "Goods",
+        "EntityIds",
+        "ReservedBedSlots"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "CommandSequence": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Kind": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        },
+        "Status": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DueTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ReservedHousingId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Goods": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/GoodsLine"
+          }
+        },
+        "EntityIds": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "type": "integer",
+            "minimum": -9223372036854775808.0,
+            "maximum": 9223372036854775807.0
+          }
+        },
+        "ReservedBedSlots": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "type": "integer",
+            "minimum": -2147483648.0,
+            "maximum": 2147483647.0
+          }
+        }
+      }
+    },
+    "GoodsLine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Resource",
+        "Quantity"
+      ],
+      "properties": {
+        "Resource": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    },
+    "LedgerEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "Tick",
+        "Delta",
+        "SourceId",
+        "Before",
+        "After",
+        "Kind"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Tick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Delta": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "SourceId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Before": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "After": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Kind": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        }
+      }
+    },
+    "Obligation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "DueTick",
+        "EntityId",
+        "Amount",
+        "Paid",
+        "Unpaid",
+        "Kind"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "DueTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "EntityId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Amount": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Paid": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Unpaid": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Kind": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        }
+      }
+    },
+    "ResourceAccount": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Initial",
+        "Imports",
+        "Produced",
+        "RecipeConsumed",
+        "ConstructionConsumed",
+        "Exported",
+        "Lost"
+      ],
+      "properties": {
+        "Initial": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Imports": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Produced": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "RecipeConsumed": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ConstructionConsumed": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Exported": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Lost": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    },
+    "ProductionReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "BuildingId",
+        "OreLotId",
+        "CoalLotId",
+        "OreQuantity",
+        "CoalQuantity",
+        "SteelQuantity",
+        "Completed",
+        "WipInventoryId",
+        "Inputs"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "BuildingId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "OreLotId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "CoalLotId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "OreQuantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "CoalQuantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "SteelQuantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Completed": {
+          "type": "boolean"
+        },
+        "WipInventoryId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Inputs": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/InputPortion"
+          }
+        }
+      }
+    },
+    "InputPortion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "LotId",
+        "Quantity",
+        "Resource",
+        "Origin"
+      ],
+      "properties": {
+        "LotId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Resource": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "Origin": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "HandoverReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Id",
+        "LotId",
+        "ProductionId",
+        "Quantity",
+        "Tick",
+        "IncomeEventId"
+      ],
+      "properties": {
+        "Id": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "LotId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ProductionId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Tick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "IncomeEventId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    },
+    "GameCommand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ProtocolVersion",
+        "SenderId",
+        "Sequence",
+        "TargetTick",
+        "Kind",
+        "Building",
+        "Origin",
+        "Access",
+        "Rotation",
+        "EntityId",
+        "Quantity",
+        "ExpectedRevision",
+        "Enabled",
+        "Cells",
+        "Goods",
+        "HousingIds",
+        "Route"
+      ],
+      "properties": {
+        "ProtocolVersion": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "SenderId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Sequence": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 18446744073709551615.0
+        },
+        "TargetTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Kind": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "Building": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "Origin": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "Access": {
+          "$ref": "#/$defs/CellPos"
+        },
+        "Rotation": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "EntityId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Quantity": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "ExpectedRevision": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Enabled": {
+          "type": "boolean"
+        },
+        "Cells": {
+          "type": "array",
+          "maxItems": 16384,
+          "items": {
+            "$ref": "#/$defs/CellPos"
+          }
+        },
+        "Goods": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/GoodsLine"
+          }
+        },
+        "HousingIds": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "type": "integer",
+            "minimum": -9223372036854775808.0,
+            "maximum": 9223372036854775807.0
+          }
+        },
+        "Route": {
+          "$ref": "#/$defs/Route"
+        }
+      }
+    },
+    "CommandReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "SenderId",
+        "Sequence",
+        "PayloadHash",
+        "TargetTick",
+        "Status",
+        "Reason",
+        "CreatedIds",
+        "RequiredCash",
+        "AvailableCash"
+      ],
+      "properties": {
+        "SenderId": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Sequence": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 18446744073709551615.0
+        },
+        "PayloadHash": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "TargetTick": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "Status": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        },
+        "Reason": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ]
+        },
+        "CreatedIds": {
+          "type": "array",
+          "maxItems": 65536,
+          "items": {
+            "type": "integer",
+            "minimum": -9223372036854775808.0,
+            "maximum": 9223372036854775807.0
+          }
+        },
+        "RequiredCash": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "AvailableCash": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        }
+      }
+    },
+    "HostMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Speed",
+        "ActiveMilliseconds",
+        "PausedMilliseconds",
+        "CameraXMillimeters",
+        "CameraZMillimeters",
+        "CameraYawDegrees",
+        "CameraDistanceMillimeters",
+        "Label",
+        "BuildId",
+        "SavedAtUtc"
+      ],
+      "properties": {
+        "Speed": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "ActiveMilliseconds": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "PausedMilliseconds": {
+          "type": "integer",
+          "minimum": -9223372036854775808.0,
+          "maximum": 9223372036854775807.0
+        },
+        "CameraXMillimeters": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "CameraZMillimeters": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "CameraYawDegrees": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "CameraDistanceMillimeters": {
+          "type": "integer",
+          "minimum": -2147483648.0,
+          "maximum": 2147483647.0
+        },
+        "Label": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "BuildId": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "SavedAtUtc": {
+          "type": "string",
+          "maxLength": 256
+        }
+      }
+    }
+  }
+}

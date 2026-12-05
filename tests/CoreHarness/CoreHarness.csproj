@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems><Nullable>disable</Nullable><CheckForOverflowUnderflow>true</CheckForOverflowUnderflow></PropertyGroup>
+  <ItemGroup><Compile Include="../../Assets/VectorLogistics/Core/**/*.cs"/><Compile Include="../../Assets/VectorLogistics/Infrastructure/**/*.cs"/><Compile Include="../../Assets/VectorLogistics/Tests/EditMode/**/*.cs"/><Compile Include="Program.cs"/>
+    <Reference Include="Newtonsoft.Json"><HintPath>../../Library/PackageCache/com.unity.nuget.newtonsoft-json@3.2.2/Runtime/Newtonsoft.Json.dll</HintPath></Reference>
+    <PackageReference Include="NUnit" Version="3.14.0"/>
+  </ItemGroup>
+</Project>
+
+

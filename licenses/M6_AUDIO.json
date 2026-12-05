@@ -1,0 +1,28 @@
+{
+  "author": "Vector Logistics project",
+  "source": "scripts/generate-m6-audio.py",
+  "created": "2026-11-26",
+  "rights": "Original project work",
+  "assets": [
+    {
+      "path": "Assets/VectorLogistics/Resources/M6Audio/Menu.ogg",
+      "sha256": "890c51013bd0285514618333bf0b9c3f32988818c5ee26af0e35b3298776df49"
+    },
+    {
+      "path": "Assets/VectorLogistics/Resources/M6Audio/Tension.ogg",
+      "sha256": "65aa1e49a6c037d8e51cdc46d85786e0339ce1c36164c253b01c8cdd549ee9db"
+    },
+    {
+      "path": "Assets/VectorLogistics/Resources/M6Audio/Result.ogg",
+      "sha256": "9e5e395994c82291ba03ad16bf342623b977ccf2c00eaa79fc3ddb950635cc79"
+    },
+    {
+      "path": "Assets/VectorLogistics/Resources/M6Audio/Transport.ogg",
+      "sha256": "632c04a3f7c3f1a22896349a25de5e9ef1b8008a3209c2d8a1bb30b5c58a6869"
+    },
+    {
+      "path": "Assets/VectorLogistics/Resources/M6Audio/Warning.ogg",
+      "sha256": "550a03d42657e87ca54a930ad62202021ea9a60ccee63bff5806bc744c4f0f01"
+    }
+  ]
+}

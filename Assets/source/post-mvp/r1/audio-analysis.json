@@ -1,0 +1,2144 @@
+[
+  {
+    "assetId": "ui_select_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.24",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 4672
+  },
+  {
+    "assetId": "ui_select_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.79",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 4800
+  },
+  {
+    "assetId": "ui_select_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-8.99",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 4672
+  },
+  {
+    "assetId": "ui_select_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.82",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 4800
+  },
+  {
+    "assetId": "ui_select_03",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.32",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 4672
+  },
+  {
+    "assetId": "ui_select_03",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-8.91",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 4800
+  },
+  {
+    "assetId": "ui_confirm_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.63",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 11872
+  },
+  {
+    "assetId": "ui_confirm_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.52",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 12000
+  },
+  {
+    "assetId": "ui_confirm_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.12",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 11872
+  },
+  {
+    "assetId": "ui_confirm_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.47",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 12000
+  },
+  {
+    "assetId": "ui_denied_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-8.90",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 16672
+  },
+  {
+    "assetId": "ui_denied_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.40",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 16800
+  },
+  {
+    "assetId": "ui_denied_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.91",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 16672
+  },
+  {
+    "assetId": "ui_denied_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.54",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 16800
+  },
+  {
+    "assetId": "ui_open_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.40",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 9472
+  },
+  {
+    "assetId": "ui_open_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.56",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 9600
+  },
+  {
+    "assetId": "ui_open_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-9.18",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 9472
+  },
+  {
+    "assetId": "ui_open_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-inf",
+      "input_tp": "-8.91",
+      "input_lra": "0.00",
+      "input_thresh": "-70.00",
+      "output_i": "-inf",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-70.00",
+      "normalization_type": "linear",
+      "target_offset": "inf"
+    },
+    "decodedFrames": 9600
+  },
+  {
+    "assetId": "ui_warning_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.83",
+      "input_tp": "-8.93",
+      "input_lra": "0.00",
+      "input_thresh": "-30.83",
+      "output_i": "-23.99",
+      "output_tp": "-12.11",
+      "output_lra": "0.00",
+      "output_thresh": "-33.99",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 28672
+  },
+  {
+    "assetId": "ui_warning_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-22.02",
+      "input_tp": "-9.44",
+      "input_lra": "0.00",
+      "input_thresh": "-32.02",
+      "output_i": "-24.02",
+      "output_tp": "-11.42",
+      "output_lra": "0.00",
+      "output_thresh": "-34.02",
+      "normalization_type": "linear",
+      "target_offset": "0.02"
+    },
+    "decodedFrames": 28800
+  },
+  {
+    "assetId": "ui_warning_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-19.68",
+      "input_tp": "-9.06",
+      "input_lra": "0.00",
+      "input_thresh": "-29.68",
+      "output_i": "-23.98",
+      "output_tp": "-13.38",
+      "output_lra": "0.00",
+      "output_thresh": "-33.98",
+      "normalization_type": "linear",
+      "target_offset": "-0.02"
+    },
+    "decodedFrames": 28672
+  },
+  {
+    "assetId": "ui_warning_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.30",
+      "input_tp": "-9.45",
+      "input_lra": "0.00",
+      "input_thresh": "-30.30",
+      "output_i": "-24.00",
+      "output_tp": "-13.15",
+      "output_lra": "0.00",
+      "output_thresh": "-34.00",
+      "normalization_type": "linear",
+      "target_offset": "-0.00"
+    },
+    "decodedFrames": 28800
+  },
+  {
+    "assetId": "ui_critical_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.33",
+      "input_tp": "-8.73",
+      "input_lra": "0.00",
+      "input_thresh": "-31.22",
+      "output_i": "-24.02",
+      "output_tp": "-12.40",
+      "output_lra": "0.00",
+      "output_thresh": "-34.92",
+      "normalization_type": "linear",
+      "target_offset": "0.02"
+    },
+    "decodedFrames": 43072
+  },
+  {
+    "assetId": "ui_critical_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-21.58",
+      "input_tp": "-9.33",
+      "input_lra": "0.00",
+      "input_thresh": "-32.35",
+      "output_i": "-24.02",
+      "output_tp": "-11.75",
+      "output_lra": "0.00",
+      "output_thresh": "-34.79",
+      "normalization_type": "linear",
+      "target_offset": "0.02"
+    },
+    "decodedFrames": 43200
+  },
+  {
+    "assetId": "build_complete_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-28.07",
+      "input_tp": "-9.07",
+      "input_lra": "0.00",
+      "input_thresh": "-40.21",
+      "output_i": "-24.03",
+      "output_tp": "-5.00",
+      "output_lra": "0.00",
+      "output_thresh": "-36.17",
+      "normalization_type": "linear",
+      "target_offset": "0.03"
+    },
+    "decodedFrames": 43072
+  },
+  {
+    "assetId": "build_complete_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-28.25",
+      "input_tp": "-9.14",
+      "input_lra": "0.00",
+      "input_thresh": "-41.18",
+      "output_i": "-24.05",
+      "output_tp": "-4.89",
+      "output_lra": "0.00",
+      "output_thresh": "-36.98",
+      "normalization_type": "linear",
+      "target_offset": "0.05"
+    },
+    "decodedFrames": 43200
+  },
+  {
+    "assetId": "build_complete_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-31.68",
+      "input_tp": "-9.09",
+      "input_lra": "0.00",
+      "input_thresh": "-42.62",
+      "output_i": "-24.58",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-35.52",
+      "normalization_type": "linear",
+      "target_offset": "0.58"
+    },
+    "decodedFrames": 43072
+  },
+  {
+    "assetId": "build_complete_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-31.63",
+      "input_tp": "-8.93",
+      "input_lra": "0.00",
+      "input_thresh": "-43.35",
+      "output_i": "-24.73",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-36.45",
+      "normalization_type": "linear",
+      "target_offset": "0.73"
+    },
+    "decodedFrames": 43200
+  },
+  {
+    "assetId": "build_complete_03",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-32.50",
+      "input_tp": "-9.71",
+      "input_lra": "0.00",
+      "input_thresh": "-42.50",
+      "output_i": "-24.80",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-34.80",
+      "normalization_type": "linear",
+      "target_offset": "0.80"
+    },
+    "decodedFrames": 43072
+  },
+  {
+    "assetId": "build_complete_03",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-32.93",
+      "input_tp": "-9.29",
+      "input_lra": "0.00",
+      "input_thresh": "-42.93",
+      "output_i": "-25.63",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-35.63",
+      "normalization_type": "linear",
+      "target_offset": "1.63"
+    },
+    "decodedFrames": 43200
+  },
+  {
+    "assetId": "production_start_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-16.60",
+      "input_tp": "-8.13",
+      "input_lra": "0.00",
+      "input_thresh": "-26.60",
+      "output_i": "-23.99",
+      "output_tp": "-15.53",
+      "output_lra": "0.00",
+      "output_thresh": "-33.99",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 57600
+  },
+  {
+    "assetId": "production_start_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-16.53",
+      "input_tp": "-8.22",
+      "input_lra": "0.00",
+      "input_thresh": "-26.53",
+      "output_i": "-23.97",
+      "output_tp": "-15.70",
+      "output_lra": "0.00",
+      "output_thresh": "-33.97",
+      "normalization_type": "linear",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 57600
+  },
+  {
+    "assetId": "production_start_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-21.34",
+      "input_tp": "-8.20",
+      "input_lra": "0.00",
+      "input_thresh": "-31.34",
+      "output_i": "-24.00",
+      "output_tp": "-10.86",
+      "output_lra": "0.00",
+      "output_thresh": "-34.00",
+      "normalization_type": "linear",
+      "target_offset": "0.00"
+    },
+    "decodedFrames": 57600
+  },
+  {
+    "assetId": "production_start_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-21.34",
+      "input_tp": "-8.86",
+      "input_lra": "0.00",
+      "input_thresh": "-31.34",
+      "output_i": "-23.98",
+      "output_tp": "-11.53",
+      "output_lra": "0.00",
+      "output_thresh": "-33.98",
+      "normalization_type": "linear",
+      "target_offset": "-0.02"
+    },
+    "decodedFrames": 57600
+  },
+  {
+    "assetId": "mine_iron_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.27",
+      "input_tp": "-3.73",
+      "input_lra": "0.50",
+      "input_thresh": "-34.27",
+      "output_i": "-23.97",
+      "output_tp": "-3.30",
+      "output_lra": "0.40",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "mine_iron_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.43",
+      "input_tp": "-3.71",
+      "input_lra": "0.40",
+      "input_thresh": "-34.43",
+      "output_i": "-23.98",
+      "output_tp": "-3.15",
+      "output_lra": "0.40",
+      "output_thresh": "-33.98",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.02"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "mine_iron_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.44",
+      "input_tp": "-3.71",
+      "input_lra": "0.80",
+      "input_thresh": "-34.51",
+      "output_i": "-24.13",
+      "output_tp": "-3.27",
+      "output_lra": "0.70",
+      "output_thresh": "-34.18",
+      "normalization_type": "dynamic",
+      "target_offset": "0.13"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "mine_iron_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.45",
+      "input_tp": "-3.44",
+      "input_lra": "0.70",
+      "input_thresh": "-34.57",
+      "output_i": "-24.11",
+      "output_tp": "-2.95",
+      "output_lra": "0.60",
+      "output_thresh": "-34.17",
+      "normalization_type": "dynamic",
+      "target_offset": "0.11"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "mine_coal_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.30",
+      "input_tp": "-8.16",
+      "input_lra": "0.50",
+      "input_thresh": "-34.30",
+      "output_i": "-23.90",
+      "output_tp": "-7.63",
+      "output_lra": "0.40",
+      "output_thresh": "-33.90",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.10"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "mine_coal_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.42",
+      "input_tp": "-8.27",
+      "input_lra": "0.50",
+      "input_thresh": "-34.42",
+      "output_i": "-23.90",
+      "output_tp": "-7.62",
+      "output_lra": "0.40",
+      "output_thresh": "-33.90",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.10"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "mine_coal_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.32",
+      "input_tp": "-6.06",
+      "input_lra": "1.30",
+      "input_thresh": "-34.32",
+      "output_i": "-24.21",
+      "output_tp": "-6.13",
+      "output_lra": "0.90",
+      "output_thresh": "-34.21",
+      "normalization_type": "dynamic",
+      "target_offset": "0.21"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "mine_coal_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.41",
+      "input_tp": "-6.19",
+      "input_lra": "1.40",
+      "input_thresh": "-34.41",
+      "output_i": "-24.20",
+      "output_tp": "-6.16",
+      "output_lra": "0.90",
+      "output_thresh": "-34.20",
+      "normalization_type": "dynamic",
+      "target_offset": "0.20"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "logging_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.26",
+      "input_tp": "-6.96",
+      "input_lra": "0.30",
+      "input_thresh": "-34.26",
+      "output_i": "-23.92",
+      "output_tp": "-6.48",
+      "output_lra": "0.40",
+      "output_thresh": "-33.92",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.08"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "logging_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.38",
+      "input_tp": "-7.51",
+      "input_lra": "0.40",
+      "input_thresh": "-34.38",
+      "output_i": "-23.92",
+      "output_tp": "-6.91",
+      "output_lra": "0.40",
+      "output_thresh": "-33.92",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.08"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "logging_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.17",
+      "input_tp": "-8.22",
+      "input_lra": "2.60",
+      "input_thresh": "-34.17",
+      "output_i": "-23.43",
+      "output_tp": "-7.92",
+      "output_lra": "1.40",
+      "output_thresh": "-33.43",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.57"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "logging_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.42",
+      "input_tp": "-8.81",
+      "input_lra": "2.70",
+      "input_thresh": "-34.42",
+      "output_i": "-23.40",
+      "output_tp": "-8.23",
+      "output_lra": "1.40",
+      "output_thresh": "-33.40",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.60"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "power_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.15",
+      "input_tp": "-11.80",
+      "input_lra": "0.50",
+      "input_thresh": "-34.15",
+      "output_i": "-24.10",
+      "output_tp": "-11.83",
+      "output_lra": "0.20",
+      "output_thresh": "-34.10",
+      "normalization_type": "dynamic",
+      "target_offset": "0.10"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "power_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.43",
+      "input_tp": "-12.00",
+      "input_lra": "0.50",
+      "input_thresh": "-34.43",
+      "output_i": "-24.11",
+      "output_tp": "-11.78",
+      "output_lra": "0.20",
+      "output_thresh": "-34.11",
+      "normalization_type": "dynamic",
+      "target_offset": "0.11"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "power_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.22",
+      "input_tp": "-10.33",
+      "input_lra": "0.30",
+      "input_thresh": "-34.22",
+      "output_i": "-23.97",
+      "output_tp": "-10.07",
+      "output_lra": "0.20",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "power_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.43",
+      "input_tp": "-10.82",
+      "input_lra": "0.30",
+      "input_thresh": "-34.43",
+      "output_i": "-23.97",
+      "output_tp": "-10.36",
+      "output_lra": "0.20",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "coke_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-23.99",
+      "input_tp": "-13.74",
+      "input_lra": "0.40",
+      "input_thresh": "-33.99",
+      "output_i": "-23.93",
+      "output_tp": "-13.60",
+      "output_lra": "0.30",
+      "output_thresh": "-33.93",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.07"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "coke_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.44",
+      "input_tp": "-14.54",
+      "input_lra": "0.30",
+      "input_thresh": "-34.44",
+      "output_i": "-23.93",
+      "output_tp": "-13.93",
+      "output_lra": "0.30",
+      "output_thresh": "-33.93",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.07"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "coke_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.30",
+      "input_tp": "-4.16",
+      "input_lra": "3.90",
+      "input_thresh": "-34.30",
+      "output_i": "-23.33",
+      "output_tp": "-4.34",
+      "output_lra": "2.20",
+      "output_thresh": "-33.33",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.67"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "coke_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.44",
+      "input_tp": "-4.50",
+      "input_lra": "3.80",
+      "input_thresh": "-34.44",
+      "output_i": "-23.33",
+      "output_tp": "-4.52",
+      "output_lra": "2.20",
+      "output_thresh": "-33.33",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.67"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "furnace_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.11",
+      "input_tp": "-11.89",
+      "input_lra": "0.40",
+      "input_thresh": "-34.11",
+      "output_i": "-23.96",
+      "output_tp": "-11.78",
+      "output_lra": "0.30",
+      "output_thresh": "-33.96",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.04"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "furnace_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.45",
+      "input_tp": "-12.94",
+      "input_lra": "0.40",
+      "input_thresh": "-34.45",
+      "output_i": "-23.95",
+      "output_tp": "-12.40",
+      "output_lra": "0.30",
+      "output_thresh": "-33.95",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.05"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "furnace_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.15",
+      "input_tp": "-10.76",
+      "input_lra": "0.60",
+      "input_thresh": "-34.15",
+      "output_i": "-23.90",
+      "output_tp": "-10.70",
+      "output_lra": "0.40",
+      "output_thresh": "-33.90",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.10"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "furnace_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.43",
+      "input_tp": "-11.08",
+      "input_lra": "0.60",
+      "input_thresh": "-34.43",
+      "output_i": "-23.91",
+      "output_tp": "-10.63",
+      "output_lra": "0.40",
+      "output_thresh": "-33.91",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.09"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "sawmill_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.30",
+      "input_tp": "-9.21",
+      "input_lra": "1.10",
+      "input_thresh": "-34.30",
+      "output_i": "-23.97",
+      "output_tp": "-8.72",
+      "output_lra": "0.50",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "sawmill_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.43",
+      "input_tp": "-9.34",
+      "input_lra": "1.00",
+      "input_thresh": "-34.43",
+      "output_i": "-23.99",
+      "output_tp": "-8.76",
+      "output_lra": "0.50",
+      "output_thresh": "-33.99",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "sawmill_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.30",
+      "input_tp": "-12.72",
+      "input_lra": "0.20",
+      "input_thresh": "-34.30",
+      "output_i": "-24.03",
+      "output_tp": "-12.52",
+      "output_lra": "0.00",
+      "output_thresh": "-34.03",
+      "normalization_type": "dynamic",
+      "target_offset": "0.03"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "sawmill_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.43",
+      "input_tp": "-12.92",
+      "input_lra": "0.20",
+      "input_thresh": "-34.43",
+      "output_i": "-24.04",
+      "output_tp": "-12.57",
+      "output_lra": "0.00",
+      "output_thresh": "-34.04",
+      "normalization_type": "dynamic",
+      "target_offset": "0.04"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "modules_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.07",
+      "input_tp": "-9.31",
+      "input_lra": "0.40",
+      "input_thresh": "-34.07",
+      "output_i": "-23.84",
+      "output_tp": "-8.97",
+      "output_lra": "0.30",
+      "output_thresh": "-33.84",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.16"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "modules_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.45",
+      "input_tp": "-9.60",
+      "input_lra": "0.40",
+      "input_thresh": "-34.45",
+      "output_i": "-23.85",
+      "output_tp": "-8.94",
+      "output_lra": "0.30",
+      "output_thresh": "-33.85",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.15"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "modules_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.35",
+      "input_tp": "-12.00",
+      "input_lra": "1.60",
+      "input_thresh": "-34.35",
+      "output_i": "-24.34",
+      "output_tp": "-12.22",
+      "output_lra": "1.00",
+      "output_thresh": "-34.34",
+      "normalization_type": "dynamic",
+      "target_offset": "0.34"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "modules_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.42",
+      "input_tp": "-12.43",
+      "input_lra": "1.60",
+      "input_thresh": "-34.42",
+      "output_i": "-24.35",
+      "output_tp": "-12.67",
+      "output_lra": "1.00",
+      "output_thresh": "-34.35",
+      "normalization_type": "dynamic",
+      "target_offset": "0.35"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "machinery_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.34",
+      "input_tp": "-11.37",
+      "input_lra": "0.70",
+      "input_thresh": "-34.34",
+      "output_i": "-23.59",
+      "output_tp": "-10.13",
+      "output_lra": "0.30",
+      "output_thresh": "-33.59",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.41"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "machinery_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.41",
+      "input_tp": "-10.86",
+      "input_lra": "0.70",
+      "input_thresh": "-34.41",
+      "output_i": "-23.60",
+      "output_tp": "-9.57",
+      "output_lra": "0.30",
+      "output_thresh": "-33.60",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.40"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "machinery_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.35",
+      "input_tp": "-12.75",
+      "input_lra": "0.40",
+      "input_thresh": "-34.35",
+      "output_i": "-23.91",
+      "output_tp": "-12.18",
+      "output_lra": "0.40",
+      "output_thresh": "-33.91",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.09"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "machinery_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.42",
+      "input_tp": "-13.07",
+      "input_lra": "0.40",
+      "input_thresh": "-34.42",
+      "output_i": "-23.94",
+      "output_tp": "-12.46",
+      "output_lra": "0.30",
+      "output_thresh": "-33.94",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.06"
+    },
+    "decodedFrames": 384000
+  },
+  {
+    "assetId": "port_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.10",
+      "input_tp": "-10.22",
+      "input_lra": "0.20",
+      "input_thresh": "-34.10",
+      "output_i": "-23.94",
+      "output_tp": "-10.14",
+      "output_lra": "0.30",
+      "output_thresh": "-33.94",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.06"
+    },
+    "decodedFrames": 576000
+  },
+  {
+    "assetId": "port_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.44",
+      "input_tp": "-10.52",
+      "input_lra": "0.30",
+      "input_thresh": "-34.44",
+      "output_i": "-23.94",
+      "output_tp": "-10.11",
+      "output_lra": "0.30",
+      "output_thresh": "-33.94",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.06"
+    },
+    "decodedFrames": 576000
+  },
+  {
+    "assetId": "port_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-23.97",
+      "input_tp": "-5.60",
+      "input_lra": "1.50",
+      "input_thresh": "-33.97",
+      "output_i": "-23.97",
+      "output_tp": "-5.60",
+      "output_lra": "1.10",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 576000
+  },
+  {
+    "assetId": "port_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.44",
+      "input_tp": "-6.09",
+      "input_lra": "1.40",
+      "input_thresh": "-34.44",
+      "output_i": "-23.97",
+      "output_tp": "-5.57",
+      "output_lra": "1.10",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 576000
+  },
+  {
+    "assetId": "cargo_load_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-29.66",
+      "input_tp": "-8.86",
+      "input_lra": "0.00",
+      "input_thresh": "-39.92",
+      "output_i": "-24.01",
+      "output_tp": "-3.19",
+      "output_lra": "0.00",
+      "output_thresh": "-34.26",
+      "normalization_type": "linear",
+      "target_offset": "0.01"
+    },
+    "decodedFrames": 96000
+  },
+  {
+    "assetId": "cargo_load_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-30.01",
+      "input_tp": "-9.31",
+      "input_lra": "0.00",
+      "input_thresh": "-40.26",
+      "output_i": "-23.99",
+      "output_tp": "-3.31",
+      "output_lra": "0.00",
+      "output_thresh": "-34.24",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 96000
+  },
+  {
+    "assetId": "cargo_load_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.23",
+      "input_tp": "-8.13",
+      "input_lra": "0.00",
+      "input_thresh": "-35.61",
+      "output_i": "-23.99",
+      "output_tp": "-7.90",
+      "output_lra": "0.00",
+      "output_thresh": "-35.37",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 96000
+  },
+  {
+    "assetId": "cargo_load_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.29",
+      "input_tp": "-9.36",
+      "input_lra": "0.00",
+      "input_thresh": "-35.67",
+      "output_i": "-24.01",
+      "output_tp": "-9.07",
+      "output_lra": "0.00",
+      "output_thresh": "-35.39",
+      "normalization_type": "linear",
+      "target_offset": "0.01"
+    },
+    "decodedFrames": 96000
+  },
+  {
+    "assetId": "cargo_load_03",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-19.12",
+      "input_tp": "-8.24",
+      "input_lra": "0.00",
+      "input_thresh": "-32.37",
+      "output_i": "-24.01",
+      "output_tp": "-13.12",
+      "output_lra": "0.00",
+      "output_thresh": "-36.72",
+      "normalization_type": "linear",
+      "target_offset": "0.01"
+    },
+    "decodedFrames": 96000
+  },
+  {
+    "assetId": "cargo_load_03",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-19.39",
+      "input_tp": "-8.14",
+      "input_lra": "0.00",
+      "input_thresh": "-32.63",
+      "output_i": "-24.01",
+      "output_tp": "-12.75",
+      "output_lra": "0.00",
+      "output_thresh": "-36.71",
+      "normalization_type": "linear",
+      "target_offset": "0.01"
+    },
+    "decodedFrames": 96000
+  },
+  {
+    "assetId": "ship_engine_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.08",
+      "input_tp": "-9.27",
+      "input_lra": "0.10",
+      "input_thresh": "-34.08",
+      "output_i": "-24.00",
+      "output_tp": "-9.17",
+      "output_lra": "0.10",
+      "output_thresh": "-34.00",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.00"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "ship_engine_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.45",
+      "input_tp": "-9.65",
+      "input_lra": "0.10",
+      "input_thresh": "-34.45",
+      "output_i": "-24.00",
+      "output_tp": "-9.19",
+      "output_lra": "0.10",
+      "output_thresh": "-34.00",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.00"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "ship_engine_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.34",
+      "input_tp": "-8.37",
+      "input_lra": "0.40",
+      "input_thresh": "-34.34",
+      "output_i": "-23.98",
+      "output_tp": "-7.97",
+      "output_lra": "0.40",
+      "output_thresh": "-33.98",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.02"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "ship_engine_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.42",
+      "input_tp": "-8.78",
+      "input_lra": "0.40",
+      "input_thresh": "-34.42",
+      "output_i": "-23.97",
+      "output_tp": "-8.30",
+      "output_lra": "0.40",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.03"
+    },
+    "decodedFrames": 480000
+  },
+  {
+    "assetId": "ship_depart_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-22.42",
+      "input_tp": "-8.85",
+      "input_lra": "0.00",
+      "input_thresh": "-35.13",
+      "output_i": "-24.02",
+      "output_tp": "-10.43",
+      "output_lra": "0.00",
+      "output_thresh": "-36.73",
+      "normalization_type": "linear",
+      "target_offset": "0.02"
+    },
+    "decodedFrames": 86400
+  },
+  {
+    "assetId": "ship_depart_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-22.46",
+      "input_tp": "-9.16",
+      "input_lra": "0.00",
+      "input_thresh": "-35.17",
+      "output_i": "-24.03",
+      "output_tp": "-10.70",
+      "output_lra": "0.00",
+      "output_thresh": "-36.74",
+      "normalization_type": "linear",
+      "target_offset": "0.03"
+    },
+    "decodedFrames": 86400
+  },
+  {
+    "assetId": "ship_depart_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-35.60",
+      "input_tp": "-8.42",
+      "input_lra": "0.00",
+      "input_thresh": "-45.60",
+      "output_i": "-29.17",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-39.17",
+      "normalization_type": "linear",
+      "target_offset": "5.17"
+    },
+    "decodedFrames": 86400
+  },
+  {
+    "assetId": "ship_depart_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-35.83",
+      "input_tp": "-9.36",
+      "input_lra": "0.00",
+      "input_thresh": "-45.83",
+      "output_i": "-28.45",
+      "output_tp": "-2.00",
+      "output_lra": "0.00",
+      "output_thresh": "-38.45",
+      "normalization_type": "linear",
+      "target_offset": "4.45"
+    },
+    "decodedFrames": 86400
+  },
+  {
+    "assetId": "ship_arrive_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-25.20",
+      "input_tp": "-10.00",
+      "input_lra": "0.00",
+      "input_thresh": "-35.20",
+      "output_i": "-23.99",
+      "output_tp": "-8.80",
+      "output_lra": "0.00",
+      "output_thresh": "-33.99",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 52800
+  },
+  {
+    "assetId": "ship_arrive_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-25.34",
+      "input_tp": "-9.35",
+      "input_lra": "0.00",
+      "input_thresh": "-35.34",
+      "output_i": "-24.00",
+      "output_tp": "-8.01",
+      "output_lra": "0.00",
+      "output_thresh": "-34.00",
+      "normalization_type": "linear",
+      "target_offset": "-0.00"
+    },
+    "decodedFrames": 52800
+  },
+  {
+    "assetId": "ship_arrive_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-23.09",
+      "input_tp": "-8.81",
+      "input_lra": "0.00",
+      "input_thresh": "-33.09",
+      "output_i": "-23.99",
+      "output_tp": "-9.72",
+      "output_lra": "0.00",
+      "output_thresh": "-33.99",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 52800
+  },
+  {
+    "assetId": "ship_arrive_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-23.24",
+      "input_tp": "-9.03",
+      "input_lra": "0.00",
+      "input_thresh": "-33.24",
+      "output_i": "-24.01",
+      "output_tp": "-9.79",
+      "output_lra": "0.00",
+      "output_thresh": "-34.01",
+      "normalization_type": "linear",
+      "target_offset": "0.01"
+    },
+    "decodedFrames": 52800
+  },
+  {
+    "assetId": "sea_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.28",
+      "input_tp": "-3.07",
+      "input_lra": "6.80",
+      "input_thresh": "-34.28",
+      "output_i": "-22.85",
+      "output_tp": "-2.00",
+      "output_lra": "4.90",
+      "output_thresh": "-32.88",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.15"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "sea_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.38",
+      "input_tp": "-3.20",
+      "input_lra": "6.80",
+      "input_thresh": "-34.38",
+      "output_i": "-22.85",
+      "output_tp": "-2.00",
+      "output_lra": "4.80",
+      "output_thresh": "-32.88",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.15"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "sea_loop_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.33",
+      "input_tp": "-3.20",
+      "input_lra": "5.40",
+      "input_thresh": "-34.33",
+      "output_i": "-24.82",
+      "output_tp": "-2.72",
+      "output_lra": "4.40",
+      "output_thresh": "-34.85",
+      "normalization_type": "dynamic",
+      "target_offset": "0.82"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "sea_loop_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.36",
+      "input_tp": "-3.42",
+      "input_lra": "5.50",
+      "input_thresh": "-34.36",
+      "output_i": "-24.82",
+      "output_tp": "-2.91",
+      "output_lra": "4.40",
+      "output_thresh": "-34.85",
+      "normalization_type": "dynamic",
+      "target_offset": "0.82"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "wind_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.24",
+      "input_tp": "-2.75",
+      "input_lra": "1.00",
+      "input_thresh": "-34.24",
+      "output_i": "-24.03",
+      "output_tp": "-2.54",
+      "output_lra": "0.90",
+      "output_thresh": "-34.03",
+      "normalization_type": "dynamic",
+      "target_offset": "0.03"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "wind_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.44",
+      "input_tp": "-3.32",
+      "input_lra": "1.00",
+      "input_thresh": "-34.44",
+      "output_i": "-24.02",
+      "output_tp": "-2.89",
+      "output_lra": "0.90",
+      "output_thresh": "-34.02",
+      "normalization_type": "dynamic",
+      "target_offset": "0.02"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "forest_loop_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-24.23",
+      "input_tp": "-2.93",
+      "input_lra": "0.50",
+      "input_thresh": "-34.23",
+      "output_i": "-24.02",
+      "output_tp": "-2.63",
+      "output_lra": "0.40",
+      "output_thresh": "-34.02",
+      "normalization_type": "dynamic",
+      "target_offset": "0.02"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "forest_loop_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-24.48",
+      "input_tp": "-3.35",
+      "input_lra": "0.40",
+      "input_thresh": "-34.48",
+      "output_i": "-24.03",
+      "output_tp": "-2.86",
+      "output_lra": "0.40",
+      "output_thresh": "-34.03",
+      "normalization_type": "dynamic",
+      "target_offset": "0.03"
+    },
+    "decodedFrames": 720000
+  },
+  {
+    "assetId": "trade_complete_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-22.09",
+      "input_tp": "-10.00",
+      "input_lra": "0.00",
+      "input_thresh": "-32.09",
+      "output_i": "-23.99",
+      "output_tp": "-11.92",
+      "output_lra": "0.00",
+      "output_thresh": "-33.99",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 24064
+  },
+  {
+    "assetId": "trade_complete_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-22.44",
+      "input_tp": "-9.59",
+      "input_lra": "0.00",
+      "input_thresh": "-32.44",
+      "output_i": "-23.99",
+      "output_tp": "-11.15",
+      "output_lra": "0.00",
+      "output_thresh": "-33.99",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 24000
+  },
+  {
+    "assetId": "trade_complete_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.15",
+      "input_tp": "-9.56",
+      "input_lra": "0.00",
+      "input_thresh": "-30.15",
+      "output_i": "-23.95",
+      "output_tp": "-13.41",
+      "output_lra": "0.00",
+      "output_thresh": "-33.95",
+      "normalization_type": "linear",
+      "target_offset": "-0.05"
+    },
+    "decodedFrames": 23872
+  },
+  {
+    "assetId": "trade_complete_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.63",
+      "input_tp": "-8.74",
+      "input_lra": "0.00",
+      "input_thresh": "-30.63",
+      "output_i": "-24.03",
+      "output_tp": "-12.11",
+      "output_lra": "0.00",
+      "output_thresh": "-34.03",
+      "normalization_type": "linear",
+      "target_offset": "0.03"
+    },
+    "decodedFrames": 24000
+  },
+  {
+    "assetId": "contract_stage_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-19.01",
+      "input_tp": "-8.61",
+      "input_lra": "0.00",
+      "input_thresh": "-31.99",
+      "output_i": "-24.00",
+      "output_tp": "-13.60",
+      "output_lra": "0.00",
+      "output_thresh": "-36.98",
+      "normalization_type": "linear",
+      "target_offset": "0.00"
+    },
+    "decodedFrames": 72000
+  },
+  {
+    "assetId": "contract_stage_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-19.39",
+      "input_tp": "-9.15",
+      "input_lra": "0.00",
+      "input_thresh": "-32.36",
+      "output_i": "-24.01",
+      "output_tp": "-13.77",
+      "output_lra": "0.00",
+      "output_thresh": "-36.98",
+      "normalization_type": "linear",
+      "target_offset": "0.01"
+    },
+    "decodedFrames": 72000
+  },
+  {
+    "assetId": "contract_stage_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-26.68",
+      "input_tp": "-8.82",
+      "input_lra": "0.00",
+      "input_thresh": "-37.03",
+      "output_i": "-23.99",
+      "output_tp": "-6.14",
+      "output_lra": "0.00",
+      "output_thresh": "-34.34",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 72000
+  },
+  {
+    "assetId": "contract_stage_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-27.07",
+      "input_tp": "-9.44",
+      "input_lra": "0.00",
+      "input_thresh": "-37.42",
+      "output_i": "-23.99",
+      "output_tp": "-6.37",
+      "output_lra": "0.00",
+      "output_thresh": "-34.34",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 72000
+  },
+  {
+    "assetId": "objective_complete_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-19.56",
+      "input_tp": "-8.69",
+      "input_lra": "0.00",
+      "input_thresh": "-30.80",
+      "output_i": "-24.00",
+      "output_tp": "-13.12",
+      "output_lra": "0.00",
+      "output_thresh": "-35.23",
+      "normalization_type": "linear",
+      "target_offset": "-0.00"
+    },
+    "decodedFrames": 115200
+  },
+  {
+    "assetId": "objective_complete_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.07",
+      "input_tp": "-9.22",
+      "input_lra": "0.00",
+      "input_thresh": "-31.30",
+      "output_i": "-23.99",
+      "output_tp": "-13.15",
+      "output_lra": "0.00",
+      "output_thresh": "-35.23",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "decodedFrames": 115200
+  },
+  {
+    "assetId": "mus_menu_harbor",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.07",
+      "input_tp": "-7.79",
+      "input_lra": "4.00",
+      "input_thresh": "-30.16",
+      "output_i": "-23.28",
+      "output_tp": "-10.42",
+      "output_lra": "3.20",
+      "output_thresh": "-33.33",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.72"
+    },
+    "decodedFrames": 8351471
+  },
+  {
+    "assetId": "mus_menu_harbor",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.44",
+      "input_tp": "-8.38",
+      "input_lra": "4.10",
+      "input_thresh": "-30.54",
+      "output_i": "-23.27",
+      "output_tp": "-10.45",
+      "output_lra": "3.30",
+      "output_thresh": "-33.32",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.73"
+    },
+    "decodedFrames": 8351471
+  },
+  {
+    "assetId": "mus_plan_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.04",
+      "input_tp": "-7.35",
+      "input_lra": "4.60",
+      "input_thresh": "-30.12",
+      "output_i": "-23.00",
+      "output_tp": "-9.22",
+      "output_lra": "2.80",
+      "output_thresh": "-33.03",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.00"
+    },
+    "decodedFrames": 9595631
+  },
+  {
+    "assetId": "mus_plan_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.45",
+      "input_tp": "-7.85",
+      "input_lra": "4.60",
+      "input_thresh": "-30.53",
+      "output_i": "-23.00",
+      "output_tp": "-9.02",
+      "output_lra": "2.80",
+      "output_thresh": "-33.03",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.00"
+    },
+    "decodedFrames": 9595631
+  },
+  {
+    "assetId": "mus_plan_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.04",
+      "input_tp": "-8.46",
+      "input_lra": "4.40",
+      "input_thresh": "-30.14",
+      "output_i": "-23.42",
+      "output_tp": "-10.17",
+      "output_lra": "3.90",
+      "output_thresh": "-33.48",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.58"
+    },
+    "decodedFrames": 9351407
+  },
+  {
+    "assetId": "mus_plan_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.44",
+      "input_tp": "-8.44",
+      "input_lra": "4.50",
+      "input_thresh": "-30.54",
+      "output_i": "-23.42",
+      "output_tp": "-10.61",
+      "output_lra": "3.90",
+      "output_thresh": "-33.47",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.58"
+    },
+    "decodedFrames": 9351407
+  },
+  {
+    "assetId": "mus_work_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.04",
+      "input_tp": "-7.65",
+      "input_lra": "5.20",
+      "input_thresh": "-30.19",
+      "output_i": "-22.97",
+      "output_tp": "-8.10",
+      "output_lra": "2.90",
+      "output_thresh": "-33.04",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.03"
+    },
+    "decodedFrames": 9432047
+  },
+  {
+    "assetId": "mus_work_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.43",
+      "input_tp": "-8.28",
+      "input_lra": "5.20",
+      "input_thresh": "-30.58",
+      "output_i": "-22.97",
+      "output_tp": "-8.82",
+      "output_lra": "2.90",
+      "output_thresh": "-33.04",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.03"
+    },
+    "decodedFrames": 9432047
+  },
+  {
+    "assetId": "mus_work_02",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.07",
+      "input_tp": "-7.27",
+      "input_lra": "5.00",
+      "input_thresh": "-30.22",
+      "output_i": "-23.04",
+      "output_tp": "-8.07",
+      "output_lra": "3.40",
+      "output_thresh": "-33.11",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.96"
+    },
+    "decodedFrames": 8640623
+  },
+  {
+    "assetId": "mus_work_02",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.44",
+      "input_tp": "-7.90",
+      "input_lra": "5.20",
+      "input_thresh": "-30.59",
+      "output_i": "-23.03",
+      "output_tp": "-8.39",
+      "output_lra": "3.40",
+      "output_thresh": "-33.10",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.97"
+    },
+    "decodedFrames": 8640623
+  },
+  {
+    "assetId": "mus_pressure_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.05",
+      "input_tp": "-6.12",
+      "input_lra": "6.20",
+      "input_thresh": "-30.27",
+      "output_i": "-23.17",
+      "output_tp": "-7.58",
+      "output_lra": "5.00",
+      "output_thresh": "-33.29",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.83"
+    },
+    "decodedFrames": 6181103
+  },
+  {
+    "assetId": "mus_pressure_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.44",
+      "input_tp": "-6.61",
+      "input_lra": "6.30",
+      "input_thresh": "-30.66",
+      "output_i": "-23.17",
+      "output_tp": "-7.77",
+      "output_lra": "5.00",
+      "output_thresh": "-33.29",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.83"
+    },
+    "decodedFrames": 6181103
+  },
+  {
+    "assetId": "mus_project_01",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.03",
+      "input_tp": "-7.55",
+      "input_lra": "4.90",
+      "input_thresh": "-30.18",
+      "output_i": "-22.99",
+      "output_tp": "-9.76",
+      "output_lra": "2.70",
+      "output_thresh": "-33.06",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.01"
+    },
+    "decodedFrames": 8640000
+  },
+  {
+    "assetId": "mus_project_01",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.44",
+      "input_tp": "-8.08",
+      "input_lra": "5.00",
+      "input_thresh": "-30.59",
+      "output_i": "-22.98",
+      "output_tp": "-9.85",
+      "output_lra": "2.70",
+      "output_thresh": "-33.05",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.02"
+    },
+    "decodedFrames": 8640000
+  },
+  {
+    "assetId": "mus_resolution",
+    "codec": "vorbis",
+    "measurement": {
+      "input_i": "-20.02",
+      "input_tp": "-5.38",
+      "input_lra": "5.90",
+      "input_thresh": "-30.26",
+      "output_i": "-23.84",
+      "output_tp": "-9.30",
+      "output_lra": "5.20",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.16"
+    },
+    "decodedFrames": 2160000
+  },
+  {
+    "assetId": "mus_resolution",
+    "codec": "mp3",
+    "measurement": {
+      "input_i": "-20.45",
+      "input_tp": "-6.13",
+      "input_lra": "6.00",
+      "input_thresh": "-30.69",
+      "output_i": "-23.84",
+      "output_tp": "-9.61",
+      "output_lra": "5.20",
+      "output_thresh": "-33.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.16"
+    },
+    "decodedFrames": 2160000
+  }
+]

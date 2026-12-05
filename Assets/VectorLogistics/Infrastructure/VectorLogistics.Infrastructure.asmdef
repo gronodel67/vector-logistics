@@ -1,0 +1,1 @@
+{"name":"VectorLogistics.Infrastructure","rootNamespace":"VectorLogistics.Infrastructure","references":["VectorLogistics.Core"],"overrideReferences":true,"precompiledReferences":["Newtonsoft.Json.dll"],"noEngineReferences":true}

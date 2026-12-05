@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="529" viewBox="0 0 1250 529" role="img">
+<title>Облачное сохранение и ревизии</title><desc>Подготовить слот → Послать условный PUT → Проверить доступ → Принять решение → Записать или сравнить → Обновить клиент → Выбрать ревизию → Скачать копию → Установить партию</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#435768"/></marker></defs>
+<rect width="1250" height="529" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#162838">
+<text x="625.0" y="43" text-anchor="middle" font-size="31" font-weight="700">Облачное сохранение и ревизии</text>
+<rect x="28" y="77" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="209.0" y="125.0" text-anchor="middle" font-size="22" font-weight="700">Подготовить слот</text>
+<text x="209.0" y="150.0" text-anchor="middle" font-size="18" font-weight="400">Байты, версия, SHA-256</text>
+<rect x="444" y="77" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="625.0" y="125.0" text-anchor="middle" font-size="22" font-weight="700">Послать условный PUT</text>
+<text x="625.0" y="150.0" text-anchor="middle" font-size="18" font-weight="400">ETag и ключ идемпотентности</text>
+<rect x="860" y="77" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="1041.0" y="125.0" text-anchor="middle" font-size="22" font-weight="700">Проверить доступ</text>
+<text x="1041.0" y="150.0" text-anchor="middle" font-size="18" font-weight="400">Сеанс, владелец, квота</text>
+<polyline points="390,129 444,129" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="806,129 860,129" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1041,182 1041,219" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="860" y="219" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="1041.0" y="267.0" text-anchor="middle" font-size="22" font-weight="700">Принять решение</text>
+<text x="1041.0" y="292.0" text-anchor="middle" font-size="18" font-weight="400">Ревизия совпала или конфликт</text>
+<rect x="444" y="219" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="625.0" y="267.0" text-anchor="middle" font-size="22" font-weight="700">Записать или сравнить</text>
+<text x="625.0" y="292.0" text-anchor="middle" font-size="18" font-weight="400">Новая версия либо HTTP 412</text>
+<rect x="28" y="219" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="209.0" y="267.0" text-anchor="middle" font-size="22" font-weight="700">Обновить клиент</text>
+<text x="209.0" y="292.0" text-anchor="middle" font-size="18" font-weight="400">Ревизия и исход операции</text>
+<polyline points="860,271 806,271" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="444,271 390,271" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="209,324 209,361" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="361" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="209.0" y="409.0" text-anchor="middle" font-size="22" font-weight="700">Выбрать ревизию</text>
+<text x="209.0" y="434.0" text-anchor="middle" font-size="18" font-weight="400">История облачного слота</text>
+<rect x="444" y="361" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="625.0" y="409.0" text-anchor="middle" font-size="22" font-weight="700">Скачать копию</text>
+<text x="625.0" y="434.0" text-anchor="middle" font-size="18" font-weight="400">Проверить длину и хеш</text>
+<rect x="860" y="361" width="362" height="105" rx="8" fill="#eef4f7" stroke="#435768" stroke-width="2"/>
+<text x="1041.0" y="409.0" text-anchor="middle" font-size="22" font-weight="700">Установить партию</text>
+<text x="1041.0" y="434.0" text-anchor="middle" font-size="18" font-weight="400">Локальный валидатор и резерв</text>
+<polyline points="390,413 444,413" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="806,413 860,413" fill="none" stroke="#435768" stroke-width="2" marker-end="url(#arrow)"/>
+</g></svg>

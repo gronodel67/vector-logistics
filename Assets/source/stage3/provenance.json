@@ -1,0 +1,14 @@
+{
+  "method": "Blender MCP execute_blender_code",
+  "blenderVersion": "5.2.2 LTS",
+  "addonVersion": "1.8",
+  "protocolVersion": 13,
+  "script": "assets/source/stage3/generate.py",
+  "assetSetVersion": "stage3-industrial-v1",
+  "authoredFor": "SPEC-STAGE-3.md",
+  "process": "Parametric mesh construction, named transforms, Principled BSDF palette, active-scene-only glTF export, isolated .blend sources and Workbench previews executed in the connected Blender through MCP.",
+  "externalModels": false,
+  "externalTextures": false,
+  "generativeServiceCreditsUsed": false,
+  "originalUserScenePreserved": true
+}

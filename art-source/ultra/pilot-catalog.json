@@ -1,0 +1,663 @@
+{
+  "Version": "ultra.20261129.acceptance.13",
+  "Visuals": [
+    {
+      "VisualId": "building.Residence.Default.Ready",
+      "Folder": "residence",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Sawmill.Default.Ready",
+      "Folder": "sawmill",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "freight.Truck.Cab.Visible",
+      "Folder": "truck",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "freight.Train.Cab.Visible",
+      "Folder": "train",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.BridgeSide.Default.Visible",
+      "Folder": "bridge",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.TreePine.Default.Visible",
+      "Folder": "pine",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "person.Worker.Female.Pilot",
+      "Folder": "worker-female",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.Pilot",
+      "Folder": "worker-male",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Female.V02",
+      "Folder": "worker-female-02",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Female.V03",
+      "Folder": "worker-female-03",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Female.V04",
+      "Folder": "worker-female-04",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Female.V05",
+      "Folder": "worker-female-05",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Female.V06",
+      "Folder": "worker-female-06",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.V02",
+      "Folder": "worker-male-02",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.V03",
+      "Folder": "worker-male-03",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.V04",
+      "Folder": "worker-male-04",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.V05",
+      "Folder": "worker-male-05",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.V06",
+      "Folder": "worker-male-06",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "building.Warehouse.Default.Ready",
+      "Folder": "warehouse",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Bunkhouse.Default.Ready",
+      "Folder": "bunkhouse",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Camp.Default.Ready",
+      "Folder": "camp",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.CoalMine.Default.Ready",
+      "Folder": "coal-mine",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Shop.Default.Ready",
+      "Folder": "shop",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Steelworks.Default.Ready",
+      "Folder": "steelworks",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.OilField.Default.Ready",
+      "Folder": "oil-field",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Mine.Default.Ready",
+      "Folder": "mine",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Clinic.Default.Ready",
+      "Folder": "clinic",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.TreeBroad.Default.Visible",
+      "Folder": "tree-birch",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Canteen.Default.Ready",
+      "Folder": "canteen-v2",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.Timber.Stored.Visible",
+      "Folder": "sawmill-cargo",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Refinery.Default.Ready",
+      "Folder": "refinery",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.PartsPlant.Default.Ready",
+      "Folder": "parts-plant",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.FurnitureFactory.Default.Ready",
+      "Folder": "furniture-factory",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.LoggingCamp.Default.Ready",
+      "Folder": "logging-camp-v2",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.RecoveryCache.Default.Ready",
+      "Folder": "recovery-cache",
+      "Group": "buildings",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.Boards.Stored.Visible",
+      "Folder": "stock-boards",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.Coal.Stored.Visible",
+      "Folder": "stock-coal",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.Food.Stored.Visible",
+      "Folder": "stock-food",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.HouseholdGoods.Stored.Visible",
+      "Folder": "stock-household",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.FreightStation.Default.Ready",
+      "Folder": "rail-depot",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "vehicle.Bus.Body.Visible",
+      "Folder": "bus-body",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.Steel.Stored.Visible",
+      "Folder": "stock-steel-v2",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.CrudeOil.Stored.Visible",
+      "Folder": "stock-crude",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.PetroleumProducts.Stored.Visible",
+      "Folder": "stock-fuel",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.MachineParts.Stored.Visible",
+      "Folder": "stock-parts",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.Furniture.Stored.Visible",
+      "Folder": "stock-furniture",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.IndustrialChemicals.Stored.Visible",
+      "Folder": "stock-chemicals",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "stage.Foundation.Default.Visible",
+      "Folder": "site-footings",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "stage.SteelFrame.Default.Visible",
+      "Folder": "site-frame",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.ChemicalPlant.Default.Ready",
+      "Folder": "chemical-plant-v2",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "cargo.IronOre.Stored.Visible",
+      "Folder": "stock-ore-v3",
+      "Group": "cargo",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.TrackSurface.Default.Visible",
+      "Folder": "rail-module",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.RoadSurface.Default.Visible",
+      "Folder": "road-module",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "freight.Train.Bed.Visible",
+      "Folder": "wagon-bed",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "freight.Truck.Bed.Visible",
+      "Folder": "truck-bed",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.TreeAspen.Default.Visible",
+      "Folder": "tree-aspen",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Tree.Default.Visible",
+      "Folder": "tree-spruce",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.RockA.Default.Visible",
+      "Folder": "scenery-rock",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Fern.Default.Visible",
+      "Folder": "scenery-fern",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.Gate.Default.Ready",
+      "Folder": "gate-booth-v2",
+      "Group": "buildings",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "vehicle.Machine.Body.Visible",
+      "Folder": "machine-upper-v2",
+      "Group": "vehicles",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.BridgeAbutment.Default.Visible",
+      "Folder": "bridge-abutment",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "deposit.IronOre.Default.Visible",
+      "Folder": "deposit-iron",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "deposit.Coal.Default.Visible",
+      "Folder": "deposit-coal",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "deposit.CrudeOil.Default.Visible",
+      "Folder": "deposit-crude",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "person.Worker.Female.V07",
+      "Folder": "worker-female-07",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Female.V08",
+      "Folder": "worker-female-08",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.V07",
+      "Folder": "worker-male-07",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Worker.Male.V08",
+      "Folder": "worker-male-08",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": true
+    },
+    {
+      "VisualId": "person.Prop.Satchel.Visible",
+      "Folder": "prop-satchel",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "person.Prop.Wrench.Visible",
+      "Folder": "prop-wrench",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "person.Prop.Hammer.Visible",
+      "Folder": "prop-hammer",
+      "Group": "people",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "freight.DumpTruck.Bed.Visible",
+      "Folder": "dump-bed",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Wheel.Road.Visible",
+      "Folder": "wheel-road",
+      "Group": "shared",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Wheel.Rail.Visible",
+      "Folder": "wheel-rail",
+      "Group": "shared",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Machinery.ExhaustFan.Ready",
+      "Folder": "ind-exhaust-fan",
+      "Group": "shared",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Machinery.SheaveWheel.Ready",
+      "Folder": "ind-sheave-wheel",
+      "Group": "shared",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.RoadJunction.Default.Visible",
+      "Folder": "road-junction",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "building.TrackWorks.Default.Ready",
+      "Folder": "track-works",
+      "Group": "buildings",
+      "Levels": 4,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.BridgePier.Default.Visible",
+      "Folder": "bridge-pier",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.ClosingLink.Default.Visible",
+      "Folder": "closing-barrier",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "network.SidingMarker.Default.Visible",
+      "Folder": "rail-siding",
+      "Group": "freight",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.TreeLarch.Default.Visible",
+      "Folder": "tree-larch",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.TreeWillow.Default.Visible",
+      "Folder": "tree-willow",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Shrub.Default.Visible",
+      "Folder": "scenery-shrub",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Grass.Default.Visible",
+      "Folder": "scenery-grass",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.DryGrass.Default.Visible",
+      "Folder": "scenery-dry-grass",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Reeds.Default.Visible",
+      "Folder": "scenery-reeds",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Clover.Default.Visible",
+      "Folder": "scenery-clover",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Flowers.Default.Visible",
+      "Folder": "scenery-flowers",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.Pebbles.Default.Visible",
+      "Folder": "scenery-pebbles",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.RockB.Default.Visible",
+      "Folder": "scenery-rock-b",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "prefab.RockC.Default.Visible",
+      "Folder": "scenery-rock-c",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    },
+    {
+      "VisualId": "deposit.Timber.Default.Visible",
+      "Folder": "deposit-timber",
+      "Group": "landscape",
+      "Levels": 3,
+      "Humanoid": false
+    }
+  ]
+}

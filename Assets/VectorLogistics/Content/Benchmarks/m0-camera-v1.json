@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "segmentSeconds": 120,
+  "centersMeters": [
+    [
+      35,
+      2,
+      65
+    ],
+    [
+      96,
+      2,
+      72
+    ],
+    [
+      72,
+      2,
+      72
+    ],
+    [
+      48,
+      2,
+      64
+    ],
+    [
+      250,
+      5,
+      250
+    ]
+  ],
+  "distanceMeters": {
+    "nearBase": 55,
+    "amplitude": 25,
+    "overview": 220
+  },
+  "yawDegreesPerSecond": 0.4,
+  "authority": "BenchmarkRunner deterministic presentation trace; excluded from logical hashes",
+  "routeSegment": "360-480 s: follow lowest-ID cargo truck, interpolate saved edge progress, plus same pan/zoom offsets",
+  "snapshotCadence": "after actual logical advances, matching ordinary GameHost",
+  "panFormulaMeters": {
+    "x": "sin(elapsedSeconds*0.06)*12",
+    "z": "cos(elapsedSeconds*0.05)*8"
+  },
+  "distanceFormulaMeters": "segment4 overview220, otherwise55+sin(elapsedSeconds*0.04)*25",
+  "segment3Follow": "lowest-ID truck logical road pose with edge-progress interpolation, then pan offset"
+}

@@ -1,0 +1,1 @@
+{"name":"VectorLogistics.PlayModeTests","references":["VectorLogistics.Core","VectorLogistics.Infrastructure","VectorLogistics.Runtime","Unity.InputSystem","UnityEngine.UI","Unity.TextMeshPro"],"optionalUnityReferences":["TestAssemblies"]}
