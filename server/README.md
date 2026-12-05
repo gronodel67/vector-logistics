@@ -2,6 +2,8 @@
 
 Веб-портал и API используют PHP 8.3, Laravel 13 и PostgreSQL 16. Пакеты PHP зафиксированы в `composer.lock`. Портал использует Blade, а контракт игрового API хранится в [OpenAPI](contract/openapi.json).
 
+[Руководство по развёртыванию на собственном сервере](../docs/ONLINE_RUNBOOK.md)
+
 ## Локальный запуск
 
 1. Создайте отдельную базу PostgreSQL с `pg_trgm`. Скопируйте `.env.example` в `.env` и укажите параметры локальной базы и `APP_URL`.

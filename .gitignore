@@ -15,6 +15,9 @@ out/
 /docs/diagrams/*
 !/docs/diagrams/*.svg
 !/docs/diagrams/*.png
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/*.webp
 
 # Локальная конфигурация и ключи
 **/wsl_password*
